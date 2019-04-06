@@ -7,7 +7,6 @@
 * [`shift()`](Array-methods-shift)
 * [`unshift()`](Array-methods-unshift)
 * [`slice()`](Array-methods-slice)
-* [`concat()`](Array-methods-concat)
 
 ______________________________________________________________________________
 
@@ -36,3 +35,7 @@ ________________________________________________________________________________
 
 * [`join()`](Array-methods-join)
 * [`includes()`](Array-methods-includes)
+
+______________________________________________________________________________________________
+
+### [:briefcase: **Тесты**](https://garevna.github.io/js-quiz/#arrayMethods)
