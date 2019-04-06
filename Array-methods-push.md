@@ -28,10 +28,10 @@ var _length = myArray.push (  "Программа" )
 
 ____________________________________________________________________________
 
-* [`splice()`](#5)
-* [**`shift()`**](#3)
-* [**`unshift()`**](#4)
-* [**`slice()`**](#6) |
-* [**`concat()`**](#7)
-* [**`join()`**](#8)
-* [**`includes()`**](#9) |
+* [`splice()`](Array-methods-splice)
+* [**`shift()`**](Array-methods-shift)
+* [**`unshift()`**](Array-methods-unshift)
+* [**`slice()`**](Array-methods-slice)
+* [**`concat()`**](Array-methods-concat)
+* [**`join()`**](Array-methods-join)
+* [**`includes()`**](Array-methods-includes)
