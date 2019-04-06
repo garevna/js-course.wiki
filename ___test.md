@@ -1,1 +1,1 @@
-[1](https://drive.google.com/uc?export=download&id=1_zv10b5bXXXE-6Bf58MWNSJw32PPi1Cr)
+[lesson 1](https://drive.google.com/open?id=1_zv10b5bXXXE-6Bf58MWNSJw32PPi1Cr)
