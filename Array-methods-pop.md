@@ -1,4 +1,3 @@
-<a name="top"></a>
 ## <img src="https://avatars2.githubusercontent.com/u/19735284?s=40&v=4" width="30" title="Ⓒ Irina Fylyppova ( garevna ) 2019"/> Методы массивов
 
 ### :memo: pop ()
@@ -23,11 +22,15 @@ var elem = myArray.pop ()
 
 _______________________________________________________________________________________
 
-* [`push()`](Array methods push)
-* [`splice()`](Array methods )
-* [**`shift()`**](#3)
-* [**`unshift()`**](#4)
-* [**`slice()`**](#6)
-* [**`concat()`**](#7)
-* [**`join()`**](#8)
-* [**`includes()`**](#9)
+* [`push()`](Array-methods-push)
+* [`splice()`](Array-methods-splice)
+* [`shift()`](Array-methods-shift)
+* [`unshift()`](Array-methods-unshift)
+* [`slice()`](Array-methods-slice)
+* [`concat()`](Array-methods-concat)
+* [`join()`](Array-methods-join)
+* [`includes()`](Array-methods-includes)
+
+______________________________________________________________________________________________
+
+### [:briefcase: **Тесты**](https://garevna.github.io/js-quiz/#arrayMethods)
