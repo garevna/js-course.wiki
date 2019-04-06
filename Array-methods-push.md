@@ -3,6 +3,8 @@
 
 * [`pop()`](Array-methods-pop)
 
+____________________________________________________________________________
+
 ### :memo: push ()
 
 Этот метод добавляет новый элемент в конец массива
@@ -29,9 +31,9 @@ var _length = myArray.push (  "Программа" )
 ____________________________________________________________________________
 
 * [`splice()`](Array-methods-splice)
-* [**`shift()`**](Array-methods-shift)
-* [**`unshift()`**](Array-methods-unshift)
-* [**`slice()`**](Array-methods-slice)
-* [**`concat()`**](Array-methods-concat)
-* [**`join()`**](Array-methods-join)
-* [**`includes()`**](Array-methods-includes)
+* [`shift()`](Array-methods-shift)
+* [`unshift()`](Array-methods-unshift)
+* [`slice()`](Array-methods-slice)
+* [`concat()`](Array-methods-concat)
+* [`join()`](Array-methods-join)
+* [`includes()`](Array-methods-includes)
