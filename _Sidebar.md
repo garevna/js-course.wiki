@@ -186,7 +186,7 @@ ________________________________________________________________________________
     * [Принцип работы](arrayIterators-principle)
     * [Методы](arrayIterators-methods)
     * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#arrayIterationMethods)
-* [:coffee: Примеры](lesson-06-samples)
+* [:coffee: Примеры](lesson-08-samples)
 * [Тестирование производительности](JS-heap-memory-allocation)
 * [SHA](SHA)
 * [:briefcase: Homework](hw-09)
