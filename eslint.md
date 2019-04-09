@@ -1,4 +1,4 @@
-# eslint
+# <img src="https://eslint.org/img/logo.svg" width="30"/> eslint
 
 Линтеры следят за соблюдением правил "чистого кода"
 
