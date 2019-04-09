@@ -47,7 +47,7 @@ eslint --init
 
 В результате ее выполнения в папке проекта появится конфигурационный файл [**`.eslintrc`**](https://eslint.org/docs/user-guide/configuring)
 
-Этот файл содержит правила
+Этот файл содержит [**правила**](https://eslint.org/docs/user-guide/getting-started#configuration)
 
 В последних версиях ESLint по умолчанию не используются никакие правила
 
