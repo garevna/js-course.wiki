@@ -371,6 +371,7 @@ ________________________________________________________________________________
 ###### :mortar_board: Дополнительно
 
 * [:point_up: **SOLID**](SOLID)
+* [ESlinter](linter)
 * [:pushpin: **Performance**](performance)
 * [:pushpin: **Memory allocation**](https://youtu.be/nDNEiu_xwf0)
 * [:pushpin: **Websockets**](websocket)
