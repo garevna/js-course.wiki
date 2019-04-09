@@ -1,4 +1,5 @@
 [bash-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/bash-25.png
+[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
 [eslint]: https://eslint.org/img/logo.svg
 
 # <img src="https://eslint.org/img/logo.svg" width="30"/> eslint
@@ -49,7 +50,7 @@ eslint --init
 
 Этот файл содержит [**правила**](https://eslint.org/docs/user-guide/getting-started#configuration)
 
-В последних версиях ESLint по умолчанию не используются никакие правила
+![warn-25] В последних версиях ESLint _по умолчанию_ **не используются** никакие [правила](https://eslint.org/docs/rules/)
 
 ![bash-25] Можно использовать набор правил, созданных Google, с помощью следующей команды:
 
