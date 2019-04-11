@@ -1,5 +1,9 @@
 [footer]: https://github.com/garevna/js-course/raw/master/images/a-level-ico.png?raw=true
 [me30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/myPhoto-30.png "Ⓒ Irina Fylyppova ( garevna ) 2019"
+
+[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
+[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+
 [hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
 [link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
 [dir-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/folder-20.png
@@ -9,13 +13,11 @@
 [cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
 
 
-# Паттерны проектирования
+# ![me30] Паттерны проектирования
 
-## Observer
+## ![ico25] Observer
 
 Разберем конкретную ситуацию, в которой можно применить этот паттерн
-
-Наше приложение состоит из независимых модулей
 
 Есть модель - это данные, которые динамически обновляются
 
@@ -39,7 +41,7 @@ const inputs = [
 ]
 ```
 
-и есть функция, создающая и вставляющая элемент на страницу:
+функция, создающая и вставляющая элемент на страницу:
 
 ```javascript
 const addElem = ( tag = "input", container ) =>
@@ -64,7 +66,7 @@ const observed = inputs.map (
 )
 ```
 
-Пользователь может в любой момент изменить данные модели
+Итак, пользователь может в любой момент изменить данные модели
 
 _________________________________________________________
 
@@ -155,12 +157,30 @@ class Observer {
 
 Ссылки на них будут храниться в массиве **_`subscribers`_**
 
-Для того, чтобы подписаться на уведомления обозревателя, нужно вызвать его метод **_`subscibe`_**
+* Для того, чтобы подписаться на уведомления обозревателя, нужно вызвать его метод **_`subscibe`_**
+* Для того, чтобы отписаться от уведомлений обозревателя, нужно вызвать его метод **_`unsubscibe`_**
+* Для оповещения подписчиков есть метод **_`broadcast`_**
 
-Для того, чтобы отписаться от уведомлений обозревателя, нужно вызвать его метод **_`unsubscibe`_**
+Осталось только создать экземпляр обозревателя **`observer`**, передав ему ссылки на отслеживаемые элементы **_`observed`_**:
 
-Для оповещения подписчиков
+```javascript
+const  = new Observer ( observed )
+```
+
+и подписать на его оповещения наше представление **`subscriber`**:
+
+```javascript
+observer.subscibe ( subscriber.showInfo )
+```
+
+Тееперь при изменении значений в полях **_`input`_** созданное нами представление **`subscriber`** будет реактивно обновляться:
+
+| ![](https://github.com/garevna/js-course/blob/master/pictures/observer-1.gif?raw=true) |
+|-|
+
 ____________________________________________________
+
+###### Полный код сниппета:
 
 ```javascript
 const inputs = [
@@ -235,3 +255,6 @@ const observer = new Observer ( observed )
 
 observer.subscibe ( subscriber.showInfo )
 ```
+
+| ![](https://github.com/garevna/js-course/blob/master/pictures/observer-2.gif?raw=true) |
+|-|
