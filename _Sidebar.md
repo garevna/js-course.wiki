@@ -332,7 +332,7 @@ ________________________________________________________________________________
 * [Lifecycle hooks](web-components-hooks)
 * [whenDefined](whenDefined)
 * [&lt;template>](template)
-* [slot][slot]
+* [slot](slot)
 * [:coffee: Пример](https://github.com/garevna/game/wiki)
 * [:briefcase: Homework](hw-17)
 
