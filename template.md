@@ -1,32 +1,34 @@
-# :mortar_board: &lt;template>
+[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
+[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
 
-    ✅ DocumentFragment
-    ✅ content
-    ✅ cloneNode ()
+[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
+[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
+[cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
 
-Элемент &lt;template> предназначен для хранения шаблона разметки
-###### :warning: Он не отображается на странице
-###### :warning: Он парсится браузером, поэтому должен содержать только валидный код разметки
+[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
 
-:coffee: :one:
-###### Откроем вкладку _Elements_ инструментов разработчика и вставим в элемент `body` следующий код разметки:
-```html
-<body>
-    <template id="sample">
-        <h3>Template header</h3>
-        <p>Template text</p>
-    </template>
-</body>
-```
-При этом на странице ничего не появится, а вот во вкладке  **Elements**  мы увидим следующую картинку
-```html
-▼ <template id="sample">
-  ▼ #document-fragment
-     <h3>Template header</h3>
-     <p>Template text</p>
-  </template>
-```
-## :mortar_board: DocumentFragment
+[wink-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/wink-25.png
+
+
+# ![ico25] &lt;template>
+
+* [DocumentFragment](#fragment)
+* [content](#constent)
+* [cloneNode()](#clone)
+
+_______________________________________________________________________________________________
+
+Элемент `<template>` предназначен для хранения шаблона разметки
+
+![warn-25] **Он не отображается на странице**
+
+![warn-25] **Он парсится браузером, поэтому должен содержать только валидный код разметки**
+
+___________________________________________________________________________________________________
+
+<a name="fragment"></a>
+### ![ico25] DocumentFragment
+
 это фрагмент документа, у которого нет родителя в дереве DOM
 
 DocumentFragment содержит DOM-элементы ( nodes ), как и объект document
@@ -35,12 +37,43 @@ DocumentFragment содержит DOM-элементы ( nodes ), как и об
 
 Это шаблон разметки, который при необходимости может быть вставлен в нужное время в нужном месте
 
-### :mortar_board: content
-Свойство  _**`content`**_  элемента  `template`  содержит код разметки, находящийся  в контейнере <code>&lt;template>...&lt;/template></code>
+__________________________________________________________________________________________
+
+#### ![cap-25] 1
+
+<sup>Откроем вкладку _Elements_ инструментов разработчика и вставим в элемент `body` следующий код разметки:</sup>
+
+```html
+<body>
+    <template id="sample">
+        <h3>Template header</h3>
+        <p>Template text</p>
+    </template>
+</body>
+```
+
+<sup>При этом на странице ничего не появится, а вот во вкладке  **Elements**  мы увидим следующую картинку</sup>
+
+```html
+▼ <template id="sample">
+  ▼ #document-fragment
+     <h3>Template header</h3>
+     <p>Template text</p>
+  </template>
+```
+
+_________________________________________________________________________________________________
+
+<a name="content"></a>
+### ![ico25] content
+
+Свойство  _**`content`**_  элемента  `template`  содержит код разметки, находящийся  в контейнере `<template>...</template>`
 
 
-:coffee: :two:
+#### ![cap-25] 2
+
 ###### Шаблон разметки
+
 ```html
 <template id="svg">
     <svg width="400" height="400">
@@ -53,12 +86,18 @@ DocumentFragment содержит DOM-элементы ( nodes ), как и об
     </svg>
 </template>
 ```
-###### Выведем в консоль свойство `content`
+
+<sup>Выведем в консоль свойство `content`</sup>
+
+###### content
+
 ```javascript
 const circle = document.querySelector ( "#svg" )
 console.dir ( circle.content )
 ```
+
 ###### Результат
+
 ```console
 ▼ #document-fragment
     baseURI: "about:blank"
@@ -81,30 +120,44 @@ console.dir ( circle.content )
     textContent: "↵        Template header↵        Template text↵    "
   ► __proto__: DocumentFragment
 ```
-### Вставка в DOM
 
-Если выполнить код:
+______________________________________________________________________________________
+
+<a name="clone"></a>
+### ![ico25] Вставка в DOM
+
+<sup>Если выполнить код:</sup>
+
 ```javascript
 document.body.appendChild ( circle.content )
 ```
-то после вставки в DOM содержимого шаблона контейнер  `<template id="svg"></template>`  будет пустым
 
-Можно проверить это:
+<sup>то после вставки в DOM содержимого шаблона контейнер  `<template id="svg"></template>`  будет пустым</sup>
+
+<sup>Можно проверить это:</sup>
+
 ```javascript
 console.dir ( circle.content )
 ```
-Свойство  **`childNodes`**  будет  **_`NodeList [ ]`_**       ( пустая коллекция узлов )
 
-Свойство  **`children`**  будет  **_`HTMLCollection [ ]`_**   ( пустая коллекция элементов )
+<sup>Свойство  **`childNodes`**  будет  **_`NodeList [ ]`_** ( пустая коллекция узлов )</sup>
 
-:warning: Для многоразового использования шаблона разметки нужно использовать метод **cloneNode ( `true` )**
+<sup>Свойство  **`children`**  будет  **_`HTMLCollection [ ]`_** ( пустая коллекция элементов )</sup>
+
+###### ![warn-25] Для многоразового использования шаблона разметки нужно использовать метод `cloneNode ( true )`
+
 ```javascript
 document.body.appendChild ( circle.content.cloneNode ( true ) )
 ```
-###### ✋ true указывает на глубокое копирование, т.е. всех подузлов дерева
 
-:coffee: :one:
+###### ![warn-25] `true` указывает на глубокое копирование, т.е. всех подузлов дерева
+
+_______________________________________________________________________________________
+
+#### ![cap-25] 3
+
 ###### Шаблон разметки
+
 ```html
 <template id="sample">
     <style>
@@ -120,7 +173,9 @@ document.body.appendChild ( circle.content.cloneNode ( true ) )
     </svg>
 </template>
 ```
+
 ###### Класс
+
 ```javascript
 class CanvasElement extends HTMLElement {
     constructor () {
@@ -132,7 +187,49 @@ class CanvasElement extends HTMLElement {
 }
 customElements.define ( 'canvas-element', CanvasElement )
 ```
+
 ###### Вставка на страницу
+
 ```html
 <canvas-element></canvas-element>
 ```
+
+_______________________________________________________________________
+
+#### ![cap-25] 4
+
+<sup>Теперь давайте все сделаем на чистом JS:</sup>
+
+```javascript
+const template = document.body.appendChild (
+    document.createElement ( "template" )
+)
+
+template.innerHTML = `
+    <style>
+        .red { color: red; }
+        .div { width: 100px; height: 50px; border: solid 1px green; }
+    </style>
+    <div class="div"></div>
+    <p class="red">Hello!</p>
+`
+
+customElements.define( 'sample-element',
+  class extends HTMLElement {
+    constructor() {
+      super()
+      const shadowRoot = this.attachShadow({ mode: 'open' })
+        .appendChild( template.content.cloneNode(true) )
+  }
+})
+```
+
+<sup>Теперь вы можете сколько угодно раз вставить на страницу:</sup>
+
+```javascript
+document.body.appendChild (
+    document.createElement ( "sample-element" )
+)
+```
+
+<sup>Жутко удобно, правда ?</sup> ![wink-25]
