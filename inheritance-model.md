@@ -1,5 +1,17 @@
+[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
+[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
+[cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
+[link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
+[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
+[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+[yes-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/yes-30.png
+[wink-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/wink-25.png
+[hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
+[hw-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-30.png
+[hw-40]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-40.png
+
 <a name="top"></a>
-# :mortar_board: Модель наследования JS
+# ![ico25] Модель наследования JS
 
 Модель наследования **_JS_** основана на понятии **прототипа**
 
@@ -7,7 +19,7 @@
 
 > Предшественником JS в плане прототипной модели наследования является язык [<img src="http://www.selflanguage.org/img/self-logo.png" width="50"/>](http://www.selflanguage.org/)
 
-Стремление сделать синтаксис Javascript похожим на **Java** привело к появлению в языке таких "рудиментов", как ключевое слово **`new`**, лишенное практического смысла в языках с прототипной моделью наследования и создающее иллюзию наличия классов
+<sup>Стремление сделать синтаксис Javascript похожим на **Java** привело к появлению в языке таких "рудиментов", как ключевое слово **`new`**, лишенное практического смысла в языках с прототипной моделью наследования и создающее иллюзию наличия классов</sup>
 
 Класс - это абстракция, объект - это воплощение
 
@@ -19,29 +31,29 @@
   </h3></td></tr></table>
 </td></tr></table>
 
-| :coffee: Класс и объект |
+| ![cap-25] Класс и объект |
 |:-|
 | <br/>Чашка - это абстракция, но чашка, из которой ты в данный момент пьешь чай - это объект, т.е. конкретное воплощение абстракции "чашка"<br/><br/>Для создания конкретного экземпляра класса "чашка" в классической модели используется ключевое слово **`new`**<p><br/></p> |
 
-| :coffee: Наследование в классической модели |
+| ![cap-25] Наследование в классической модели |
 |:-|
 | <br/>Абстракция "чашка" вложена в другую абстракцию - "емкость", поскольку емкостью также является кастрюля, и цистерна, и колба<br/><br/>Таким образом, класс "чашка" наследует от класса "емкость"<p><br/></p> |
 
 Так вот:
  
-:heavy_exclamation_mark: **в JS наследование происходит от объекта, а не класса**, 
+![yes-30] **в JS наследование происходит от объекта, а не класса**, 
 
 **т.е. от конкретного воплощения, а не от абстракции**
 
-Другими словами, **JS** - очень конкретный язык :wink: 
+Другими словами, **JS** - очень конкретный язык ![wink-25] 
 
 _____________________________________________________________
 
-## :mortar_board: prototype
+## ![ico20] prototype
 
 Для создания объекта в JS нам достаточно сделать следующее:
 
-#### :coffee: 1
+#### ![cap-25] 1
 
 ```javascript
 var sample = {
@@ -144,7 +156,7 @@ sample.hasOwnProperty( "name" )   // true
 
 _________________________________________________________________
 
-## :mortar_board: constructor
+## ![ico20] constructor
 
 Теперь обратим внимание на первое, что мы видим в объекте [**`prototype`**](#prototype) и в свойстве [**`__proto__`**](#proto) экземпляра
 
@@ -171,7 +183,7 @@ _________________________________________________________________
 
 ___________________________________________________________________
 
-#### :coffee: 2
+#### ![cap-25] 2
 
 Проделаем следующий "финт":
 
@@ -270,7 +282,7 @@ I'm the instance of Sigma:  true
 
 _________________________________________________________________________
 
-## :mortar_board: this
+## ![ico20] this
 
 Итак, мы уже поняли, что любая функция в JS является конструктором по своей сути, поскольку имеет контейнер для "наследства" - свойство **`prototype`**
 
@@ -337,7 +349,7 @@ obj.say()
 
 __________________________________________________________________________
 
-## :mortar_board: Цепочка прототипов
+## ![ico20] Цепочка прототипов
 
 Обратите внимание, что в предыдущем примере мы создали объект **`obj`** с двумя вложенными свойствами **_`__proto__`_**
 
@@ -372,7 +384,7 @@ __________________________________________________________________________
 _________________________________________________________________________________
 
 <a name="Object"></a>
-## :mortar_board: Конструктор `Object`
+## ![ico20] Конструктор `Object`
 
 | [:arrow_heading_up:](#top) | <img width="800"/> | [:arrow_heading_down:](#static) |
 |-|-|-|
@@ -405,7 +417,7 @@ obj.__proto__ = null
 _________________________________________________________________________________________
 
 
-### :mortar_board: [Статические свойства `Object`](Object-static-props)
+### ![ico20] [Статические свойства `Object`](Object-static-props)
 ###### собственные свойства конструктора `Object`
 
 Свойства и методы объекта  **Object**, которые не находятся в свойстве  **`prototype`**, не наследуются экземплярами, и могут быть вызваны только как свойства и методы объекта  **Object**:
@@ -443,7 +455,7 @@ ________________________________________________________________________________
 
 Поскольку они не передаются экземплярам, их называют **_статическими_**
 
-#### :coffee: 3
+#### ![cap-25] 3
 
 Воспользуемся методом **`Object.create`** для создания нового экземпляра объекта:
 
@@ -472,7 +484,7 @@ sample.name = "circle"
 
 _________________________________________
 
-#### :coffee: 4
+#### ![cap-25] 4
 
 Воспользуемся методом **`Object.setPrototypeOf()`**:
 
@@ -515,7 +527,7 @@ test.draw = function () {
 
 _______________________________________________________________________
 
-### :mortar_board: `Object`._`__proto__`_
+### ![ico20] `Object`._`__proto__`_
 
 Выведем в консоль свойство **_`__proto__`_** конструктора **`Object`**
 
@@ -579,9 +591,9 @@ console.dir ( Object.__proto__.constructor.name )
 
 _______________________________________________________________________________________________
 
-[:briefcase: Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSf-i0cr7AEXzSJrggqS1AgZz-OBW5ES-l_ntO1R4Q7XZqZaEw/viewform)
+#### [![hw-30] Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSf-i0cr7AEXzSJrggqS1AgZz-OBW5ES-l_ntO1R4Q7XZqZaEw/viewform)
 
 _______________________________________________________________________________________________
 
-[:link: MDN](https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects)
-[:link: MDN](https://developer.mozilla.org/ru/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
+[![link-20] MDN](https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects)
+[![link-20] MDN](https://developer.mozilla.org/ru/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
