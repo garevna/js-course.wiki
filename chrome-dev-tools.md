@@ -1,106 +1,65 @@
-# 🎓 Chrome DevTools
+[footer]: https://github.com/garevna/js-course/raw/master/images/a-level-ico.png?raw=true
+[me40]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/myPhoto-40.png "Ⓒ Irina Fylyppova ( garevna ) 2019"
+[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
+[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+[hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
+[hw-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-30.png
+[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
+[cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
+[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
+[link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
+[err-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-20.png
+[err-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-25.png
+[err-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-30.png
+[debagger]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/debagger-20.png "Resume script execution F8 Ctrl+\"
+[reload]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/reload.png
+[file-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/pencil-20.png
+[yt-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/youtube-20.png
 
-<table>
-  <tr>
-    <td width="8%">
-       <a href = "#-debugger">
-          :arrow_down_small:
-       </a> <code>debugger</code><br>
-       <a href = "#-event-listener-breakpoints">
-          :arrow_down_small:
-       </a> <code>Event Listener Breakpoints</code><br>
-       <a href = "#-tasks">
-          :briefcase:
-       </a> <code>Задания</code>
-    </td>
-  </tr>
-</table>
+# ![ico25] Chrome DevTools
 
-Переходим на вкладку  `Sources` в панели разработчика
+#### ![cap-30] 1
 
-    Слева находится панель  🔍 navigator
-    Справа - панель 🔧 debugger
+Открываем [страницу](garevna.github.io)
 
-В панели `navigator` можно выбрать источник кода
+Переходим на вкладку **Sources** панели разработчика
 
-для этого используем кнопку `>>`
-
-    ✅ Page
-    ✅ Snippets
-
-<div>
-    <code>
-      Сейчас мы находимся на странице 
-      <b><em>https://garevna.github.io/js-samples/#02</em></b>
-    </code><br/>
-    <code>
-      Во вкладке <b><em>Pages</em></b> панели  <b><em>navigator</em></b>  
-      мы выбираем файл проекта, содержимое которого будет отображаться в центре
-    </code><br/>
-    <code>
-      Сейчас выбран файл <b><em>index02.js</em></b>
-    </code>
-</div>
-
-#### :coffee: 1
+| <sub>navigator</sub> | <img width="800"/> | <sub>debugger</sub> |
+|-|-|-|
 
 ![](https://raw.githubusercontent.com/garevna/js-course/master/images/lessons/01.png)
 
-<table>
-  <tr>
-    <td width="8%">
-       <a href = "#-chrome-devtools">
-          :arrow_heading_up:
-       </a>
-    </td>
-    <td width="800">
-       &nbsp;
-    </td>
-    <td width="8%">
-       <a href = "#coffee-2">
-          :arrow_heading_down:
-       </a>
-    </td>
-  </tr>
-</table>
+Для просмотра кода загруженной страницы используем кнопку **`>>`** и открываем **_Pages_**
 
-Теперь выберем `Snippets`
+Слева вы видите структуру проекта, где можно выбрать файл для просмотра
 
-Вы можете
-```
-📌  добавить новый сниппет
-📌  вставить код
-📌  сохранить сниппет ( Ctrl+S )
-📌  запустить код сниппета ( правая кнопка мышки ⇾ контекстное меню ⇾ Run )
-```
-#### :coffee: 2
+выбираем файл проекта, содержимое которого будет отображаться в центре ( index02.js )
+
+_________________________________________________________
+
+#### ![cap-30] 2
+
+В отладчике можно не только работать с кодом открытой страницы
+
+Можно создать свой фрагмент кода, который хотите отладить
+
+С помощью той же кнопки **`>>`** выберем **_Snippets_**
+
+Можно:
+
+* добавить новый сниппет ( слева )
+* вставить код ( в центре )
+* сохранить сниппет ( Ctrl+S )
+* запустить код сниппета ( правая кнопка мышки ⇾ контекстное меню ⇾ Run )
 
 ![](https://raw.githubusercontent.com/garevna/js-course/master/images/lessons/02.png)
 
-<table>
-  <tr>
-    <td width="8%">
-       <a href = "#coffee-1">
-          :arrow_heading_up:
-       </a>
-    </td>
-    <td width="800">
-       &nbsp;
-    </td>
-    <td width="8%">
-       <a href = "#-event-listener-breakpoints">
-          :arrow_heading_down:
-       </a>
-    </td>
-  </tr>
-</table>
+________________________________________________________________________
 
-## 📖 debugger
+## ![ico25] debugger
 
-    ✅ Watch
-    ✅ Call Stack
-    ✅ Scope
-    ✅ Breakpoints
+| Watch | Call Stack | Scope | Breakpoints |
+|-|-|-|-|
 
 Для отслеживания значений переменных используем секцию  **`Watch`**  в панели  **`debugger`**
 
@@ -108,106 +67,64 @@
 
 Точки останова **`Breakpoints`** в панели `debugger` позволяют приостановить выполнение кода и посмотреть значения отслеживаемых переменных
 
-Для возобновления выполнения кода используем кнопку   ▐▶️  *Resume script execution* 
-    ( `F8`, `Ctrl+\`)
+Для возобновления выполнения кода используем кнопку ![debagger]
 
-🔄 После установки `breakpoints` перезагрузите страницу
+После установки `breakpoints` перезагрузите страницу ![reload]
 
-📝 Можно внести изменения в код, отображаемый в центре ( между панелями `navigator` и `debugger` )
+![file-20] Можно внести изменения в код, отображаемый в центре ( между панелями `navigator` и `debugger` )
 
-После внесения изменений нужно сохранить их  ( *Ctrl + S* )
+После внесения изменений нужно сохранить их  ( *`Ctrl + S`* )
 
 Теперь будет работать новая версия кода
 
-Если изменения не были сохранены, в панели  **`navigator`**  измененный файл будет отмечен символом `*`
+Если изменения не были сохранены, в панели  **navigator**  измененный файл будет отмечен символом `*`
 
-👀 Mожно отслеживать изменение значений переменных еще и  в секции  **`Scope`**  дебаггера:
+![ico20] Mожно отслеживать изменение значений переменных еще и  в секции  **`Scope`**  дебаггера:
 * Local - локальные переменные исполняемой функции,
 * Block - переменные контекста вызова исполняемой функции
 
-👀 Следите, какая функция сейчас выполняется, в секции **`Call Stack`**
+![ico20] Следите, какая функция сейчас выполняется, в секции **`Call Stack`**
 
-<table>
-  <tr>
-    <td width="8%">
-       <a href = "#coffee-2">
-          :arrow_heading_up:
-       </a>
-    </td>
-    <td width="800">
-       &nbsp;
-    </td>
-    <td width="8%">
-       <a href = "#-tasks">
-          :arrow_heading_down:
-       </a>
-    </td>
-  </tr>
-</table>
+_____________________________________________________________________________
 
-### 📖 Event Listener Breakpoints
+### ![ico25] Event Listener Breakpoints
 
 В  Chrome DevTools  можно также приостанавливать выполнение кода, когда происходят события DOM
 
-##### :coffee: Перейдем по [:link: ссылке](garevna.github.io):   
-```
+#### ![cap-20] Перейдем по [![link-20] ссылке](garevna.github.io)  
+
 Посмотрите код примера
 
-В нем на событие  click  элемента  button 
-повешен обработчик, который скрывает / показывает 
-элемент  div.circle, 
-изменяя значение свойства  circle.style.visibility
+<table><tr><td>
 
-Опять откроем панель разработчика, вкладку Sources
+<sup>На событие `click` элемента **`button`** повешен обработчик, который скрывает / показывает элемент `div.circle`,
+изменяя значение свойства `circle.style.visibility`</sup>
 
-В закладке  Watch  укажем   circle.style.visibility, 
-чтобы отслеживать изменение значения этого свойства
+<sup>Опять откроем панель разработчика, вкладку `Sources`</sup>
 
-Развернем закладку  Event Listener Breakpoints
+<sup>В закладке  **Watch**  укажем   `circle.style.visibility`, чтобы отслеживать изменение значения этого свойства</sup>
 
-развернем пункт  Mouse
+<sup>Развернем закладку **Event Listener Breakpoints**</sup>
 
-выберем событие  click
+<sup>развернем пункт **Mouse**</sup>
 
-Теперь при клике левой кнопкой мышки 
-выполнение кода будет приостановлено, 
-и мы сможем пошагово проследить работу 
-всех обработчиков события  click
+<sup>выберем событие  **`click`**</sup>
 
-Поскольку в браузере есть свои обработчики 
-события  click, будем "пролистывать" их 
-с помощью уже известной нам кнопки ▐▶️  
-( Resume script execution ), 
-пока не дойдем до нашего обработчика 
-события  click  на кнопке
+<sup>Теперь при клике левой кнопкой мышки выполнение кода будет приостановлено, и мы сможем пошагово проследить работу всех обработчиков события **`click`**</sup>
 
-Здесь мы будем отслеживать работу кода пошагово 
-с помощью кнопки  Step into next function call
-```
-## [:cinema: видосик](https://youtu.be/PQYG2aJf6uI)
+<sup>Поскольку в браузере есть свои обработчики события **`click`**, будем "пролистывать" их с помощью уже известной нам кнопки ![debagger], пока не дойдем до нашего обработчика события  click  на кнопке</sup>
 
-[🔗 google](https://developers.google.com/web/tools/chrome-devtools/)
+<sup>Здесь мы будем отслеживать работу кода пошагово с помощью кнопки  **Step into next function call**</sup>
 
-### :briefcase: Tasks
+</td></tr>
+<tr><td><br/>
 
-:one: Самостоятельно установите наблюдение за свойством    button.innerHTML
 
-:two: Подкорректируйте код в `Sources` так, чтобы при наведении указателя мышки на схему она плавно поворачивалась на 90 градусов 
+<sup>![hw-20] Самостоятельно установите наблюдение за свойством **`button.innerHTML`**</sup><br/>
+<sup>![hw-20] Подкорректируйте код в **Sources** так, чтобы при наведении указателя мышки на схему она плавно поворачивалась на 90 градусов</sup>
 
-<table>
-  <tr>
-    <td width="8%">
-       <a href = "#-event-listener-breakpoints">
-          :arrow_heading_up:
-       </a>
-    </td>
-    <td width="800">
-       &nbsp;
-    </td>
-    <td width="8%">
-       <a href = "#-chrome-devtools">
-          :arrow_double_up:
-       </a>
-    </td>
-  </tr>
-</table>
+</td></tr></table>
+
+## [![yt-20]](https://youtu.be/PQYG2aJf6uI)
+
+[![link-20] google](https://developers.google.com/web/tools/chrome-devtools/)
