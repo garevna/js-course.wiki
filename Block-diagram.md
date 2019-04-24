@@ -89,13 +89,14 @@ ________________________________________________________________________________
 
 ## ![ico25] Блок-схема
 
-[![link-20] Обозначения](https://pro-prof.com/archives/1462 "Обозначения")
+| [![](https://github.com/garevna/a-level-js-lessons/blob/master/ico/youtube-25.png?raw=true)]( https://garevna.github.io/js-samples/images/block-scheme-03.png "Варка борща") | [![link-20] Обозначения](https://pro-prof.com/archives/1462 "Обозначения") |
+|-|-|
 
 <sup>Для выполнения блок-схемы можно воспользоваться [**бесплатным сервисом**](https://www.draw.io/)</sup>
 
-#### ![cap-30] Последовательность
+[](https://www.youtube.com/watch?v=QBh67civUWk&feature=youtu.be)
 
-![]( https://garevna.github.io/js-samples/images/block-scheme-03.png "Варка борща")
+#### ![cap-30] Последовательность
 
 ___________________________________________________
 
