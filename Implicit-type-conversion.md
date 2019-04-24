@@ -306,5 +306,5 @@ ________________________________________________________________________________
 
 __________________________________________________________________________________________________
 
-| [![linkn-20] w3schools](https://www.w3schools.com/jsref/jsref_infinity.asp) | [![linkn-20] Equality in JavaScript](https://dorey.github.io/JavaScript-Equality-Table/unified/) |
+| [![link-20] w3schools](https://www.w3schools.com/jsref/jsref_infinity.asp) | [![link-20] Equality in JavaScript](https://dorey.github.io/JavaScript-Equality-Table/unified/) |
 |-|-|
