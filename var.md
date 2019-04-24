@@ -1,136 +1,150 @@
-<a name="1"></a>
-# 🎓 Переменные. Типы данных
+[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
+[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+[hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
+[hw-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-30.png
+[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
+[cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
+[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
+[err-20]: https://github.com/garevna/a-level-js-lessons/blob/master/ico/no_entry-20.png?raw=true
+[link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
+[err-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-20.png
+[err-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-25.png
+[err-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-30.png
+[debagger]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/debagger-20.png "Resume script execution F8 Ctrl+\"
+[reload]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/reload.png
+[file-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/pencil-20.png
 
-| [:arrow_double_down:](#bottom) | <img width="800"/> | [:arrow_heading_down:](#2) |
-|-|-|-|
 
-<table>
-<tr>
-    <td width="80%">
-       <a href = "#3">:arrow_down:</a>
-       <code>Правила построения имен переменных</code><br/>
-       <a href = "#4">:arrow_down:</a>
-       <code>Краткий обзор типов данных</code><br/>
-       <a href = "#6">:arrow_down:</a> 
-       <code>Типы данных в спецификации <b>ECMAScript</b></code><br/>
-    </td>
-  </tr>
-  <tr>
-    <td>
-       <a href="https://docs.google.com/forms/d/e/1FAIpQLSd0-twHJZfk-bKNkk-mg7ELLH49d3GYjcahThqGJC7A7sAJZw/viewform"                  target="_blank">:briefcase:</a> Упражнения<br/>
-    </td>
-  </tr>
-</table>
+# ![ico25] Переменные. Типы данных
 
-<a name="2"></a>
-## 📖 var
-
-| [:arrow_heading_up:](#1) | <img width="800"/> | [:arrow_heading_down:](#3) |
-|-|-|-|
+## ![ico20] var
 
 Переменные - это контейнеры для хранения данных
 
-Для объявления переменной используется ключевое слово   `var`
+Для объявления переменной используется ключевое слово `var`
 
 При объявлении переменной ей можно сразу присвоить начальное значение:
 
 ```javascript
      var x = 5
 ```
-⚠️Если мы объявим переменные, но не присвоим им начальные значения:
+
+![warn-25] Если мы объявим переменные, но не присвоим им начальные значения:
+
 ```javascript
      var x, y, z
 ```
-то их значением будет   `undefined` 
 
-⚠️ Если мы не объявим переменную, но попытаемся обратиться к ней:
+то их значением будет   `undefined`
+
+
+![warn-25] Если мы не объявим переменную, но попытаемся обратиться к ней:
+
 ```javascript
 console.log ( sigma )
 ```
-то в консоли появится сообщение об ошибке:
+
+![err-20] то в консоли появится сообщение об ошибке:
+
 ```
-⛔️ Uncaught ReferenceError: sigma is not defined
+Uncaught ReferenceError: sigma is not defined
 ```
+
 Можно объявить сразу несколько переменных в одной строке, разделяя их запятой:
+
 ```javascript
 var person = "Сергей",  hobby = 'football',  age = 30
 ```
+
 или так:
+
 ```javascript
 var person = "Сергей",  
     hobby = 'football',  
     age = 30
 ```
 
-<a name="3"></a>
-## 📖 Правила построения имен переменных
+______________________________________________________________
 
-| [:arrow_heading_up:](#2) | <img width="800"/> | [:arrow_heading_down:](#4) |
-|-|-|-|
+## ![ico25] Правила построения имен переменных
 
-✋ Имена переменных могут содержать буквы, цифры, символы подчеркивания и знаки доллара
+![warn-25] Имена переменных могут содержать буквы, цифры, символы подчеркивания и знаки доллара
 
-✋ Имена переменных могут начинаться с буквы, сиволов `$` и `_`
+![warn-25] Имена переменных могут начинаться с буквы, сиволов `$` и `_`
 
-✋ Имена переменных чувствительны к регистру ( `y` и `Y` - разные переменные )
+![warn-25] Имена переменных чувствительны к регистру ( `y` и `Y` - разные переменные )
 
-⚠️ [Зарезервированные слова](https://www.w3schools.com/js/js_reserved.asp) не могут использоваться как имена переменных
+![warn-25] [Зарезервированные слова](https://www.w3schools.com/js/js_reserved.asp) не могут использоваться как имена переменных
 
-<a name="4"></a>
-## 📖 Типы данных ( typeof )
+______________________________________________________________
 
-| [:arrow_heading_up:](#3) | <img width="800"/> | [:arrow_heading_down:](#5) |
-|-|-|-|
+## ![ico25] Типы данных
 
-[:arrow_right_hook: Оператор typeof](https://github.com/garevna/js-course/wiki/typeof "Переход на другую страницу")
+[Оператор `typeof`](typeof.md "Переход на другую страницу")
 
-### 📖 строка 
-     ( 📌 тип данных: "string" )
-     заключается в двойные ( "Доброе утро" ) или одинарные ( 'My name is ...' ) кавычки
-     Внутри строки можно использовать кавычки, если они не совпадают с кавычками самой строки:
-```
+______________________________________________________________
+
+### ![ico20] строка
+
+###### тип данных: "string"
+
+заключается в двойные ( "Доброе утро" ) или одинарные ( 'My name is ...' ) кавычки
+
+Внутри строки можно использовать кавычки, если они не совпадают с кавычками самой строки:
+
+<table><tr><td><br/>
+
 'Посмотри слово "Бегемот" в словаре'
 "Посмотри слово 'Бегемот' в словаре"
-```
-### 📖 число 
-     ( 📌 тип данных: "number" )
-<pre>
-    записывается без кавычек, 
-    состоит из цифр, 
-    для отделения десятичных разрядов 
-    используется точка
-</pre>
+
+</td></tr></table>
+
+______________________________________________________________
+
+### ![ico20] число
+
+###### тип данных: "number"
+
+записывается без кавычек
+
+состоит из цифр
+
+для отделения десятичных разрядов используется точка
 
 ```javascript
-     53.25
+var x = 53.25
 ```
-### 📖 логическая переменная 
-     ( 📌 тип данных: "boolean" )
 
-<pre>
-    принимает только два возможных значения:  <b>true</b>  или  <b>false</b>
-    ( без кавычек, "<em>true</em>" - это уже строка )
-</pre>
+______________________________________________________________
 
-### 📖 undefined 
+### ![ico20] логическая переменная
 
-     ( 📌 тип данных: "undefined" )
+###### тип данных: "boolean"
 
-<pre>
-    Переменные часто объявляются без присваивания им начального значения
-    Если переменная объявлена без значения, ее значение будет <b>undefined</b>
-    ( без кавычек, "<em>undefined</em>" - это уже строка )
-</pre>
+принимает только два возможных значения:  **`true`**  или  **`false`**
 
-<a name="5"></a>
-## 📖 Динамическая типизация
+( без кавычек, "_true_" - это уже строка )
 
-| [:arrow_heading_up:](#4) | <img width="800"/> | [:arrow_heading_down:](#6) |
-|-|-|-|
-     
+
+______________________________________________________________
+
+### ![ico20] `undefined`
+
+###### тип данных: "undefined"
+
+Переменные часто объявляются без присваивания им начального значения
+
+Если переменная объявлена без значения, ее значение будет **`undefined`**
+
+( без кавычек, "_undefined_" - это уже строка )
+
+______________________________________________________________
+
+## ![ico25] Динамическая типизация
+
 В  JavaScript используется динамическая типизация данных
 
-Это означает, что тип данных переменной определяется при присваивании ей значения 
+Это означает, что тип данных переменной определяется при присваивании ей значения
 
 ```javascript
 var x = 0
@@ -142,28 +156,20 @@ console.log (x)            // в консоли будет   "lol"
 console.log ( typeof x)    // в консоли будет    "string"
 ```
 
-<a name="6"></a>
-## 📖 Спецификация ECMAScript
+______________________________________________________________
 
-| [:arrow_heading_up:](#5) | <img width="800"/> | [:arrow_heading_down:](#bottom) |
-|-|-|-|
+## ![ico25] Спецификация ECMAScript
 
-Последняя спецификация языка **ECMAScript** определяет семь типов данных:
+На сегодняшний день спека определяет семь типов данных:
 
->>#### шесть примитивных типов:
+* Boolean
+* Null
+* Undefined
+* Number
+* String
+* Symbol ( ES6 )
+* Object
 
-        ✅ Boolean
-        ✅ Null
-        ✅ Undefined
-        ✅ Number
-        ✅ String
-        ✅ Symbol (new in ECMAScript 6)
+______________________________________________________________
 
->>#### и тип 
-
-        ✅ Object
-
-| [:arrow_heading_up:](#6) | <a name="bottom"><img width="800"/></a> | [:arrow_double_up:](#1) |
-|-|-|-|
-
-[:briefcase: Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSd0-twHJZfk-bKNkk-mg7ELLH49d3GYjcahThqGJC7A7sAJZw/viewform)
+[![hw-30] Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSd0-twHJZfk-bKNkk-mg7ELLH49d3GYjcahThqGJC7A7sAJZw/viewform)
