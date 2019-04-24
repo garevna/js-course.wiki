@@ -1,20 +1,74 @@
-# :mortar_board: Приведение типов
+[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
+[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+[ico50]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-50.png
 
-[Неявное приведение типов](Implicit-type-conversion)
+[hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
+[hw-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-30.png
+[hw-40]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-40.png
 
-***
+[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
+[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
+[cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
+[cap-40]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-40.png
 
-### :mortar_board: Явное приведение типов
+[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
+[warn-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-30.png
+[warn-40]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-40.png
+
+[link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
+[link-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-25.png
+
+[err-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-20.png
+[err-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-25.png
+[err-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-30.png
+
+[file-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/pencil-20.png
+[file-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/pencil-25.png
+[file-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/pencil-30.png
+
+[dir-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/folder-20.png
+[dir-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/folder-25.png
+[dir-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/folder-30.png
+[dir-40]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/folder-40.png
+
+[bash-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/bash-20.png
+[bash-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/bash-25.png
+[bash-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/bash-30.png
+[bash-40]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/bash-40.png
+
+[git-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/github-20.png
+[git-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/github-25.png
+[git-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/github-30.png
+
+[wink-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/wink-20.png
+[wink-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/wink-25.png
+[wink-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/wink-30.png
+
+[point-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/point_up-20.png
+[point-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/point_up-25.png
+[point-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/point_up-30.png
+
+[ok-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/ok-20.png
+[ok-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/ok-25.png
+[ok-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/ok-30.png
+
+[super-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/super-20.png
+[super-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/super-25.png
+[super-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/super-30.png
+
+# ![ico25] [Приведение типов](data-types-conversion)
+
+## ![ico20] Явное приведение типов
 
 | [`string`](#string) | [`number`](#number) | [`boolean`](#boolean) | [`object`](#object) |
 |-|-|-|-|
 
-***
+____________________________________________________________________________________________
 
 Самый простой способ явного приведения данных произвольного типа к типу `string`, `number` или `boolean` - 
 использование встроенных одноименных функций `String()`,  `Number()`,  `Boolean()`
 
-:coffee: 1
+#### ![cap-25] 1
 
 ```javascript
 var x = "10"
@@ -23,7 +77,7 @@ Number ( x )    // 10
 
 вернет число 10
 
-:coffee: 2
+#### ![cap-25] 2
 
 ```javascript
 Number ( "туман" )
@@ -33,7 +87,7 @@ Number ( "туман" )
 
 что означает, что строка "туман" не может быть преобразована к числу
 
-:coffee: 3
+#### ![cap-25] 3
 
 ```javascript
 String ( 50 )   // "50"
@@ -41,7 +95,7 @@ String ( 50 )   // "50"
 
 вернет строку "50"
 
-:coffee: 4
+#### ![cap-25] 4
 
 ```javascript
 Boolean ( "50" )  // true
@@ -49,15 +103,15 @@ Boolean ( "50" )  // true
 
 вернет логическое значение  `true`
 
-***
+___________________________________________________________________________________________
 
 <a name="number"></a>
-#### :mortar_board: Явное приведение к типу `number`
+### ![ico20] Явное приведение к типу `number`
 
 | [`string`](#string) | [`boolean`](#boolean) | [`object`](#object) |
 |-|-|-|
 
-:warning: Во всех нижеперечисленных случаях результат будет **0**:
+![warn-30] Во всех нижеперечисленных случаях результат будет **0**:
 
 ```javascript
 Number ( null )    // 0
@@ -81,11 +135,11 @@ Number ( String.fromCharCode(13) )  // 0
 
 > `String.fromCharCode( cod )` возвращает символ, код которого равен **cod**
 
-:warning: `Number ( true )`  вернет 1
+![warn-30] `Number ( true )`  вернет 1
 
-:warning: В случаях, когда преобразовать выражение к числу невозможно, результат будет  **`NaN`** ( `Not a Number` ):
+![warn-30] В случаях, когда преобразовать выражение к числу невозможно, результат будет  **`NaN`** ( `Not a Number` ):
 
-:coffee:
+#### ![cap-25] 1
 
 ```javascript
 Number ( undefined )
@@ -96,9 +150,9 @@ Number ( NaN )
 Number ( {} )
 ```
 
-:warning:  Во всех остальных случаях результат будет  числом
+![warn-30]  Во всех остальных случаях результат будет  числом
 
-:coffee:
+#### ![cap-25] 2
 
 ```javascript
 Number ( 57 )            // вернет 57
@@ -123,15 +177,15 @@ parseFloat('3.14/5')    // 3.14
 
 Однако если строка начинается с символов, которые не могут быть приведены к числу, эти функции вернут **`NaN`**
 
-***
+_________________________________________________________________________________________________________________
 
 <a name="boolean"></a>
-#### :mortar_board: Явное приведение к типу `boolean`
+### ![ico20] Явное приведение к типу `boolean`
 
 | [`string`](#string) | [`number`](#number) | [`object`](#object) |
 |-|-|-|
 
-:warning: Во всех нижеперечисленных случаях результат будет  `false`:
+![warn-30] Во всех нижеперечисленных случаях результат будет  `false`:
 
 ```javascript
 Boolean ( "" ) 
@@ -143,16 +197,16 @@ Boolean ( undefined )
 Boolean ( false ) 
 ```
 
-:warning: Во всех остальных случаях результат будет  `true`
+![warn-30] Во всех остальных случаях результат будет  `true`
 
 При приведении строки к булевому типу действует простое правило: 
 
 если длина строки равна 0, то возвращается `false`, в противном случае - `true`
 
-***
+_______________________________________________________________________________________
 
 <a name="string"></a>
-#### :mortar_board: Явное приведение к типу `string`
+### ![ico20] Явное приведение к типу `string`
 
 | [`number`](#number) | [`boolean`](#boolean) | [`object`](#object) |
 |-|-|-|
@@ -182,10 +236,10 @@ Number(16).toString(16)  // "10"
 Number(58).toString(16)  // "3a"
 ```
 
-***
+________________________________________________________________________________________________
 
 <a name="object"></a>
-#### :mortar_board: Явное приведение к типу `object`
+### ![ico20] Явное приведение к типу `object`
 
 | [`string`](#string) | [`number`](#number) | [`boolean`](#boolean) |
 |-|-|-|
@@ -217,15 +271,16 @@ Object ( y )
 ```
 Преобразования не будет, поскольку тип данных переменной **y** уже `object`
 
-***
+______________________________________________________________________________________________
 
 | [`string`](#string) | [`number`](#number) | [`boolean`](#boolean) | [`object`](#object) |
 |-|-|-|-|
 
-***
+______________________________________________________________________________________________
 
-#### [:briefcase: Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSdFHuyyukF2rmA04BN1AmS5MCNXWgQmR5t7mmxyTpzdBZVGGw/viewform)
+#### [![hw-30] Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSdFHuyyukF2rmA04BN1AmS5MCNXWgQmR5t7mmxyTpzdBZVGGw/viewform)
 
-***
-| [:link: w3schools](https://www.w3schools.com/jsref/jsref_infinity.asp) | [:link: Equality in JavaScript](https://dorey.github.io/JavaScript-Equality-Table/unified/) |
+___________________________________________________________________________________________________________
+
+| [![link-20] w3schools](https://www.w3schools.com/jsref/jsref_infinity.asp) | [![link-20] Equality in JavaScript](https://dorey.github.io/JavaScript-Equality-Table/unified/) |
 |-|-|
