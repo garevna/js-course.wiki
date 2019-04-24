@@ -1,26 +1,40 @@
+[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
+[hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
+[hw-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-30.png
+[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
+[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
+[link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
+[err-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-20.png
+[file-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/pencil-20.png
+[dir-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/folder-20.png
+[bash-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/bash-20.png
+[git-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/github-20.png
+[wink-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/wink-20.png
+[point-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/point_up-20.png
+[point-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/point_up-30.png
+[ok-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/ok-20.png
+[super-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/super-20.png
+
 <a name="toc-top"></a>
 ## JS
-  * [Введение](introduction)
+  
 
-Перекличка
+| ![point-30] Перекличка | [FEA](https://docs.google.com/forms/d/e/1FAIpQLScGN1NIrWMu42sr3lVGOzf3KHd4099eSnRHMOokIpnjXKSSjw/viewform) | [FS](https://docs.google.com/forms/d/e/1FAIpQLScBwPdTMDFxSP_m7Yen_ZQnLxNrFlAtPbIO967VZXjkJf_LVg/viewform) |
+|-|-|-|
 
-  * [✋️ FEA](https://docs.google.com/forms/d/e/1FAIpQLScGN1NIrWMu42sr3lVGOzf3KHd4099eSnRHMOokIpnjXKSSjw/viewform)
-  * [✋️ FS](https://docs.google.com/forms/d/e/1FAIpQLScBwPdTMDFxSP_m7Yen_ZQnLxNrFlAtPbIO967VZXjkJf_LVg/viewform)
-
-Регистрация ДЗ
-
-  * [🔗 FEA](https://docs.google.com/forms/d/e/1FAIpQLScoUhG6mHKhnPYZKBbjocQ496LjCZkkPYLV8Mudu4DIK6UjFQ/viewform)
-  * [🔗 FS](https://docs.google.com/forms/d/e/1FAIpQLSfOSdwsiPYl1NO2hnzv6vEp4On2X03sU2RafmnLQrWE_1znzA/viewform)
+| ![hw-30] Регистрация ДЗ | [FEA](https://docs.google.com/forms/d/e/1FAIpQLScoUhG6mHKhnPYZKBbjocQ496LjCZkkPYLV8Mudu4DIK6UjFQ/viewform) | [FS](https://docs.google.com/forms/d/e/1FAIpQLSfOSdwsiPYl1NO2hnzv6vEp4On2X03sU2RafmnLQrWE_1znzA/viewform) |
+|-|-|-|
 
 ______________________________________________________________________________________
 
-|    |    |    |    |
-|:-: |:-: |:-: |:-: |
-|  [1](#toc-1) |  [2](#toc-2) |  [3](#toc-3) |  [4](#toc-4) |
-|  [5](#toc-5) |  [6](#toc-6) |  [7](#toc-7) |  [8](#toc-8) |
-|  [9](#toc-9) | [10](#toc-10) | [11](#toc-11) | [12](#toc-12) |
-| [13](#toc-13) | [14](#toc-14) | [15](#toc-15) | [16](#toc-16) |
-| [17](#toc-17) | [18](#toc-18) | |
+* [Введение](introduction)
+
+| | | | | |
+|:-: |:-: |:-: |:-: |:-: |
+|  [1](#toc-1) |  [2](#toc-2) |  [3](#toc-3) |  [4](#toc-4) | [5](#toc-5) |
+| [6](#toc-6) |  [7](#toc-7) |  [8](#toc-8) | [9](#toc-9) | [10](#toc-10) |
+| [11](#toc-11) | [12](#toc-12) | [13](#toc-13) | [14](#toc-14) | [15](#toc-15) |
+| [16](#toc-16) | [17](#toc-17) | [18](#toc-18) | [19](#toc-19) |
 
 ______________________________________________________________________________________
 
@@ -44,7 +58,7 @@ ________________________________________________________________________________
   * [Свойство length](length)
   * [Оператор цикла for](for)
   * [UTF-8](UTF-8)
-  * [:briefcase: Homework](hw-01)
+  * [![hw-20] Homework](hw-01)
 
 ______________________________________________________________________________________
 
@@ -57,18 +71,18 @@ ________________________________________________________________________________
 
 * [Приведение типов](data-types-conversion)
 * [NaN | null | Infinity](NaN-null-Infinity)
-* [:large_orange_diamond: BigInt (ES10)](BigInt)
+* [BigInt (ES10)](BigInt)
 * [Функции](function)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#function)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#function)
 * [Методы](method)
 * [Методы строк](Strings-methods)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#stringMethods)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#stringMethods)
 * [Методы массивов](Array-methods)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#arrayMethods)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#arrayMethods)
 * [Date ()](Date-constructor)
-* [:clipboard: Самостоятельная работа](self-work-02)
-* [:briefcase: Практика (XSS)](XSS)
-* [:briefcase: Homework](hw-02)
+* [![hw-20] Самостоятельная работа](self-work-02)
+* [![hw-20] Практика (XSS)](XSS)
+* [![hw-20] Homework](hw-02)
 
 ______________________________________________________________________________________
 
@@ -80,13 +94,13 @@ ________________________________________________________________________________
 |-|-|-|
 
 * [Циклы while и do...while](while)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#while)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#while)
 * [Циклы for...of и for...in](for-of-and-for-in)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#for-in-for-of)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#for-in-for-of)
 * [Параметры по умолчанию](default-params-values)
 * [Объект function](function-object)
-* [:briefcase: Практика](practice-03)
-* [:briefcase: Homework](https://github.com/garevna/js-course/wiki/hw-03)
+* [![hw-20] Практика](practice-03)
+* [![hw-20] Homework](https://github.com/garevna/js-course/wiki/hw-03)
 
 ______________________________________________________________________________________
 
@@ -101,11 +115,11 @@ ________________________________________________________________________________
 * [Литерал объекта](object-literal)
 * [Унаследованные свойства](inherited-properties)
 * [Конструктор](constructor)
-* [Модель наследования<sup>:small_red_triangle:</sup>](inheritance-model)
+* [Модель наследования](inheritance-model)
 * [Публичные и приватные свойства](public-and-private-properties)
 * [Оператор in](operator-in)
-* [:coffee: 1](inheritance-model-sample-1)
-* [:briefcase: Homework](hw-04)
+* [![cap-20] 1](inheritance-model-sample-1)
+* [![hw-20] Homework](hw-04)
 
 ______________________________________________________________________________________
 
@@ -119,11 +133,11 @@ ________________________________________________________________________________
 * [Вычисляемые свойства](get-and-set)
 * [Биндинг и карринг](call-apply-bind)
 * [Метод valueOf](valueOf)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#valueOf)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#valueOf)
 * [Конструктор Error](Error)
 * [Оператор switch](switch)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#switch)
-* [:briefcase: Homework](hw-05)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#switch)
+* [![hw-20] Homework](hw-05)
 
 ______________________________________________________________________________________
 
@@ -138,7 +152,7 @@ ________________________________________________________________________________
 * [Oбъект document](document)
 * [Типы узлов дерева DOM](NodeTypes)
 * [Элементы DOM](DOM-elements)
-* [:briefcase: Homework](hw-06)
+* [![hw-20] Homework](hw-06)
 
 ______________________________________________________________________________________
 
@@ -150,9 +164,9 @@ ________________________________________________________________________________
 |-|-|-|
 
 * [События  DOM](Event)
-* [:mortar_board: Элементы форм](forms)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#forms)
-* [:briefcase: Homework](hw-07)
+* [Элементы форм](forms)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#forms)
+* [![hw-20] Homework](hw-07)
 
 ______________________________________________________________________________________
 
@@ -164,14 +178,14 @@ ________________________________________________________________________________
 |-|-|-|
 
 * [Стрелочные функции](arrowFunction)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#arrowFunctions)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#arrowFunctions)
 * [Функциональщина в JS](functionality)
 * [Таймеры](setTimeout)
 * [Замыкание](closure)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#closures)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#closures)
 * [Рекурсия](recursion)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#recursion)
-* [:briefcase: Homework](hw-08)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#recursion)
+* [![hw-20] Homework](hw-08)
 
 ______________________________________________________________________________________
 
@@ -185,11 +199,11 @@ ________________________________________________________________________________
 * Итерирующие методы массивов
     * [Принцип работы](arrayIterators-principle)
     * [Методы](arrayIterators-methods)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#arrayIterationMethods)
-* [:coffee: Примеры](lesson-08-samples)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#arrayIterationMethods)
+    * [![cap-20] Примеры](lesson-08-samples)
 * [Тестирование производительности](JS-heap-memory-allocation)
 * [SHA](SHA)
-* [:briefcase: Homework](hw-09)
+* [![hw-20] Homework](hw-09)
 
 ______________________________________________________________________________________
 
@@ -203,9 +217,9 @@ ________________________________________________________________________________
 
 * [let | const](let-const)
 * [Методы Object](Object-static-props)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#Object)
-    * [:briefcase: Object.create()](https://garevna.github.io/js-quiz/#Object.create)
-* [:briefcase: Homework](hw-10)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#Object)
+    * [![hw-20] Object.create()](https://garevna.github.io/js-quiz/#Object.create)
+* [![hw-20] Homework](hw-10)
 
 ______________________________________________________________________________________
 
@@ -220,9 +234,9 @@ ________________________________________________________________________________
 * [curl](curl)
 * [XMLHttpRequest](XMLHttpRequest)
 * [CSRF](CSRF)
-* [Promise:small_red_triangle:](Promise)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#promise)
-* [:briefcase: Homework](hw-11)
+* [Promise](Promise)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#promise)
+* [![hw-20] Homework](hw-11)
 
 ______________________________________________________________________________________
 
@@ -234,12 +248,12 @@ ________________________________________________________________________________
 |-|-|-|
 
 * [Fetch API](fetch)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#fetch)
-* [CORS:small_red_triangle:](CORS)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#fetch)
+* [CORS](CORS)
 * [cookie](cookie)
 * [localStorage](localStorage)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#localStorage)
-* [:briefcase: Homework](hw-12)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#localStorage)
+* [![hw-20] Homework](hw-12)
 
 ______________________________________________________________________________________
 
@@ -254,11 +268,11 @@ ________________________________________________________________________________
 * [ReadableStream](ReadableStream)
 * [ArrayBuffer](ArrayBuffer)
 * [FileReader](FileReader)
-* [:mortar_board: File API](File-API)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#file-API)
+* [File API](File-API)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#file-API)
 * [FormData](FormData)
-* [:coffee: Пример](formData-sample)
-* [:briefcase: Homework](hw-13)
+* [![hw-20] Пример](formData-sample)
+* [![hw-20] Homework](hw-13)
 
 ______________________________________________________________________________________
 
@@ -272,13 +286,13 @@ ________________________________________________________________________________
 * [Размеры и прокрутка элемента](scroll)
 * [Event Loop](event-loop)
 * [async | await](async-await)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#async)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#async)
 * [API](API)
 * [REST | HATEOAS](REST)
-* [:briefcase: Упражнения](JSON-placeholder)
-* [:briefcase: Практика](JSON-server)
-* [:briefcase: fake chat](Fake-chat)
-* [:briefcase: Homework](hw-14)
+* [![hw-20] JSON placeholder](JSON-placeholder)
+* [![hw-20] JSON server](JSON-server)
+* [![hw-20] fake chat](Fake-chat)
+* [![hw-20] Homework](hw-14)
 
 ______________________________________________________________________________________
 
@@ -298,8 +312,8 @@ ________________________________________________________________________________
     * [super](Class-super)
     * [static](Class-static)
     * [ get & set ](Class-get-set)
-    * [:coffee:](Class-sample)
-* [:briefcase: Homework](hw-15)
+    * [![cap-20] Пример](Class-sample)
+* [![hw-20] Homework](hw-15)
 
 ______________________________________________________________________________________
 
@@ -312,10 +326,10 @@ ________________________________________________________________________________
 
 * [Фабричные методы](fabric)
 * [Деструктуризация](Destructuring)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#destructuring)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#destructuring)
 * [Генераторы и итераторы](generators-and-iterators)
-    * [:briefcase: Тесты](https://garevna.github.io/js-quiz/#gen)
-* [:briefcase: Homework](hw-16)
+    * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#gen)
+* [![hw-20] Homework](hw-16)
 
 ______________________________________________________________________________________
 
@@ -333,8 +347,8 @@ ________________________________________________________________________________
 * [whenDefined](whenDefined)
 * [&lt;template>](template)
 * [slot](slot)
-* [:coffee: Пример](https://github.com/garevna/game/wiki)
-* [:briefcase: Homework](hw-17)
+* [![cap-20] Пример](https://github.com/garevna/game/wiki)
+* [![hw-20] Homework](hw-17)
 
 ______________________________________________________________________________________
 
@@ -347,18 +361,18 @@ ________________________________________________________________________________
 
 * [npm](npm)
 * [webpack](webpack)
-* [:briefcase: Упражнение 1](webpack-1)
+* [![hw-20] Упражнение 1](webpack-1)
 * [ES6 модули](ES6-modules)
-    * [:large_orange_diamond: **ES10** import](ES-modules-ES10)
-* [:briefcase: Упражнение 2](webpack-2)
+    * [**ES10** import](ES-modules-ES10)
+* [![hw-20] Упражнение 2](webpack-2)
 * [--mode | --watch](webpack-options)
-* [:briefcase: Упражнение 3](webpack-3)
-* [:briefcase: Упражнение 4](webpack-4)
-* [:briefcase: Упражнение 5](webpack-5)
-* [:briefcase: Упражнение 6](webpack-6)
-* [:briefcase: Упражнение 7](webpack-7)
-* [:briefcase: Упражнение 8](webpack-8)
-* [:briefcase: Homework](hw-18)
+* [![hw-20] Упражнение 3](webpack-3)
+* [![hw-20] Упражнение 4](webpack-4)
+* [![hw-20] Упражнение 5](webpack-5)
+* [![hw-20] Упражнение 6](webpack-6)
+* [![hw-20] Упражнение 7](webpack-7)
+* [![hw-20] Упражнение 8](webpack-8)
+* [![hw-20] Homework](hw-18)
 
 ______________________________________________________________________________________
 
@@ -371,7 +385,7 @@ ________________________________________________________________________________
 
 * Паттерны проектирования
     * [Обозреватель](pattern-Observer)
-* [:briefcase: Homework](hw-19)
+* [![hw-20] Homework](hw-19)
 ______________________________________________________________________________________
 
 | [:arrow_heading_up:](#toc-3) | <a name="toc-bottom"><img width="800"/></a> | [:arrow_double_up:](#toc-top) |
@@ -381,21 +395,21 @@ ________________________________________________________________________________
 
 <a name="toc-19"></a>
 
-###### :mortar_board: Дополнительно
+###### ![ico20] Дополнительно
 
-* [:point_up: **SOLID**](SOLID)
-* [ESlinter](linter)
-* [:pushpin: **Performance**](performance)
-* [:pushpin: **Memory allocation**](https://youtu.be/nDNEiu_xwf0)
-* [:pushpin: **Websockets**](websocket)
+* [**SOLID**](SOLID)
+* [**ESlinter**](linter)
+* [**Performance**](performance)
+* [**Memory allocation**](https://youtu.be/nDNEiu_xwf0)
+* [**Websockets**](websocket)
 
-###### :ledger: Справочная инфо
+###### ![dir-20] Справочная инфо
 
-* [:notebook: **Git Bush**](Git-Bush)
-* [:notebook: **TCP/IP**](TCP-IP)
-* [:notebook: **_localhost_**](localhost)
-* [:link: **_Коды символов_**](https://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)
+* [![bash-20] **Git Bush**](Git-Bush)
+* [![file-20] **TCP/IP**](TCP-IP)
+* [![file-20] **_localhost_**](localhost)
+* [![link-20] **_Коды символов_**](https://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)
 
 ______________________________________________________________________________________
 
-###### [:open_file_folder: ECMAScript](ECMAScript)
+###### [![dir-20] ECMAScript](ECMAScript)
