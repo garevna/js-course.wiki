@@ -1,78 +1,97 @@
-# :mortar_board: Логические выражения
+[footer]: https://github.com/garevna/js-course/raw/master/images/a-level-ico.png?raw=true
+[me40]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/myPhoto-40.png "Ⓒ Irina Fylyppova ( garevna ) 2019"
+[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
+[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+[hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
+[hw-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-30.png
+[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
+[cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
+[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
+[link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
+[err-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-20.png
+[err-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-25.png
+[err-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-30.png
+[reload]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/reload.png
+[file-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/pencil-20.png
 
-* [`Логические значения`](#logic-value)
-* [`Операторы сравнения`](#comparison-operators)
-* [`Логические операции`](#logic-operations)
-* [`Логические выражения`](#logic-expression)
 
-***
+# ![ico25] Логические выражения
 
-<a name="logic-value"></a>
+Выражение "_Яблоко красное и круглое_" можно разложить на два выражения:
 
-## 📖 Логические значения
+* "_Яблоко красное_"
+* "_Яблоко круглое_"
+
+которые называются **операндами**, а "_и_" является логической операцией
+
+Каждое из этих двух выражений будет либо верно, либо нет
+
+Выражение: "_Яблоко красное и круглое_" будет правдой тогда и только тогда, когда верно то, что яблоко красное, и то, что яблоко круглое
+
+Выражение: "_Завтра будет контрольная или диктант_" будет справедливо в любом из случаев: либо если будет диктант, либо если будет контрольная
+
+Выражение: "_Моя кузина не умеет петь_" будет ложным, если кузина хорошо поет
+
+Поэтому все вышеперечисленное является логическими выражениями
+
+Однако выражения:
+
+* "_Пять и восемь_"
+* "_Селедка или семга_"
+
+не являются логическими, поскольку операнды ( "_пять_", "_восемь_", "_селедка_", "_семга_", ) логических операций "_и_" и "_или_" не являются логическими выражениями
+
+
+## ![ico25] Логические значения
 
 Логических значений всего два:  **`true`** (истина)  и  **`false`**  (ложь)
 
-***
+_________________________________________________________________________
 
-<a name="comparison-operators"></a>
-
-| [`Логические операции`](#logic-operations) | [`Логические выражения`](#logic-expression) |
-|-|-|
-
-## 📖 Операторы сравнения
+## ![ico25] Операторы сравнения
 
 Сравнивают две переменных ( или два выражения ) и возвращают логическое значение
 
 | Оператор | Описание |
 |:-:|:-|
-| **`==`** | `нестрогое равенство  ( равенство значений )` |
-| **`===`** | `строгое равенство ( равенство значений и типов данных )` |
-| **`!=`** | `нестрогое неравенство ( значения не равны )` |
-| **`!==`** | `строгое неравенство ( сравниваются не только  значения, но и типы данных )` |
-| **`>`** | `больше` |
-| **`<`** | `меньше` |
-| **`>=`** | `больше или равно` |
-| **`<=`** | `меньше или равно` |
+| **`==`** | <sup>нестрогое равенство  ( равенство значений )</sup> |
+| **`===`** | <sup>строгое равенство ( равенство значений и типов данных )</sup> |
+| **`!=`** | <sup>нестрогое неравенство ( значения не равны )</sup> |
+| **`!==`** | <sup>строгое неравенство ( сравниваются не только  значения, но и типы данных )</sup> |
+| **`>`** | <sup>больше</sup> |
+| **`<`** | <sup>меньше</sup> |
+| **`>=`** | <sup>больше или равно</sup> |
+| **`<=`** | <sup>меньше или равно</sup> |
 
-:coffee:
+#### ![cap-20] 1
 
 ```javascript
 var x = 5
 ```
 | Выражение | Результат |
 |:-:|:-:|
-| `x == 8` | `false` |
-| `x == 5` | `true` |
-| `x == "5"` | `true` |
-| `x === 5` | `true` |
-| `x === "5"` | `false` |
-| `x != 8` | `true` |
-| `x !== 5` | `false` |
-| `x !== "5"` | `true` |
-| `x !== 8` | `true` |
-| `x > 8` | `false` |
-| `x < 8` | `true` |
-| `x >= 8` | `false` |
-| `x <= 8` | `true` |
-| `x <= 5` | `true` |
-| `x >= 5` | `true` |
+| `x == 8` | <sup>false</sup> |
+| `x == 5` | <sup>true</sup> |
+| `x == "5"` | <sup>true</sup> |
+| `x === 5` | <sup>true</sup> |
+| `x === "5"` | <sup>false</sup> |
+| `x != 8` | <sup>true</sup> |
+| `x !== 5` | <sup>false</sup> |
+| `x !== "5"` | <sup>true</sup> |
+| `x !== 8` | <sup>true</sup> |
+| `x > 8` | <sup>false</sup> |
+| `x < 8` | <sup>true</sup> |
+| `x >= 8` | <sup>false</sup> |
+| `x <= 8` | <sup>true</sup> |
+| `x <= 5` | <sup>true</sup> |
+| `x >= 5` | <sup>true</sup> |
 
-***
+_________________________________________________________________________
 
-<a name="logic-operations"></a>
+## ![ico25] Логические операции
 
-| [`Логические значения`](#logic-value) | [`Операторы сравнения`](#comparison-operators) | [`Логические выражения`](#logic-expression) |
-|-|-|-|
-
-## 📖 Логические операции
-
-<a name="and"></a>
-
-| [`\|\|`](#or) | [`!`](#not) |
-|-|-|
-
-### :clipboard: &&
+| <h1>&&</h1> |
+|-|
 
 ###### логическое "И"
 
@@ -83,19 +102,19 @@ false && true    //    false
 false && false   //    false
 ```
 
-:coffee: 1
+#### ![cap-20] 2
 
 ```javascript
 5 > 8 && 4 < 5   // false  
-// explanation: 
+// explanation:
 5 > 8            // false,
 4 < 5            // true,
 false && true    // false
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 2
+#### ![cap-20] 3
 
 ```javascript
 8 > 5 && 4 < 5   // true
@@ -105,9 +124,9 @@ false && true    // false
 true && true     // true
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 3
+#### ![cap-20] 4
 
 ```javascript
 var    x = 4,    y = 10,    z = 8
@@ -119,9 +138,9 @@ z < y            // true,
 false && true    // false
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 4
+#### ![cap-20] 5
 
 ```javascript
 x < y && z < y   // true
@@ -131,17 +150,12 @@ z < y            // true,
 true && true     // true
 ```
 
-***
+_________________________________________________________________________
 
-<a name="or"></a>
+| <h1>||</h1> |
+|-|
 
-| [`&&`](#and) | [`!`](#not) |
-|-|-|
-
-### :clipboard: ||
-
-
-логическое "*ИЛИ*"
+###### логическое "_ИЛИ_"
 
 ```javascript
 true  || true    //    true
@@ -150,7 +164,7 @@ false || true    //    true
 false || false   //    false
 ```
 
-:coffee: 1
+#### ![cap-20] 6
 
 ```javascript
 5 > 8 || 4 < 5   // true
@@ -160,9 +174,9 @@ false || false   //    false
 false || true    // true
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 2
+#### ![cap-20] 7
 
 ```javascript
 5 > 8 || 4 > 5   // false
@@ -172,9 +186,9 @@ false || true    // true
 false || false   // false
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 3
+#### ![cap-20] 8
 
 ```javascript
 var  x = 4,  y = 10,  z = 8
@@ -188,9 +202,9 @@ z < y            // true,
 false || true    // true
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 4
+#### ![cap-20] 9
 
 ```javascript
 x > y || z > y   // false
@@ -202,14 +216,10 @@ z > y            // false,
 false || false   // false
 ```
 
-***
+_________________________________________________________________________
 
-<a name="not"></a>
-
-| [`&&`](#and) | [`\|\|`](#or) |
-|-|-|
-
-### :clipboard: !
+| <h1>!</h1> |
+|-|
 
 ###### Логическое отрицание
 
@@ -218,9 +228,9 @@ false || false   // false
 !false  // true
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 1
+#### ![cap-20] 10
 
 ```javascript
 !(5 > 8)    // true
@@ -231,9 +241,9 @@ false || false   // false
 !false     // true
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 2
+#### ![cap-20] 11
 
 ```javascript
 !(5 > 4)   // false
@@ -244,28 +254,23 @@ false || false   // false
 !true      // false
 ```
 
-***
+_________________________________________________________________________
 
-| [`&&`](#and) | [`\|\|`](#or) | [`!`](#not) |
-|-|-|-|
-
-***
-
-:raised_hand: для логических значений **x**, а так же значений **`null`**, **`NaN`**, **`undefined`**
+![warn-25] для логических значений **x**, а так же значений **`null`**, **`NaN`**, **`undefined`**
 
 ```javascript
 x || !x    // всегда  true
 ```
 
-:raised_hand: для логических значений **x**
+![warn-25] для логических значений **x**
 
 ```javascript
 x && !x    // всегда  false
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 3
+#### ![cap-20] 12
 
 ```javascript
 var x = undefined
@@ -273,9 +278,9 @@ var y = x || !x       // true
 var z = x && !x       // undefined
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 4
+#### ![cap-20] 13
 
 ```javascript
 var x = null
@@ -283,9 +288,9 @@ var y = x || !x       // true
 var z = x && !x       // null
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 5
+#### ![cap-20] 14
 
 ```javascript
     var x = NaN
@@ -293,12 +298,9 @@ var z = x && !x       // null
     var z = x && !x       // -->  NaN
 ```
 
-| [`&&`](#and) | [`\|\|`](#or) | [`!`](#not) |
-|-|-|-|
+_________________________________________________________________________
 
-***
-
-:coffee: 6
+#### ![cap-20] 15
 
 ```javascript
 var x = 5
@@ -306,9 +308,9 @@ var y = x || !x       // 5
 var z = x && !x       // false
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 7
+#### ![cap-20] 16
 
 ```javascript
 var x = "h"
@@ -316,9 +318,9 @@ var y = x || !x       // "h"
 var z = x && !x       // false
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 8
+#### ![cap-20] 17
 
 ```javascript
 var x = ""        // ( пустая строка )
@@ -326,9 +328,9 @@ var y = x || !x   // true
 var z = x && !x   // ""
 ```
 
-***
+_________________________________________________________________________
 
-:coffee: 9
+#### ![cap-20] 18
 
 ```javascript
 var  x = 4,  y = 10
@@ -341,26 +343,16 @@ x > y        // false,
 !( false )   // true
 ```
 
-***
+_________________________________________________________________________
 
-| [`&&`](#and) | [`\|\|`](#or) | [`!`](#not) |
-|-|-|-|
-
-***
-
-<a name="logic-expression"></a>
-
-| [`Логические значения`](#logic-value) | [`Операторы сравнения`](#comparison-operators) | [`Логические операции`](#logic-operations) |
-|-|-|-|
-
-## 📖 Логические выражения
+## ![ico25] Логические выражения
 
 
 Логические выражения - это конструкции из переменных и/или констант, связанных между собой операторами сравнения и/или логическими операторами
 
 Логические выражения принимают значения **`true`** или **`false`**
 
-###### :coffee: Примеры логических выражений
+###### ![cap-20] Примеры логических выражений
 
 ```javascript
 x >= y
@@ -370,22 +362,18 @@ y != x  // значение y не равно значению x
 y !== x // или значение y не равно значению x,
             // или тип данных y не совпадает с типом данных x
 
-y != x 
+y != x
 y !== x
 
 x > 8 && y === 5
 typeof x === "number" || x === null
 !x === y
 ```
-***
 
-| [`Логические значения`](#logic-value) | [`Операторы сравнения`](#comparison-operators) | [`Логические операции`](#logic-operations) | [`Логические выражения`](#logic-expression) |
-|-|-|-|-|
+_________________________________________________________________________
 
-***
+### [![hw-30] Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSexcuOpJS2d0KNNU1qTUlD5Exnf0FGI9Wb9d2I5YvViwuSKDA/viewform)
 
-### [:briefcase: Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSexcuOpJS2d0KNNU1qTUlD5Exnf0FGI9Wb9d2I5YvViwuSKDA/viewform)
+_________________________________________________________________________
 
-***
-
-[:link: w3schools](https://www.w3schools.com/js/js_comparisons.asp)
+[![link-20] w3schools](https://www.w3schools.com/js/js_comparisons.asp)
