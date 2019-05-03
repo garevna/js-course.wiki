@@ -328,6 +328,8 @@ const clients = [
 
 ```js
 function createSetOfObjects ( object = {} ) {
+    if ( !object || ( typeof object !== "object" && typeof object !== "string" ) )
+        return new Set ( {} )
     object[Symbol.iterator] = function* () {
         for ( let prop in this ) 
             yield JSON.stringify ( this [prop] )
