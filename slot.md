@@ -1,23 +1,21 @@
 [ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
 [ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
 
-[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
-[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
-[cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
+[cap]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
 
-[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
+[warn]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
 
-[wink-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/wink-25.png
+[wink]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/wink-25.png
 
 # ![ico25] slot
 
 Классная фича, которая позволяет динамически изменять контент элемента
 
-![warn-25] Поддержка в браузерах еще не полная, **Edge** пока догоняет вечнозеленые 
+![warn] Поддержка в браузерах еще не полная, **Edge** пока догоняет вечнозеленые 
 
 <table><tr><td>
 
-#### ![cap-25] 1
+#### ![cap] 1
 
 Пример с именованным слотом
 
@@ -137,3 +135,8 @@ document.body.appendChild (
 )
 ```
 </td></tr></table>
+
+_____________________________________________________________________________________________
+
+| [![cap] 2](https://repl.it/@garevna/web-component) |
+|-|
