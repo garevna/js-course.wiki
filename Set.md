@@ -324,7 +324,7 @@ const clients = [
 ]
 ```
 
-Напилим функцию, которая возвращает нам структуру данных с уникальными клиентами из массива **`clients`**:
+Напилим функцию, которая возвращает нам структуру данных с уникальными клиентами из массива **`clients`**, но сохраненными в виде JSON-строки:
 
 ```js
 function createSetOfObjects ( object = {} ) {
@@ -332,11 +332,7 @@ function createSetOfObjects ( object = {} ) {
         for ( let prop in this ) 
             yield JSON.stringify ( this [prop] )
     }
-    let result = new Set ( object )
-    result.forEach (
-        item => item = JSON.parse ( item )
-    )
-    return result
+    return new Set ( object )
 }
 
 let uniqueClients = createSetOfObjects ( clients )
@@ -350,4 +346,26 @@ console.log ( uniqueClients )
 ► Set(2) {"{"name":"Stephan","job":"java-developer"}", "{"name":"Margaret","job":"markup-developer"}"}
 ```
 
-Все получилось ![wink]
+Попробуем добавить запись:
+
+```js
+uniqueClients.add ( JSON.stringify ( clients[0] ) )
+```
+
+Поскольку такая запись уже существует, добавление не произошло
+
+Давайте выведем записи:
+
+```js
+for ( let item of uniqueClients ) 
+    console.log ( JSON.parse ( item ) )
+
+// ► {name: "Stephan", job: "java-developer"}
+// ► {name: "Margaret", job: "markup-developer"}
+```
+
+Все работает, но, очевидно, нужно писать "обертку" для нашего объекта,
+
+чтобы при добавлении новых объектов они сначала превращались в JSON-строку,
+
+а при итерировании объекта возвращались распарсенные значения
