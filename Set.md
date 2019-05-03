@@ -179,3 +179,48 @@ console.log ( usersNewSet )
 ```
 
 то дублирующиеся ссылки будут исключены
+
+_________________________________________________________________________________________
+
+#### ![cap] Объекты
+
+Создадим итерабельный объект **`human`** и убедимся, что дублирующиеся значения будут исключены:  
+
+```js
+const human = {
+    a: "Alex",
+    b: "Mary",
+    c: "Helen",
+    d: "Nicolas",
+    e: "Jeck",
+    f: "Henry",
+    i: "Mary",
+    g: "Alex"
+}
+
+human[Symbol.iterator] = function* () {
+    for ( let prop in this )
+        yield this [prop]
+}
+
+const humanSet = new Set ( human )
+
+console.log ( humanSet )
+```
+
+###### humanSet
+
+```
+▼ Set(6) {"Alex", "Mary", "Helen", "Nicolas", "Jeck", …}
+    size: 6
+  ► __proto__: Set
+  ▼ [[Entries]]: Array(6)
+     ▼ 0: "Alex"
+          value: "Alex"
+     ► 1: "Mary"
+     ► 2: "Helen"
+     ► 3: "Nicolas"
+     ► 4: "Jeck"
+     ► 5: "Henry"
+       length: 6
+```
