@@ -347,7 +347,8 @@ ________________________________________________________________________________
 * [whenDefined](whenDefined)
 * [&lt;template>](template)
 * [slot](slot)
-* [![cap-20] Пример](https://github.com/garevna/game/wiki)
+* [![cap-20] 1](https://repl.it/@garevna/web-component)
+* [![cap-20] 2](https://github.com/garevna/game/wiki)
 * [![hw-20] Homework](hw-17)
 
 ______________________________________________________________________________________
