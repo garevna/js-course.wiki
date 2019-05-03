@@ -33,6 +33,8 @@
 
 Создает итерабельный объект с уникальными элементами
 
+из **_итерабельного_** объекта 
+
 #### ![cap] new Set
 
 ```js
@@ -224,3 +226,128 @@ console.log ( humanSet )
      ► 5: "Henry"
        length: 6
 ```
+
+________________________________________________________________________________________
+
+#### ![cap] Создадим функцию
+
+которая будет создавать структуру данных с уникальными элементами из переданного ей "материала"
+
+```js
+function createSet ( object = {} ) {
+    function createIterator () {
+        object[Symbol.iterator] = function* () {
+            for ( let prop in this ) yield this [prop]
+        }
+    }
+   Array.isArray ( object ) || object[Symbol.iterator] ?
+       null : createIterator()
+   
+   return new Set ( object )
+}
+```
+
+Теперь опробуем ее в действии:
+
+```js
+console.log (
+    createSet ( { a: 1, b: 4, c:5, d: 4, e: 5 } )
+)
+// ► Set(3) {1, 4, 5}
+
+console.log ( createSet () )
+// ► Set(0) {}
+
+console.log (
+    createSet ( [ 5, 5, 4, 7, 8, 4, 7, 9, 8 ] )
+)
+// ► Set(5) {5, 4, 7, 8, 9}
+
+console.log ( createSet ( "A9h4G8=45*hG///19*74-78" ) )
+// ▼ Set(13) {"A", "9", "h", "4", "G", …}
+//     size: (...)
+//   ► __proto__: Set
+//   ▼ [[Entries]]: Array(13)
+//       ► 0: "A"
+//       ► 1: "9"
+//       ► 2: "h"
+//       ► 3: "4"
+//       ► 4: "G"
+//       ► 5: "8"
+//       ► 6: "="
+//       ► 7: "5"
+//       ► 8: "*"
+//       ► 9: "/"
+//       ► 10: "1"
+//       ► 11: "7"
+//       ► 12: "-"
+//         length: 13
+```
+
+Если же мы хотим оставить только уникальные символы в строке, то можно так:
+
+```js
+console.log (
+    Array.from (
+        createSet ( "A9h4G8=45*hG///19*74-78" )
+    ).join ("") 
+)
+
+// A9h4G8=5*/17-
+```
+________________________________________________________________________________________________
+
+Но остается вопрос, как заставить работать Set с объектами в качестве элементов структуры данных
+
+#### ![cap] Массив объектов
+
+Поиграем с массивом объектов **`clients`**
+
+```js
+const clients = [
+    {
+        name: "Stephan",
+        job: "java-developer"
+    },
+    {
+        name: "Margaret",
+        job: "markup-developer"
+    },
+    {
+        name: "Stephan",
+        job: "java-developer"
+    },
+    {
+        name: "Margaret",
+        job: "markup-developer"
+    }
+]
+```
+
+Напилим функцию, которая возвращает нам структуру данных с уникальными клиентами из массива **`clients`**:
+
+```js
+function createSetOfObjects ( object = {} ) {
+    object[Symbol.iterator] = function* () {
+        for ( let prop in this ) 
+            yield JSON.stringify ( this [prop] )
+    }
+    let result = new Set ( object )
+    result.forEach (
+        item => item = JSON.parse ( item )
+    )
+    return result
+}
+
+let uniqueClients = createSetOfObjects ( clients )
+
+console.log ( uniqueClients )
+```
+
+Результат:
+
+```console
+► Set(2) {"{"name":"Stephan","job":"java-developer"}", "{"name":"Margaret","job":"markup-developer"}"}
+```
+
+Все получилось ![wink]
