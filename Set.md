@@ -69,7 +69,7 @@ console.log ( Array.from ( sample ) )
   ► __proto__: Object
 ```
 
-#### ![cap] sample.values()
+#### ![cap] values()
 
 **`sample.values()`** создает и возвращает объект итератора
 
@@ -86,7 +86,7 @@ while ( !done ) {
 
 В консоль будут выведены все значения, находящиеся в объекте **`sample`**
 
-#### ![cap] sample.add()
+#### ![cap] add()
 
 Добавляет новое значение в объект, если его там нет
 
@@ -104,7 +104,7 @@ console.log ( sample )
 // ► Set(4) {5, 1, 3, 8, 7}
 ```
 
-#### ![cap] sample.delete()
+#### ![cap] delete()
 
 Удаляет значение, если оно есть в объекте, и возвращает `true`
 
@@ -120,3 +120,62 @@ sample.delete ( 7 )
 console.log ( sample ) 
 // ► Set(4) {5, 1, 3, 8}
 ```
+
+__________________________________________________________________________________________________
+
+#### ![cap] Ссылки
+
+Мы знаем, что массивы и объекты передаются по ссылке
+
+Поэтому **`userSet`** будет содержать все объекты из массива **`users`**,
+
+хотя содержимое объектов дублируется
+
+```js
+const users = [
+    {
+        name: "Stephan",
+        job: "java-developer"
+    },
+    {
+        name: "Margaret",
+        job: "markup-developer"
+    },
+    {
+        name: "Stephan",
+        job: "java-developer"
+    },
+    {
+        name: "Margaret",
+        job: "markup-developer"
+    }
+]
+
+const userSet = new Set ( users )
+
+console.log ( userSet )
+```
+
+Однако если мы сделаем так:
+
+```js
+const user1 = {
+    name: "Stephan",
+    job: "java-developer"
+}
+
+const user2 = {
+    name: "Margaret",
+    job: "markup-developer"
+}
+
+const usersDoubled = [
+    user1, user2, user1, user1, user2
+]
+
+const usersNewSet = new Set ( usersDoubled )
+
+console.log ( usersNewSet )
+```
+
+то дублирующиеся ссылки будут исключены
