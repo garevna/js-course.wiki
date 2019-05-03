@@ -372,6 +372,7 @@ for ( let item of uniqueClients )
 
 а при итерировании объекта возвращались распарсенные значения
 
+```js
 class UnicElements {
     constructor ( object = {} ) {
         if ( !object || ( typeof object !== "object" && typeof object !== "string" ) )
