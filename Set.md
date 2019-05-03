@@ -358,6 +358,7 @@ uniqueClients.add ( JSON.stringify ( clients[0] ) )
 
 Давайте выведем записи:
 
+```js
 for ( let item of uniqueClients ) 
     console.log ( JSON.parse ( item ) )
 
