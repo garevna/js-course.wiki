@@ -437,6 +437,7 @@ testObject.next()
 
 Теперь посмотрим на удаление объектов:
 
+```js
 testObject.delete({name:"Google", job: "developer"})
 
 testObject.next()
