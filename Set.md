@@ -358,7 +358,6 @@ uniqueClients.add ( JSON.stringify ( clients[0] ) )
 
 Давайте выведем записи:
 
-```js
 for ( let item of uniqueClients ) 
     console.log ( JSON.parse ( item ) )
 
@@ -371,3 +370,82 @@ for ( let item of uniqueClients )
 чтобы при добавлении новых объектов они сначала превращались в JSON-строку,
 
 а при итерировании объекта возвращались распарсенные значения
+
+class UnicElements {
+    constructor ( object = {} ) {
+        if ( !object || ( typeof object !== "object" && typeof object !== "string" ) )
+            return new Set ( {} )
+        object[Symbol.iterator] = function* () {
+            for ( let prop in this ) 
+                yield JSON.stringify ( this [prop] )
+        }
+        this.data = new Set ( object )
+        this.data[Symbol.iterator] = this.data.values()
+    }
+    next () {
+        let current = this.data[Symbol.iterator].next()
+        return current.done ? null : JSON.parse ( current.value )
+    }
+    add ( newElem ) {
+        this.data.add ( JSON.stringify ( newElem ) )
+        this.data[Symbol.iterator] = this.data.values()
+    }
+    delete ( elem ) {
+        this.data.delete ( JSON.stringify ( elem ) )
+        this.data[Symbol.iterator] = this.data.values()
+    }
+}
+
+const testObject = new UnicElements ( clients )
+```
+
+Теперь опробуем, как работает наш декорированный экземпляр **`testObject`**
+
+Сначала посмотрим на работу итератора:
+
+```js
+testObject.next()
+// {name: "Stephan", job: "java-developer"}
+testObject.next()
+// {name: "Margaret", job: "markup-developer"}
+testObject.next()
+// null
+```
+
+Все, дошли до конца
+
+Теперь посмотрим, как добавляются новые объекты
+
+Попробуем добавить один и тот же объект несколько раз:
+
+```js
+testObject.add({name:"Google", job: "developer"})
+testObject.add({name:"Google", job: "developer"})
+testObject.add({name:"Google", job: "developer"})
+
+testObject.next()
+// {name: "Stephan", job: "java-developer"}
+testObject.next()
+// {name: "Margaret", job: "markup-developer"}
+testObject.next()
+// {name: "Google", job: "developer"}
+testObject.next()
+// null
+```
+
+Все норм, объект добавился только один раз
+
+Теперь посмотрим на удаление объектов:
+
+testObject.delete({name:"Google", job: "developer"})
+
+testObject.next()
+// {name: "Stephan", job: "java-developer"}
+testObject.next()
+// {name: "Margaret", job: "markup-developer"}
+testObject.next()
+// null
+```
+
+Все в порядке, объект благополучно удален ![wink]
+
