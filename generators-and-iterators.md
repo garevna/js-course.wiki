@@ -498,4 +498,29 @@ let getAvatar = avaGenerator ()
 ```
 ________________________________________________________________________________________________________
 
+##### :coffee: 13 ( yield* )
+
+```javascript
+const iterator1 = function* ( arg ) {
+        while ( true ) {
+            yield arg++
+        }
+}
+
+const iterator2 = (
+    function* ( arg ) {
+        while ( true ) {
+            arg < 5 ? yield arg++ : yield* iterator1(50)
+        }
+    }
+)(0)
+
+
+document.body.onclick = function ( event ) {
+    let iter = iterator2.next()
+    console.log ( iter.value )
+}
+```
+________________________________________________________________________________________________________
+
 ### [:briefcase: Тесты](https://garevna.github.io/js-quiz/#gen)
