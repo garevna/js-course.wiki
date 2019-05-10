@@ -547,6 +547,7 @@ document.body.onclick = function ( event ) {
 }
 ```
 
+
 ___________________________________________________________________________________________________
 
 ##### :coffee: 15 ( return() )
@@ -575,5 +576,21 @@ document.body.onclick = function ( event ) {
 ```
 
 ___________________________________________________________________________________________________
+
+##### :coffee: 16 ( yield* )
+
+```javascript
+const generator = function* () {
+    yield* [ 5, 4, 3, 2, 1 ]
+    yield* "API"
+    yield* arguments
+}
+
+const iterator = generator ( 10, 20, 30 )
+
+document.body.onclick = function ( event ) {
+    console.log ( iterator.next().value )
+}
+```___________________________________________________________________________________________________
 
 ### [:briefcase: Тесты](https://garevna.github.io/js-quiz/#gen)
