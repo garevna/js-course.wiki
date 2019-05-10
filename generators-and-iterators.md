@@ -521,6 +521,59 @@ document.body.onclick = function ( event ) {
     console.log ( iter.value )
 }
 ```
-________________________________________________________________________________________________________
+
+_____________________________________________________________________________________________________________
+
+##### :coffee: 14 ( yield* )
+
+```javascript
+const generator1 = function* ( arg ) {
+    while ( true ) {
+        arg++ < 5 ? yield "generator1: " + arg : yield* generator2()
+    }
+}
+
+function* generator2() {
+    while ( true ) {
+        Math.random() > 0.3 ? yield "generator2" : yield* generator1(0)
+    }
+}
+const iterator2 = generator2 (3)
+
+
+document.body.onclick = function ( event ) {
+    let iter = iterator2.next()
+    console.log ( iter.value )
+}
+```
+
+___________________________________________________________________________________________________
+
+##### :coffee: 15 ( return() )
+
+```javascript
+const generator1 = function* () {
+    while ( true ) {
+        let x = Math.round ( Math.random() * 10 )
+        x > 5 ? yield "generator1: " + x : yield* generator2()
+    }
+}
+
+function* generator2() {
+    while ( true ) {
+        Math.random() > 0.3 ? yield "generator2" : yield* generator1()
+    }
+}
+const iterator = generator2 (3)
+
+
+document.body.onclick = function ( event ) {
+    let iter = iterator.next()
+    console.log ( iter.value )
+    if ( iter.value === "generator1: 8" ) iterator.return()
+}
+```
+
+___________________________________________________________________________________________________
 
 ### [:briefcase: Тесты](https://garevna.github.io/js-quiz/#gen)
