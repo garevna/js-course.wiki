@@ -591,6 +591,9 @@ const iterator = generator ( 10, 20, 30 )
 document.body.onclick = function ( event ) {
     console.log ( iterator.next().value )
 }
-```___________________________________________________________________________________________________
+```
+
+___________________________________________________________________________________________________
+
 
 ### [:briefcase: Тесты](https://garevna.github.io/js-quiz/#gen)
