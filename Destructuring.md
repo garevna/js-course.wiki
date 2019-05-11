@@ -25,9 +25,11 @@
     который мы деструктурируем
 
 ###### Массивы
+
 * При деструктуризации массива переменные в левой части оператора присваивания должны перечисляться в **квадратных** скобках
 
-:coffee: :one:
+#### :coffee: 1
+
 ```javascript
 const fruits = [ "банан", "апельсин", "киви" ]
 let [ var1, var2, var3 ] = fruits
@@ -36,8 +38,11 @@ console.info ( var1 )   // "банан"
 console.info ( var2 )   // "апельсин"
 console.info ( var3 )   // "киви"
 ```
-:coffee: :two:
+
+#### :coffee: 2
+
 ###### обмен значениями между переменными 
+
 ```javascript
 let x = 5, y = 7, z = 9
 [ x, y, z ] = [ y, z, x ]
@@ -47,8 +52,10 @@ console.info ( y )  // 9
 console.info ( z )  // 5
 ```
 
-:coffee: :three:
+#### :coffee: 3
+
 ###### Функция getArr возвращает массив
+
 ```javascript
 let getArr = deg => [ Math.sin ( deg ), Math.cos ( deg ) ]
 ```
@@ -59,7 +66,9 @@ let [ sin30, cos30 ] = getArr ( Math.PI/3 )
 console.info ( sin30 )  // 0.8660254037844386
 console.info ( cos30 )  // 0.5
 ```
-:coffee: :three:
+
+#### :coffee: 4
+
 ###### выборка
 ```javascript
 let getAngleData = 
@@ -70,7 +79,9 @@ let getAngleData =
         Math.atan ( deg ) 
     ]
 ```
+
 ###### Вызовем эту функцию, но "пропустим" возвращаемое ею значение тангенса угла:
+
 ```javascript
 let [ sin30, cos30, , arctg30 ] = getAngleData ( Math.PI/3 )
 
@@ -80,12 +91,14 @@ console.info ( arctg30 )  // 0.808448792630022
 ```
 
 ###### Объекты
+
 Если мы деструктурируем объект, то переменные в левой части оператора присваивания будут перечисляться в **фигурных** скобках
 
 :warning: При этом имена переменных должны совпадать с именами свойств объекта<br/>
 ( порядок следования не имеет значения )
 
 :coffee:
+
 ```javascript
 const user = { 
     name: "Georg", 
@@ -102,6 +115,7 @@ console.info ( stars )  // 5
 :warning: :one:
 
 если при деструктуризации объекта переменные в левой части оператора присваивания были объявлены ранее, то все выражение нужно заключить в круглые скобки:
+
 ```javascript
 let name, age
 
@@ -143,14 +157,16 @@ let {
 console.log( login )       // "Ivan"
 console.log( speciality )  // "слесарь"
 ```
+
 ***
+
 ## spread ( `...` )
 
 Оператор **`...`** позволяет получить:
 * результат деструктуризации массива
 * остаток от дестуктурированного массива
 
-:coffee: :one:
+#### :coffee: 1
 
 ###### функция  _getAngleData_  возвращает массив
 
@@ -186,7 +202,7 @@ func ( ...getAngleData ( Math.PI/3 ) )
 // 0.808448792630022
 ```
 
-:coffee: :two:
+#### :coffee: 2
 
 ###### получим остаток массива, возвращаемого функцией _getAngleData_, в массив _rest30_
 
@@ -198,7 +214,7 @@ console.log ( rest30 )
 // (3) [0.5000000000000001, 1.7320508075688767, 0.808448792630022]
 ```
 
-:coffee: :three:
+#### :coffee: 3
 
 ###### разметка
 
@@ -235,7 +251,7 @@ console.log ( forth )   // <p class="paragraph">4</p>
 
 ***
 
-:coffee: :four:
+#### :coffee: 4
 
 ###### Разметка
 
@@ -275,7 +291,7 @@ var [ demo, btnReg, btnSignIn, nameElem, passElem, title ] =
 
 ***
 
-:coffee: :five:
+#### :coffee: 5
 
 Посчитаем, сколько раз встречается каждый символ в строке
 
@@ -307,6 +323,41 @@ lettersCounter ( "htkolkhlfottko" )
   ► __proto__: Object
 ```
 
-***
+____________________________________________________________________________________________
+
+### Other samples
+
+#### :coffee: 1
+
+```javascript
+function func ( a, b, c ) {
+    console.log ( a + b + c )
+}
+
+var user = { a: 5, b: 8, c: 13 }
+user [ Symbol.iterator ] = function* () {
+    yield this.a
+    yield this.b
+    yield this.c
+}
+
+func ( ...user )
+```
+
+#### :coffee: 2
+
+```javascript
+var x = [ ..."012345" ]
+
+var x = { ..."012345" }
+
+function func ( a, b, c ) {
+    console.log ( a*1 + b*1 + c*1 )
+}
+
+func ( ..."578" )
+```
+____________________________________________________________________________________________
+
 
 ### [:briefcase: Тесты](https://garevna.github.io/js-quiz/#destructuring)
