@@ -366,6 +366,21 @@ func ()
 
 func ( { a: 5, b: 7, c: 8 } )
 ```
+
+#### Упражнение
+
+Что может вернуть следующий код ( все варианты ):
+
+```javascript
+function first () {
+    return Math.random() > 0.5 ? "First" : ""
+}
+function second () {
+    return Math.random() < 0.5 ? "second" : ""
+}
+
+second() || console.log ( ...[first(),second()] )
+```
 ____________________________________________________________________________________________
 
 
