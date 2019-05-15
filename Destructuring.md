@@ -249,7 +249,7 @@ console.log ( third )   // <p class="paragraph">3</p>
 console.log ( forth )   // <p class="paragraph">4</p>
 ```
 
-***
+__________________________________________________________________
 
 #### :coffee: 4
 
@@ -284,9 +284,9 @@ var title = document.getElementById ( "title" )
 ###### Альтернативный вариант
 
 ```javascript
-var ids = [ "demo", "registration", "sign-in", "name", "pass", "title" ]
-var [ demo, btnReg, btnSignIn, nameElem, passElem, title ] = 
-    ids.map ( item => document.getElementById ( item ) )
+let [ demo, btnReg, btnSignIn, nameElem, passElem, title ] = 
+    [ "demo", "registration", "sign-in", "name", "pass", "title" ]
+        .map ( item => document.getElementById ( item ) )
 ```
 
 ***
