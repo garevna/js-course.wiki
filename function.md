@@ -4,6 +4,8 @@
     ✅ Параметры и аргументы функции
     ✅ Вызов функции
 
+________________________________________________________________________________________
+
 ## :mortar_board: function declaration
 
 Объявление функции начинается с ключевого слова  **_`function`_**, после которого ( через пробел ) следует имя функции ( правила те же, что для имен переменных )
@@ -28,7 +30,47 @@ function grow ( param1, param2, ... ) {
 ```
 >> ```здесь param1, param2, и т.д. - это формальные параметры функции```
 
-***
+________________________________________________________________________________________
+
+## :mortar_board: function expression
+
+Где бы ни было объявление функции ( function declaration ), функция будет доступна в любом месте кода:
+
+```js
+console.log ( func )
+func( "Hello" )
+
+var func = function ( arg ) {
+    console.log ( arg )
+}
+```
+
+Выражение вычисляется в том месте, где оно находится
+
+При использовании выражений ( function expression ) функция будет доступна только после того, как будут выполнены строки кода, в котором она объявляется:
+
+```js
+console.log ( func ) // undefined
+
+var func = function ( arg ) {
+    ...
+}
+```
+
+#### :coffee: 1
+
+```js
+console.log ( repeat )
+console.log ( say )
+
+function repeat ( str ) {
+    console.log ( str.repeat(5) )
+}
+var say = function ( message ) {
+    console.log ( message )
+}
+```
+________________________________________________________________________________________
 
 ## :mortar_board: Аргументы функции
 
@@ -44,7 +86,7 @@ function grow ( param1, param2, ... ) {
     то недостающие аргументы получат значение undefined, 
     что может привести к ошибке в процессе выполнения кода
 
-#### :coffee: :one:
+#### :coffee: 2
 
 ###### Объявление функции:
 
@@ -84,7 +126,7 @@ var  a = 2,
 
 Функция может возвращать значения с помощью оператора  **_`return`_**
 
-#### :coffee: :two:
+#### :coffee: 3
 
 ###### Объявление функции:
 
@@ -105,7 +147,7 @@ var  a = 2,    b = 8,    w = multiply ( a, b )
 //  2 * 8 * 10 = 160
 ```
 
-***
+________________________________________________________________________________________
 
 | [:briefcase: Тесты](https://garevna.github.io/js-quiz/#function) | [:link: w3schools](https://www.w3schools.com/js/js_function_definition.asp) | [:link: MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function) |
 |-|-|-|
