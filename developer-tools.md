@@ -11,9 +11,9 @@
 [cap-30]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
 [cap-40]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
 
-[warn-25]: https://github.com/garevna/js-course/blob/master/ico/warning-25.png
-[warn-30]: https://github.com/garevna/js-course/blob/master/ico/warning-25.png
-[warn-40]: https://github.com/garevna/js-course/blob/master/ico/warning-25.png
+[warn-25]: https://github.com/garevna/js-course/blob/master/ico/warning.png
+[warn-30]: https://github.com/garevna/js-course/blob/master/ico/warning.png
+[warn-40]: https://github.com/garevna/js-course/blob/master/ico/warning.png
 
 [link-20]: https://github.com/garevna/js-course/blob/master/ico/link-20.png
 [link-25]: https://github.com/garevna/js-course/blob/master/ico/link-25.png
