@@ -1,16 +1,14 @@
-[footer]: https://github.com/garevna/js-course/raw/master/images/a-level-ico.png?raw=true
-[me40]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/myPhoto-40.png "Ⓒ Irina Fylyppova ( garevna ) 2019"
-[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
-[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
-[hw-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-30.png
-[cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
-[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
-[link-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-25.png
-[err-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-20.png
-[err-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-25.png
-[err-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-30.png
+[ico20]: https://github.com/garevna/js-course/blob/master/ico/a-level-20.png
+[ico25]: https://github.com/garevna/js-course/blob/master/ico/a-level-25.png
+[hw-30]: https://github.com/garevna/js-course/blob/master/ico/briefcase-30.png
+[cap-30]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
+[warn-25]: https://github.com/garevna/js-course/blob/master/ico/warning-25.png
+[link-25]: https://github.com/garevna/js-course/blob/master/ico/link-25.png
+[err-20]: https://github.com/garevna/js-course/blob/master/ico/no_entry-20.png
+[err-25]: https://github.com/garevna/js-course/blob/master/ico/no_entry-25.png
+[err-30]: https://github.com/garevna/js-course/blob/master/ico/no_entry-30.png
 
-[apple]: https://github.com/garevna/a-level-js-lessons/blob/master/ico/other/apple.png?raw=true
+[apple]: https://github.com/garevna/js-course/blob/master/ico/other/apple.png?raw=true
 
 
 # ![ico25] Условные операторы
