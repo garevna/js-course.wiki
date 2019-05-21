@@ -44,7 +44,7 @@
 [wink-25]: https://github.com/garevna/js-course/blob/master/ico/wink-25.png
 [wink-30]: https://github.com/garevna/js-course/blob/master/ico/wink-30.png
 
-[point-20]: https://github.com/garevna/js-course/blob/master/ico//point_up-20.png
+[point-20]: https://github.com/garevna/js-course/blob/master/ico/point_up-20.png
 [point-25]: https://github.com/garevna/js-course/blob/master/ico/point_up-25.png
 [point-30]: https://github.com/garevna/js-course/blob/master/ico/point_up-30.png
 
