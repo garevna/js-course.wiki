@@ -3,7 +3,7 @@
 
 [cap]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
 
-[warn]: https://github.com/garevna/js-course/blob/master/ico/warning-25.png
+[warn]: https://github.com/garevna/js-course/blob/master/ico/warning.png
 
 [wink]: https://github.com/garevna/js-course/blob/master/ico/wink-25.png
 
