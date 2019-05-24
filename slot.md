@@ -1,11 +1,11 @@
-[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
-[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+[ico20]: https://github.com/garevna/js-course/blob/master/ico/a-level-20.png
+[ico25]: https://github.com/garevna/js-course/blob/master/ico/a-level-25.png
 
-[cap]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
+[cap]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
 
-[warn]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
+[warn]: https://github.com/garevna/js-course/blob/master/ico/warning-25.png
 
-[wink]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/wink-25.png
+[wink]: https://github.com/garevna/js-course/blob/master/ico/wink-25.png
 
 # ![ico25] slot
 
