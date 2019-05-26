@@ -1,24 +1,24 @@
-[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
-[link-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-25.png
+[ico20]: https://github.com/garevna/js-course/blob/master/ico/a-level-20.png
+[link-25]: https://github.com/garevna/js-course/blob/master/ico/link-20.png
 
-[bash-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/bash-20.png
-[bash-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/bash-25.png
+[bash-20]: https://github.com/garevna/js-course/blob/master/ico/bash-20.png
+[bash-25]: https://github.com/garevna/js-course/blob/master/ico/bash-25.png
 
-[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
-[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
+[cap-20]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
+[cap-25]: https://github.com/garevna/js-course/blob/master/ico/coffee-25.png
 
-[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
-[warn-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-30.png
+[warn-25]: https://github.com/garevna/js-course/blob/master/ico/warning.png
+[warn-30]: https://github.com/garevna/js-course/blob/master/ico/warning.png
 
-[dir-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/folder-20.png
-[dir-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/folder-25.png
-[dir-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/folder-30.png
+[dir-20]: https://github.com/garevna/js-course/blob/master/ico/folder-20.png
+[dir-25]: https://github.com/garevna/js-course/blob/master/ico/folder-25.png
+[dir-30]: https://github.com/garevna/js-course/blob/master/ico/folder-30.png
 
-[npm-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/npm-20.png
-[npm-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/npm-25.png
-[npm-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/npm-30.png
-[npm-40]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/npm-40.png
-[npm-50]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/npm-50.png
+[npm-20]: https://github.com/garevna/js-course/blob/master/ico/npm-20.png
+[npm-25]: https://github.com/garevna/js-course/blob/master/ico/npm-25.png
+[npm-30]: https://github.com/garevna/js-course/blob/master/ico/npm-30.png
+[npm-40]: https://github.com/garevna/js-course/blob/master/ico/npm-40.png
+[npm-50]: https://github.com/garevna/js-course/blob/master/ico/npm-50.png
 
 [npm]: https://lh5.googleusercontent.com/2FfCuZPJhm_n2X-WXG_jfSFI-KLNUNs2_2FknRMEsD0hZDqLFprSadHU0HWXmHj74VljRiCJ6grDmpMZt-05vjwouVLO_ZZ65F1N_P28hyVzQWn7eMAfq2mWieGiDOxPrNUpaeFHvy8fcQc
 [bush]: https://github.com/garevna/js-course/blob/master/images/git-bush-ico.png?raw=true
