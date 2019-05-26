@@ -22,7 +22,7 @@
 
 [npm]: https://lh5.googleusercontent.com/2FfCuZPJhm_n2X-WXG_jfSFI-KLNUNs2_2FknRMEsD0hZDqLFprSadHU0HWXmHj74VljRiCJ6grDmpMZt-05vjwouVLO_ZZ65F1N_P28hyVzQWn7eMAfq2mWieGiDOxPrNUpaeFHvy8fcQc
 [bush]: https://github.com/garevna/js-course/blob/master/images/git-bush-ico.png?raw=true
-[wink-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/wink-20.png
+[wink-20]: https://github.com/garevna/js-course/blob/master/ico/wink-20.png
 
 # ![npm-50] npm
 
