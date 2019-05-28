@@ -1,14 +1,14 @@
-[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
-[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
-[cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
-[link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
-[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
-[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
-[yes-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/yes-30.png
-[wink-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/wink-25.png
-[hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
-[hw-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-30.png
-[hw-40]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-40.png
+[cap-20]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
+[cap-25]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
+[cap-30]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
+[link-20]: https://github.com/garevna/js-course/blob/master/ico/link-20.png
+[ico20]: https://github.com/garevna/js-course/blob/master/ico/a-level-20.png
+[ico25]: https://github.com/garevna/js-course/blob/master/ico/a-level-25.png
+[yes-30]: https://github.com/garevna/js-course/blob/master/ico/yes-30.png
+[wink-25]: https://github.com/garevna/js-course/blob/master/ico/wink-25.png
+[hw-20]: https://github.com/garevna/js-course/blob/master/ico/briefcase-20.png
+[hw-30]: https://github.com/garevna/js-course/blob/master/ico/briefcase-30.png
+[hw-40]: https://github.com/garevna/js-course/blob/master/ico/briefcase-40.png
 
 <a name="top"></a>
 # ![ico25] Модель наследования JS
