@@ -1,17 +1,18 @@
 :one:
 
 ```javascript
-let clock = document.body.appendChild(
-    document.createElement ( "h1" )
+var p = document.body.appendChild(
+    document.createElement("p")
 )
 
-var counter = 0
-while ( counter++ < 100 ) {
-    setTimeout (
-        () => clock.innerText = new Date().toLocaleString().split(", ")[1],
-        1000 * counter
-    )
+var counter = 100
+function timer() {
+    if ( !counter-- ) return p.remove()
+    p.innerText = new Date().toLocaleTimeString()
+    setTimeout ( timer, 1000 )
 }
+
+timer()
 ```
 
 _________________________________________________________
