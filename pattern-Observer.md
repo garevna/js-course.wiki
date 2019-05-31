@@ -1,21 +1,19 @@
-[footer]: https://github.com/garevna/js-course/raw/master/images/a-level-ico.png?raw=true
-[me30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/myPhoto-30.png "Ⓒ Irina Fylyppova ( garevna ) 2019"
+[ico20]: https://github.com/garevna/js-course/blob/master/ico/a-level-20.png
+[ico25]: https://github.com/garevna/js-course/blob/master/ico/a-level-25.png
+[ico30]: https://github.com/garevna/js-course/blob/master/ico/a-level-30.png
 
-[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
-[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+[hw-20]: https://github.com/garevna/js-course/blob/master/ico/briefcase-20.png
+[link-20]: https://github.com/garevna/js-course/blob/master/ico/link-20.png
+[dir-20]: https://github.com/garevna/js-course/blob/master/ico/folder-20.png
 
-[hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
-[link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
-[dir-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/folder-20.png
-
-[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
-[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
-[cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
+[cap-20]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
+[cap-25]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
+[cap-30]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
 
 
-# ![me30] Паттерны проектирования
+# ![ico25] Паттерны проектирования
 
-## ![ico25] Observer
+## ![ico20] Observer
 
 Разберем конкретную ситуацию, в которой можно применить этот паттерн
 
