@@ -1,29 +1,29 @@
-[question]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/question-25.png
-[yes-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/yes-25.png
-[yes-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/yes-30.png
+[question]: https://github.com/garevna/js-course/blob/master/ico/question-25.png
+[yes-25]: https://github.com/garevna/js-course/blob/master/ico/yes-25.png
+[yes-30]: https://github.com/garevna/js-course/blob/master/ico/yes-30.png
 
-[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
-[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+[ico20]: https://github.com/garevna/js-course/blob/master/ico/a-level-20.png
+[ico25]: https://github.com/garevna/js-course/blob/master/ico/a-level-25.png
 
-[hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
-[hw-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-30.png
+[hw-20]: https://github.com/garevna/js-course/blob/master/ico/briefcase-20.png
+[hw-30]: https://github.com/garevna/js-course/blob/master/ico/briefcase-30.png
 
-[cap]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
+[cap]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
 
-[warn]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
-[link]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
-[error]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/no_entry-20.png
+[warn]: https://github.com/garevna/js-course/blob/master/ico/warning.png
+[link]: https://github.com/garevna/js-course/blob/master/ico/link-20.png
+[error]: https://github.com/garevna/js-course/blob/master/ico/no_entry-20.png
 
-[file]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/pencil-20.png
-[dir]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/folder-20.png
-[wink]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/wink-20.png
+[file]: https://github.com/garevna/js-course/blob/master/ico/pencil-20.png
+[dir]: https://github.com/garevna/js-course/blob/master/ico/folder-20.png
+[wink]: https://github.com/garevna/js-course/blob/master/ico/wink-20.png
 
-[point]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/point_up-20.png
-[ok]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/ok-20.png
-[super]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/super-20.png
-[green-ok]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/green-ok-20.png
+[point]: https://github.com/garevna/js-course/blob/master/ico/point_up-20.png
+[ok]: https://github.com/garevna/js-course/blob/master/ico/ok-20.png
+[super]: https://github.com/garevna/js-course/blob/master/ico/super-20.png
+[green-ok]: https://github.com/garevna/js-course/blob/master/ico/green-ok-20.png
 
-[search]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/search-20.png
+[search]: https://github.com/garevna/js-course/blob/master/ico/search-20.png
 
 # ![ico25] Set
 
