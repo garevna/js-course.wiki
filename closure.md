@@ -4,7 +4,44 @@
 
 [Замыкание](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures) - это комбинация: функция + лексическая среда, в которой эта функция была объявлена
 
-***
+Если функция возвращает функцию, то Lexical Environment родительской функции попадает в цепочку областей видимости дочерней функции
+
+Т.е. все аргументы, полученные родительской функцией при вызове, а так же все переменные и функции, объявленные в ней, будут доступны дочерней функции ( она их "видит" )
+
+Однако больше нигде они доступны не будут, поскольку являются локальными
+
+:coffee: **1**
+
+~~~js
+function parent ( arg ) {
+  var frog = "I'm frog"
+  return function () {
+    console.log ( arg, frog )
+  }
+}
+
+var child = parent ( "Hello! " )
+~~~
+
+Вызовем дочернюю функцию:
+
+~~~js
+child()  // Hello!  I'm frog
+~~~
+
+:coffee: **2**
+
+~~~js
+var parent = message => () => console.log ( message )
+
+var hello = parent ( "Hello!" )
+var welcome = parent ( "Welcome!" )
+
+hello()    // Hello!
+welcome()  // Welcome!
+~~~
+
+______________________________________________
 
 #### :mortar_board: IIFE
 
@@ -26,7 +63,8 @@ Immediately Invoked Function Expression
 
 Теперь ссылка на переменную **_message_** существует только в контексте возвращаемой функции
 
-:coffee:
+:coffee: **3**
+
 ```javascript
 var func = ( function ( arg ) {
     var message = arg
@@ -38,12 +76,15 @@ var func = ( function ( arg ) {
 func ( "Дима" )
 func ( "Николай" )
 ```
-***
+
+________________________________
+
 #### :warning: Function
 
 Функции, созданные конструктором **Function**, :heavy_exclamation_mark: не создают замыкания
 
-:coffee:
+:coffee: **4**
+
 ```javascript
 var __var__ = "Global Scope"
 
@@ -62,5 +103,6 @@ function functionDeclaration() {
 functionConstructor()()   // Global Scope
 functionDeclaration()()   // Closured Scope 
 ```
-***
+_____________________________________________
+
 ### [:briefcase: Тесты](https://garevna.github.io/js-quiz/#closures)
