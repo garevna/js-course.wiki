@@ -41,6 +41,42 @@ hello()    // Hello!
 welcome()  // Welcome!
 ~~~
 
+Иногда альтернативой замыканию является другой механизм - _карринг_:
+
+:coffee: **3**
+
+~~~js
+var parent = message => console.log ( message )
+
+var hello = parent.bind ( null, "Hello!" )
+var welcome = parent.bind ( null, "Welcome!" )
+
+hello()    // Hello!
+welcome()  // Welcome!
+~~~
+
+:coffee: **4**
+
+~~~js
+function parent ( num ) {
+    var alpha = 0
+    var omega = num
+    return () => omega > alpha ? 
+           omega-- - alpha++ : null
+}
+
+var child = parent ( 20 )
+~~~
+
+Теперь каждый очередной вызов функции **child** будет возвращать новое число меньше предыдущего на 2
+и так до тех пор, пока возвращаемое значение больше 0
+
+~~~js
+child() // 20
+child() // 18
+...
+~~~
+
 ______________________________________________
 
 #### :mortar_board: IIFE
@@ -63,7 +99,7 @@ Immediately Invoked Function Expression
 
 Теперь ссылка на переменную **_message_** существует только в контексте возвращаемой функции
 
-:coffee: **3**
+:coffee: **5**
 
 ```javascript
 var func = ( function ( arg ) {
@@ -83,7 +119,7 @@ ________________________________
 
 Функции, созданные конструктором **Function**, :heavy_exclamation_mark: не создают замыкания
 
-:coffee: **4**
+:coffee: **6**
 
 ```javascript
 var __var__ = "Global Scope"
