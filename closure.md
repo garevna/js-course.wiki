@@ -58,9 +58,8 @@ welcome()  // Welcome!
 :coffee: **4**
 
 ~~~js
-function parent ( num ) {
+function parent ( omega ) {
     var alpha = 0
-    var omega = num
     return () => omega > alpha ? 
            omega-- - alpha++ : null
 }
