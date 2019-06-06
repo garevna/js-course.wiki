@@ -60,7 +60,7 @@ let changeClass = ( classname, styleString ) => ( Array.from ( document.styleShe
     .filter ( sheet => !sheet.href )
         .map (
             sheet => Array.from ( sheet.cssRules )
-                    .filter ( rule => rule.selectorText === `.{classname}` )
+                    .filter ( rule => rule.selectorText === `.${classname}` )
         )
            .filter ( item => item.length > 0 )
                .map ( item => item[0].cssText.split ("}")
