@@ -27,7 +27,7 @@ var factorial = function ( num ) {
 Вызовем ее с различными значениями аргумента и выведем в консоль значение свойства **`res`**:
 ```javascript
 factorial ( 5 )
-factorial ( 5 )
+factorial ( 10 )
 
 console.log ( factorial.res )
 ```
