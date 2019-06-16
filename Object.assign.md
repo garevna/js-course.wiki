@@ -1,6 +1,8 @@
 # :mortar_board: Статические методы конструктора  Object
-***
+___________________________________
+
 ## :mortar_board: Object.assign()
+
 Метод копирует значения всех собственных перечислимых свойств 
 
 из одного или более исходных объектов  **`sources`**  в целевой объект **`target`**
@@ -73,26 +75,28 @@ target.attrs.color = "#fa0"
 
 <img src="https://lh6.googleusercontent.com/S2iEECu3Z_9URDjc_Pry-8fFDfqbXXZG4Cw3xkhbJRM6fgWg5cVRGlXQ9kJDLXyeOH6b7ss3fMl12js3kIaPd30vcgC_-iIcD2fkqAPzJW6NbtBC35PWJ_Y_zLSLn-6tmtjr-WS4xftSpxE" width="500"/>
 
-***
-* <a href="Object.create">`Object.create()`</a>
-* <a href="Object.defineProperty">`Object.defineProperty()`</a>
-* <a href="Object.defineProperties">`Object.defineProperties()`</a>
-* <a href="Object.entries">`Object.entries()`</a>
-* `Object.freeze()`
-* <a href="Object.getOwnPropertyDescriptor">`Object.getOwnPropertyDescriptor()`</a>
-* <a href="Object.getOwnPropertyDescriptors">`Object.getOwnPropertyDescriptors()`</a>
-* <a href="Object.getOwnPropertyNames">`Object.getOwnPropertyNames()`</a>
-* `Object.getOwnPropertySymbols()`
-* <a href="">`Object.getPrototypeOf()`</a>
-* `Object.is()`
-* `Object.isExtensible()`
-* `Object.isFrozen()`
-* `Object.isSealed()`
-* <a href="Object.keys">`Object.keys()`</a>
-* `Object.preventExtensions()`
-* `Object.seal()`
-* <a href="">`Object.setPrototypeOf()`</a>
-* <a href="Object.values">`Object.values()`</a>
+____________________________________________________________
 
-***
+<sup>• <a href="Object.create">Object.create()</a></sup><br/>
+<sup>• <a href="Object.defineProperty">Object.defineProperty()</a></sup><br/>
+<sup>• <a href="Object.defineProperties">Object.defineProperties()</a></sup><br/>
+<sup>• <a href="Object.entries">Object.entries()</a></sup><br/>
+<sup>• <a href="Object.freeze">Object.freeze()</a></sup><br/>
+<sup>• <a href="Object.getOwnPropertyDescriptor">Object.getOwnPropertyDescriptor()</a></sup><br/>
+<sup>• <a href="Object.getOwnPropertyDescriptors">Object.getOwnPropertyDescriptors()</a></sup><br/>
+<sup>• <a href="Object.getOwnPropertyNames">Object.getOwnPropertyNames()</a></sup><br/>
+<sup>• Object.getOwnPropertySymbols()</sup><br/>
+<sup>• <a href="">Object.getPrototypeOf()</a></sup><br/>
+<sup>• Object.is()</sup><br/>
+<sup>• Object.isExtensible()</sup><br/>
+<sup>• Object.isFrozen()</sup><br/>
+<sup>• Object.isSealed()</sup><br/>
+<sup>• <a href="Object.keys">Object.keys()</a></sup><br/>
+<sup>• Object.preventExtensions()</sup><br/>
+<sup>• Object.seal()`</sup><br/>
+<sup>• <a href="">Object.setPrototypeOf()</a></sup><br/>
+<sup>• <a href="Object.values">Object.values()</a></sup><br/>
+
+________________________________________________________________
+
 [:link: MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)
