@@ -22,7 +22,13 @@ fetch ( "message.txt" )
 
 Когда промис завершится, он вернет объект [**`Response`**](#mortar_board-response)
 
+_____________________________________________________________
+
 ## :mortar_board: Request
+
+Конструктор
+
+С его помощью можно создать объект запроса
 
 Свойство **`prototype`** конструктора **`Request`**:
 
@@ -44,20 +50,131 @@ fetch ( "message.txt" )
 | `signal` |  |
 | [**`url`**](#url) |  |
 
-***
+:coffee: **1**
 
-### :information_source: method
+Создадим с помощью конструктора **`Request`** простой объект запроса:
 
-| [`Request`](#mortar_board-request) |
-|-|
+~~~js
+let request = new Request ( "https://api.github.com/users" )
+~~~
 
-###### Операция с ресурсом
+и выведем его в консоль:
+
+~~~console
+▼ Request {method: "GET", url: "https://api.github.com/users", headers: Headers, destination: "", referrer: "about:client", …}
+    bodyUsed: false
+    cache: "default"
+    credentials: "same-origin"
+    destination: ""
+  ► headers: Headers {}
+    integrity: ""
+    isHistoryNavigation: false
+    keepalive: false
+    method: "GET"
+    mode: "cors"
+    redirect: "follow"
+    referrer: "about:client"
+    referrerPolicy: ""
+  ► signal: AbortSignal {aborted: false, onabort: null}
+    url: "https://api.github.com/users"
+  ► __proto__: Request
+~~~
+
+Мы видим дефолтные значения опций запроса, которые мы не устанавливали
+
+Давайте установим некоторые опции:
+
+~~~js
+let request = new Request ( "https://api.github.com/users", {
+    credentials: "include",
+    mode: "same-origin",
+    headers: new Headers ({
+        "Content-Type" : "application/json"
+    })
+} )
+
+request.headers.get ( "Content-Type" )
+~~~
+
+Посмотрим в консоли, что у нас получилось:
+
+~~~console
+▼ Request {method: "GET", url: "https://api.github.com/users", headers: Headers, destination: "", referrer: "about:client", …}
+    bodyUsed: false
+    cache: "default"
+    credentials: "include"
+    destination: ""
+  ► headers: Headers {}
+    integrity: ""
+    isHistoryNavigation: false
+    keepalive: false
+    method: "GET"
+    mode: "same-origin"
+    redirect: "follow"
+    referrer: "about:client"
+    referrerPolicy: ""
+  ► signal: AbortSignal {aborted: false, onabort: null}
+    url: "https://api.github.com/users"
+  ► __proto__: Request
+~~~
+
+Обратите внимание, что в консоли мы видим как бы "пустой" объект заголовков:
+
+~~~console
+► headers: Headers {}
+~~~
+
+Однако это объект, данные которого "спрятаны" в приватных свойствах, и для доступа к ним у этого объекта есть ряд интефейсных методов:
+
+~~~console
+▼ Headers {}
+  ▼ __proto__: Headers
+      ► append: ƒ append()
+      ► delete: ƒ delete()
+      ► entries: ƒ entries()
+      ► forEach: ƒ forEach()
+      ► get: ƒ ()
+      ► has: ƒ has()
+      ► keys: ƒ keys()
+      ► set: ƒ ()
+      ► values: ƒ values()
+      ► constructor: ƒ Headers()
+      ► Symbol(Symbol.iterator): ƒ entries()
+        Symbol(Symbol.toStringTag): "Headers"
+      ► __proto__: Object
+~~~
+
+Воспользуемся методом get() для получения значения заголовка _Content-Type_:
+
+~~~js
+request.headers.get ( "Content-Type" ) // "application/json"
+~~~
+
+Для создания заголовков запроса мы воспользовались конструктором **Headers**, хотя точно такой же результат мы получим в результате:
+
+~~~js
+let request = new Request ( "https://api.github.com/users", {
+    credentials: "include",
+    mode: "same-origin",
+    headers: {
+        "Content-Type" : "application/json"
+    }
+} )
+~~~
+
+Давайте разберемся, что означают некоторые опции объекта запроса
+
+_______________________________________________
+
+### :information_source: Опция method
+
+**Операция с ресурсом**
 
 Метод доступа к ресурсу идентифицирует операцию с ресурсом
 
 Ресурс - это любые данные на стороне сервера, имеющие **URI** ( идентификатор ресурса )
 
-**URI** ( _Uniform Resource Identifier_ ) - 
+<sup>**URI** ( _Uniform Resource Identifier_ )</sup>
 
 Ресурсом может быть файл, база данных, запись в базе данных и т.д.
 
@@ -70,30 +187,36 @@ fetch ( "message.txt" )
 * `DELETE` - удаление ресурса
 * `HEAD` - получение информации о ресурсе
 
-```javascript
+~~~javascript
 var request = new Request( 
     'https://httpbin.org/post', 
     {
         method: 'GET'
     }
 )
-```
+~~~
 
-***
+_______________________________________________
 
-### :information_source: mode
+### :information_source: Опция mode
 
-`Режим запроса`
+Режим запроса
+___________________________________________________________
 
 | [:arrow_heading_up:](#mortar_board-request) | [`cors`](#cors) | [`no-cors`](#no-cors) | `same-origin` | `navigate` |
 |-|-|-|-|-|
 
-###### `same-origin`
+___________________________________________________________
+
+###### same-origin
 
 Запросы из других источников будут приводить к генерации исключения
 
-:coffee: Например, запрос
-```javascript
+:coffee: **2**
+
+Например, такой запрос из консоли пустой страницы ( _about:blank_ )
+
+~~~js
 var request = new Request( 
     'https://avatars2.githubusercontent.com/u/46?v=4',
     {
@@ -101,28 +224,33 @@ var request = new Request(
     }
 )
 fetch ( request )
-    .then ( response => {
-        console.log ( response )
-    })
-```
-приведет к генерации исключения:
-```console
+    .then ( response => console.log ( response ) )
+~~~
+
+приведет к генерации следующего исключения:
+
+~~~console
 Fetch API cannot load https://avatars2.githubusercontent.com/u/46?v=4
 Request mode is "same-origin" 
 but the URL's origin is not same as the request origin null
-```
+~~~
+
+Режим запроса **same-origin** ( одного происхождения ), 
+а домен, которого сделан запрос ( null ) не совпадает с доменом, на который был отправлен запрос
+
 в результате чего промис завершится неудачей:
-```console
+
+~~~console
 Promise {<rejected>: TypeError: Failed to fetch
-```
+~~~
 
-###### `no-cors`
+__________________________________________________
 
-| [:arrow_heading_up:](#information_source-mode) |
-|-|
+###### no-cors
 
 В таком режиме при кросс-доменном запросе исключение не будет сгенерировано, но ответ будет пустым
-```javascript
+
+~~~js
 var request = new Request( 
     'https://avatars2.githubusercontent.com/u/46?v=4',
     {
@@ -131,35 +259,28 @@ var request = new Request(
 )
 
 fetch ( request )
-    .then ( response => {
-        response.blob().then ( response => {
-            console.log ( response )
-        })
-    })
-```
-На такой запрос ответ будет:
+    .then ( response => response.blob()
+        .then ( response => console.log ( response ) )
+    )
+~~~
 
-```console
-Blob(0) { size: 0, type: "" }
-```
-Если тот же запрос сделать без
-```javascript
-mode: 'no-cors'
-```
-то ответ будет:
-```console
-Blob(35635) { size: 35635, type: "image/jpeg" }
-```
+На такой запрос ответ будет: `Blob(0) { size: 0, type: "" }`
 
-###### `cors`
+Если тот же запрос сделать без `mode: 'no-cors'`
 
-| [:arrow_heading_up:](#information_source-mode) |
-|-|
+то ответ будет: `Blob(35635) { size: 35635, type: "image/jpeg" }`
+
+_______________________________________________________
+
+###### cors
 
 Разрешает кросс-доменные запросы ( :warning: если домен, куда направляется запрос, поддерживает CORS )
 
-:coffee: Например, запрос:
-```javascript
+:coffee: **3**
+
+Например, запрос:
+
+~~~javascript
 var request = new Request( 
     'http://bm.img.com.ua/img/prikol/images/large/0/0/307600.jpg',
     {
@@ -170,26 +291,32 @@ fetch ( request )
     .then ( response => {
         console.log ( response )
     })
-```
+~~~
+
 приведет к генерации исключения:
-```console
+
+~~~console
 Failed to load http://bm.img.com.ua/img/prikol/images/large/0/0/307600.jpg: 
 No 'Access-Control-Allow-Origin' header is present on the requested resource
 Origin 'null' is therefore not allowed access
 If an opaque response serves your needs, 
 set the request's mode to 'no-cors' to fetch the resource with CORS disabled
-```
-и соответствующему "провалу" запроса
-```console
+~~~
+
+и соответствующему "провалу" запроса:
+
+~~~console
 Uncaught (in promise) TypeError: Failed to fetch
-```
+~~~
+
 Это происходит потому, что в режиме **`cors`** требуется, чтобы сервер запрошенного ресурса вернул заголовок **`Access-Control-Allow-Origin`** со значением, совпадающим со значением **`Origin`** запроса ( а заголовок **`Origin`** нельзя подделать, он устанавливается браузером при отправке запроса на сервер )
 
 | [:arrow_heading_up:](#information_source-mode) |
 |-|
 
 :coffee: Если сервер запрошенного ресурса вернет заголовок **`Access-Control-Allow-Origin`** со значением **`*`**, то запрос будет выполнен нормально
-```javascript
+
+~~~js
 var request = new Request( 
     'https://httpbin.org/get',
     {
@@ -202,8 +329,9 @@ fetch ( request )
             console.log ( response )
         })
     })
-```
-```console
+~~~
+
+~~~console
 {
   "args": {}, 
   "headers": {
@@ -219,10 +347,14 @@ fetch ( request )
   "origin": "185.38.217.69", 
   "url": "https://httpbin.org/get"
 }
-```
+~~~
+
+_____________________________________________________
 
 | [:arrow_heading_up:](#mortar_board-request) |
 |-|
+
+_____________________________________________________
 
 **_Cross-Origin Resource Sharing_** ( **CORS** ) - это механизм, который использует дополнительные заголовки HTTP, чтобы сообщить браузеру, что веб-приложение, работающее в одном домене, имеет разрешение на доступ к выбранным ресурсам другого домена
 
@@ -234,12 +366,13 @@ XMLHttpRequest и Fetch API следуют политике одинаковог
 
 Когда объект запроса создается с помощью конструктора **`Request`**, значение свойства `mode` для этого запроса устанавливается в _`cors`_
 
-```javascript
+~~~javascript
 var request = new Request (
    'http://bm.img.com.ua/img/prikol/images/large/0/0/307600.jpg'
 )
 console.log ( request.mode ) // cors
-```
+~~~
+
 В противном случае в качестве режима обычно используется **`no-cors`**
 
 например, когда запрос инициируется из разметки, и атрибут `crossorigin` отсутствует 
@@ -257,6 +390,8 @@ console.log ( request.mode ) // cors
 
 Если значением опции **`mode`** запроса было _`cors`_, но удаленный ресурс не вернул CORS-заголовки, то свойство **`type`** ответа будет _`opaque`_
 
+________________________________________________________
+
 | [:arrow_heading_up:](#mortar_board-request) |
 |-|
 
@@ -269,24 +404,38 @@ console.log ( request.mode ) // cors
 ### :information_source: referrer
 `источник запроса`
 
+____________________________________________________
+
 ### :information_source: credentials
-`должны ли файлы cookie отправляться с запросом`
 
-| `omit` | `same-origin` | `follow` | `include` |
-|-|-|-|-|
+Инфо для браузера, должны ли файлы cookie отправляться с запросом
 
-```javascript
+|               |                              |
+|---------------|------------------------------|
+| `omit`        | Никогда не использовать куки |
+| `same-origin` | Значение по умолчанию<br>Учетные данные пользователя ( файлы cookie, данные http-аутентификации и т.д. ) отправляются с запросом только в том случае, если домен вызывающего скрипта и запрашиваемого ресурса совпадают |
+| `include`     | Учетные данные пользователя ( файлы cookie, данные http-аутентификации и т.д. ) отправляются в любом случае, даже в случае кросс-доменного запроса |
+
+~~~js
 fetch( 'https://httpbin.org/post', {
     credentials: 'include'  
 })
-```
+~~~
+
+__________________________________________
+
 ### :information_source: redirect
 
 | `error` | `manual` |
 |-|-|
 
+____________________________________________
+
 ### :information_source: integrity
-`дайджест ресурса`
+
+`дайджест ( цифровая подпись ) ресурса`
+
+____________________________________________
 
 ### :information_source: cache
 `режим кэширования`
@@ -294,12 +443,15 @@ fetch( 'https://httpbin.org/post', {
 | `default` | `reload` | ` no-cache` |
 |-|-|-|
 
+_____________________________________________
+
 ### :mortar_board: Заголовки запроса
 
 | [:arrow_heading_up:](#mortar_board-request) |
 |-|
 
 Объект заголовка запроса можно создать с помощью конструктора:
+
 ```javascript
 var headers = new Headers ()
 ```
@@ -309,19 +461,22 @@ headers.append ( 'Content-Type', 'text/plain' )
 headers.append ( 'Custom-Header', 'CustomValue' )
 ```
 ###### Другие методы:
-* **`delete ()`** удаляет значение из заголовка
-* **`get ()`** возвращает указанное значение заголовка
-* **`set ()`** устанавливает  значение заголовка
-* **`has ()`** проверяет, есть ли такое свойство в объекте headers, и возвращает логическое значение
+* **`delete()`** удаляет значение из заголовка
+* **`get()`** возвращает указанное значение заголовка
+* **`set()`** устанавливает  значение заголовка
+* **`has()`** проверяет, есть ли такое свойство в объекте headers, и возвращает логическое значение
 
 :coffee: :one:
-```javascript
+
+~~~javascript
 fetch ( url )
     .then ( response => {
         console.log ( response.headers.has ( 'Content-Type' ) )
         console.log ( 'Content-Type: ', response.headers.get ( 'Content-Type' ) )
     }
-```
+~~~
+
+_____________________________________________________
 
 ## :mortar_board: Response
 
