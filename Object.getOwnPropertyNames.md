@@ -38,7 +38,7 @@ Object.getOwnPropertyNames ( newObject )
 ____________________________________________________________
 
 <sup>• Object.getOwnPropertySymbols()</sup><br/>
-<sup>• <a href="">Object.getPrototypeOf()</a></sup><br/>
+<sup>• Object.getPrototypeOf()</sup><br/>
 <sup>• Object.is()</sup><br/>
 <sup>• Object.isExtensible()</sup><br/>
 <sup>• Object.isFrozen()</sup><br/>
