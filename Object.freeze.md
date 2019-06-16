@@ -10,9 +10,21 @@ ________________________________________________
 
 ## :mortar_board: Object.freeze
 
-Объекты и массивы JS по природе своей **_иммутабельны_** ( изменяемы )
+Числа, строки и булевы значения в JS **_неиммутабельны_**, т.е. их значения не меняются при операциях с ними, но каждый раз возвращается новое значение
 
 :coffee: **1**
+
+~~~js
+var string = "Welcome to JS!"
+
+string.split ( " " ) // [ "Welcome", "to", "JS!" ]
+
+console.log ( string ) // "Welcome to JS!"
+~~~
+
+Объекты и массивы JS по природе своей **_иммутабельны_** ( изменяемы )
+
+:coffee: **2**
 
 ~~~js
 var food = [ "milk", "apple", "soup" ]
@@ -24,7 +36,7 @@ console.log ( food ) // [ "milk", "apple", "soup", "meat" ]
 
 Мы легко добавляем новые свойства объекту:
 
-:coffee: **2**
+:coffee: **3**
 
 ~~~js
 var provider = { name: "Google" }
@@ -38,14 +50,139 @@ provider.addProp ( "browser", "Chrome" )
 console.log ( provider ) // { name: "Google", browser: "Chrome" }
 ~~~
 
-Метод ~Object.freeze~ делает объект неиммутабельным, т.е. предотвращает:
+____________________________________________________
 
-<sup>• добавление новых свойств к объекту</sup><br/>
-<sup>• удаление старых свойств из объекта</sup><br/>
-<sup>• изменение существующих свойств объекта</sup><br/>
-<sup>• изменение дескрипторов свойств объекта ( значений **enumerable**, **configurable** и **writable** )</sup>
+**Метод `Object.freeze` делает объект неиммутабельным, т.е. предотвращает:**
 
-и возвращает замороженный объект
+:pushpin: добавление новых свойств к объекту
+
+:coffee: **4**
+
+~~~js
+var provider = { name: "Google" }
+
+Object.freeze ( provider )
+
+provider.addProp = function ( propName, propVal ) {
+    this[ propName ] = propVal
+}
+
+console.log ( provider ) // { name: "Google" }
+~~~
+
+:pushpin: удаление свойств объекта
+
+:coffee: **5**
+
+~~~js
+var provider = { name: "Google", service: "API" }
+
+Object.freeze ( provider )
+
+delete provider.service  // false
+
+console.log ( provider ) // { name: "Google", service: "API" }
+~~~
+
+:pushpin:  изменение существующих свойств объекта
+
+:coffee: **6**
+
+~~~js
+var provider = { name: "Google", service: "API" }
+
+Object.freeze ( provider )
+
+provider.name = "Mozilla"
+
+console.log ( provider.name ) // Google
+~~~
+
+:pushpin:  изменение дескрипторов свойств объекта ( значений **enumerable**, **configurable** и **writable** )
+
+:coffee: **7**
+
+Изменим дескриптор свойства объекта до "заморозки":
+
+~~~js
+var provider = { name: "Google", service: "API" }
+
+Object.defineProperty ( provider, "name", {
+    enumerable: false,
+    writable: false
+} )
+
+for ( var prop in provider )
+    console.log ( `${prop}: ${provider [ prop ]}` )
+
+// service: API
+~~~
+
+Как видите, свойство **name** стало неперечислимым
+
+Проверим, изменяемо ли оно:
+
+~~~js
+provider.name = "Mozilla"
+
+console.log ( provider.name ) // "Google"
+~~~
+
+Теперь опять изменим дескриптор свойства **name** и изменим его значение:
+
+~~~js
+Object.defineProperty ( provider, "name", {
+    enumerable: true,
+    writable: true
+} )
+
+provider.name = "Mozilla"
+~~~
+
+Выведем все перечислимые свойства объекта:
+
+~~~js
+for ( var prop in provider )
+    console.log ( `${prop}: ${provider [ prop ]}` )
+
+// name: Mozilla
+// service: API
+~~~
+
+Т.е. мы опять сделали свойство **name** перечислимым
+
+А теперь "заморозим" объект и попробуем переконфигурировать свойство **service**
+
+~~~js
+Object.freeze ( provider )
+
+Object.defineProperty ( provider, "service", {
+    enumerable: false,
+    writable: false
+} )
+~~~
+
+:no_entry: Будет сгенерировано исключение:
+
+~~~console
+Uncaught TypeError: Cannot redefine property: service
+~~~
+
+Однако изменить значение свойства **service** мы не сможем, хотя нам и не удалось изменить дескриптор этого свойства
+
+Почему? Заглянем теперь в дескриптор:
+
+~~~js
+Object.getOwnPropertyDescriptor ( provider, "service" )
+
+// { value: "API", writable: false, enumerable: true, configurable: false }
+~~~
+
+Т.е. в результате "заморозки" объекта дескрипторы его свойств были автоматически изменены: свойства стали неизменяемы и не конфигурируемы
+
+Единственное, что "не зацепила" заморозка объекта - это атрибут **_enumerable_**
+
+Если мы сами не установим его значение в `false` перед заморозкой, то свойства будут перечислимыми
 ________________________________________________
 
 <sup>• <a href="Object.getOwnPropertyDescriptor">Object.getOwnPropertyDescriptor()</a></sup><br/>
