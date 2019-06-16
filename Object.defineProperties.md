@@ -39,7 +39,6 @@ Object.defineProperties ( sample, {
 
 ____________________________________________________________
 
-<sup>• <a href="Object.defineProperties">Object.defineProperties()</a></sup><br/>
 <sup>• <a href="Object.entries">Object.entries()</a></sup><br/>
 <sup>• <a href="Object.freeze">Object.freeze()</a></sup><br/>
 <sup>• <a href="Object.getOwnPropertyDescriptor">Object.getOwnPropertyDescriptor()</a></sup><br/>
