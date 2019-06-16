@@ -1,25 +1,33 @@
 # :mortar_board: Статические методы конструктора  Object
-* <a href="Object.assign">`Object.assign()`</a>
-* <a href="Object.create">`Object.create()`</a>
-* <a href="Object.defineProperty">`Object.defineProperty()`</a>
-* <a href="Object.defineProperties">`Object.defineProperties()`</a>
-* <a href="Object.entries">`Object.entries()`</a>
-* `Object.freeze()`
-* <a href="Object.getOwnPropertyDescriptor">`Object.getOwnPropertyDescriptor()`</a>
-* <a href="Object.getOwnPropertyDescriptors">`Object.getOwnPropertyDescriptors()`</a>
-* <a href="Object.getOwnPropertyNames">`Object.getOwnPropertyNames()`</a>
-* `Object.getOwnPropertySymbols()`
-* <a href="">`Object.getPrototypeOf()`</a>
-* `Object.is()`
-* `Object.isExtensible()`
-* `Object.isFrozen()`
-* `Object.isSealed()`
-***
+
+____________________________________________________
+
+<sup>• <a href="Object.assign">Object.assign()</a></sup><br/>
+<sup>• <a href="Object.create">Object.create()</a></sup><br/>
+<sup>• <a href="Object.defineProperty">Object.defineProperty()</a></sup><br/>
+<sup>• <a href="Object.defineProperties">Object.defineProperties()</a></sup><br/>
+<sup>• <a href="Object.entries">Object.entries()</a></sup><br/>
+<sup>• <a href="Object.freeze">Object.freeze()</a></sup><br/>
+<sup>• <a href="Object.getOwnPropertyDescriptor">Object.getOwnPropertyDescriptor()</a></sup><br/>
+<sup>• <a href="Object.getOwnPropertyDescriptors">Object.getOwnPropertyDescriptors()</a></sup><br/>
+<sup>• <a href="Object.getOwnPropertyNames">Object.getOwnPropertyNames()</a></sup><br/>
+<sup>• Object.getOwnPropertySymbols()</sup><br/>
+<sup>• <a href="">Object.getPrototypeOf()</a></sup><br/>
+<sup>• Object.is()</sup><br/>
+<sup>• Object.isExtensible()</sup><br/>
+<sup>• Object.isFrozen()</sup><br/>
+<sup>• Object.isSealed()</sup><br/>
+
+____________________________________________________
+
 ## :mortar_board: Object.keys()
+
 возвращает массив всех **_собственных перечислимых_** свойств экземпляра
 
 > аргумент - ссылка на экземпляр
+
 :coffee:
+
 ```javascript
 var Human = function () {
     this.name = arguments [ 0 ] || "Тимофей"
@@ -68,10 +76,13 @@ console.log ( Object.keys ( man ) )
 console.log ( man.employed )           // true
 console.log ( man.__proto__.employed ) // false
 ```
-***
-* `Object.preventExtensions()`
-* `Object.seal()`
-* <a href="">`Object.setPrototypeOf()`</a>
-* <a href="Object.values">`Object.values()`</a>
+____________________________________________________________
+
+<sup>• Object.preventExtensions()</sup><br/>
+<sup>• Object.seal()</sup><br/>
+<sup>• <a href="">Object.setPrototypeOf()</a></sup><br/>
+<sup>• <a href="Object.values">Object.values()</a></sup><br/>
+
+________________________________________________________________
 
 [:link: MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)
