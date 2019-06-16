@@ -45,7 +45,7 @@ ____________________________________________________________
 
 <sup>• <a href="Object.getOwnPropertyNames">Object.getOwnPropertyNames()</a></sup><br/>
 <sup>• Object.getOwnPropertySymbols()</sup><br/>
-<sup>• <a href="">Object.getPrototypeOf()</a></sup><br/>
+<sup>• Object.getPrototypeOf()</sup><br/>
 <sup>• Object.is()</sup><br/>
 <sup>• Object.isExtensible()</sup><br/>
 <sup>• Object.isFrozen()</sup><br/>
@@ -53,7 +53,7 @@ ____________________________________________________________
 <sup>• <a href="Object.keys">Object.keys()</a></sup><br/>
 <sup>• Object.preventExtensions()</sup><br/>
 <sup>• Object.seal()</sup><br/>
-<sup>• <a href="">Object.setPrototypeOf()</a></sup><br/>
+<sup>• Object.setPrototypeOf()</sup><br/>
 <sup>• <a href="Object.values">Object.values()</a></sup><br/>
 
 ________________________________________________________________
