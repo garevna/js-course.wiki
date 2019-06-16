@@ -93,7 +93,7 @@ ____________________________________________________________
 <sup>• Object.isSealed()</sup><br/>
 <sup>• <a href="Object.keys">Object.keys()</a></sup><br/>
 <sup>• Object.preventExtensions()</sup><br/>
-<sup>• Object.seal()`</sup><br/>
+<sup>• Object.seal()</sup><br/>
 <sup>• <a href="">Object.setPrototypeOf()</a></sup><br/>
 <sup>• <a href="Object.values">Object.values()</a></sup><br/>
 
