@@ -381,14 +381,44 @@ async function show () {
 show()
 ```
 
+______________________________________
+
+##### :coffee: 7
+
+~~~js
+async function getHeaders ( url ) {
+    let response = await fetch ( url )
+    let iterator = response.headers.entries()
+    do {
+        var { done: stop, value: header } = iterator.next()
+        header ? console.log ( `${header[0]}: ${header[1]}` ) : null
+    } while ( !stop )
+}
+~~~
+
+~~~js
+getHeaders ( 'https://api.github.com/users/5' )
+~~~
+
+~~~console
+cache-control: public, max-age=60, s-maxage=60
+content-type: application/json; charset=utf-8
+etag: W/"7870416c9818dd4ba65ab505535c7b79"
+last-modified: Fri, 28 Dec 2018 06:04:01 GMT
+x-github-media-type: github.v3; format=json
+x-ratelimit-limit: 60
+x-ratelimit-remaining: 58
+x-ratelimit-reset: 1560744850
+~~~
+
 _________________________________________________________________________________________________________________
 
 ###### Примеры асинхронного генератора
 
-| [:coffee: **7**](https://garevna.github.io/js-samples/#22) | [:coffee: **8**](https://garevna.github.io/js-samples/#23) | [:coffee: **9**](https://garevna.github.io/js-samples/#24) | [:coffee: **10**](https://garevna.github.io/js-samples/#21) |
+| [:coffee: **8**](https://garevna.github.io/js-samples/#22) | [:coffee: **9**](https://garevna.github.io/js-samples/#23) | [:coffee: **10**](https://garevna.github.io/js-samples/#24) | [:coffee: **11**](https://garevna.github.io/js-samples/#21) |
 |-|-|-|-|
 
-###### [:coffee: 10](generators-sample-9) Описание примера
+###### [:coffee: 11](generators-sample-9) Описание примера
 
 ______________________________________________________________________________________________________________
 
