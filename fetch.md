@@ -45,23 +45,25 @@ _____________________________________________________________
 
 В свойстве **`prototype`** конструктора **`Request`** находятся все наследуемые экземплярами свойства и методы:
 
-| Свойства | Методы |
-|-|-|
-| `bodyUsed` | `arrayBuffer()` |
-| `cache` | `blob()` |
-| [**`credentials`**](#information_source-credentials) | `clone()` |
-| `destination` | `formData()` |
-| [**`headers`**](#information_source-headers) | `json()` |
-| `integrity` | `text()` |
-| `isHistoryNavigation` |  |
-| `keepalive` |  |
-| [**`method`**](#information_source-method) |  |
-| [**`mode`**](#information_source-mode) |  |
-| `redirect` |  |
-| `referrer` |  |
-| `referrerPolicy` |  |
-| `signal` |  |
-| [**`url`**](#url) |  |
+| <sup>Свойства</sup>                | <sup>Методы</sup>            |
+|------------------------------------|------------------------------|
+| <sup>**bodyUsed**</sup>            | <sup>**arrayBuffer()**</sup> |
+| <sup>cache</sup>                   | <sup>**blob()**</sup>        |
+| <sup>**credentials**</sup>         | <sup>clone()</sup>           |
+| <sup>destination</sup>             | <sup>**formData()**</sup>    |
+| <sup>**headers**</sup>             | <sup>**json()**</sup>        |
+| <sup>**integrity**</sup>           | <sup>**text()**</sup>        |
+| <sup>isHistoryNavigation</sup>     |                              |
+| <sup>keepalive</sup>               |                              |
+| <sup>**method**</sup>              |                              |
+| <sup>**mode**</sup>                |                              |
+| <sup>redirect</sup>                |                              |
+| <sup>referrer</sup>                |                              |
+| <sup>referrerPolicy</sup>          |                              |
+| <sup>signal</sup>                  |                              |
+| <sup>**url**</sup>                 |                              |
+
+________________________________________________
 
 :coffee: **1**
 
@@ -368,8 +370,6 @@ console.log ( request.mode ) // cors
 <sup>( например, когда запрос инициируется из разметки, и атрибут `crossorigin` отсутствует )</sup><br>
 <sup>для элементов `<link>`, `<script>`, `<img>`, `<audio>`, `<video>`, `<object>`, `<embed>` или `<iframe>` запрос выполняется в режиме **`no-cors`**</sup>
 
-____________________________________________________
-
 _____________________________________________________
 
 ## :mortar_board: Response
@@ -383,7 +383,61 @@ _____________________________________________________
 | **`ok`** | <sup>логическое выражение; принимает значение `true`, если получение данных произошло без ошибок ( status от 200 до 299 )</sup> |
 | **`bodyUsed`** | <sup>логическое выражение; принимает значение `true`, если `body` загружено</sup> |
 
+____________________________________________________
 
+### :paperclip: Заголовки ответа
+
+Объект headers ответа сервера имеет ряд унаследованных методов
+
+~~~console
+▼ Headers
+  ▼ __proto__: Headers
+      ► append: ƒ append()
+      ► delete: ƒ delete()
+      ► entries: ƒ entries()
+      ► forEach: ƒ forEach()
+      ► get: ƒ ()
+      ► has: ƒ has()
+      ► keys: ƒ keys()
+      ► set: ƒ ()
+      ► values: ƒ values()
+      ► constructor: ƒ Headers()
+      ► Symbol(Symbol.iterator): ƒ entries()
+        Symbol(Symbol.toStringTag): "Headers"
+      ► __proto__: Object
+~~~
+
+Воспользуемся методом forEach для получения значений всех возвращаемых сервером заголовков ответа
+
+___________________________________________
+
+:coffee: **1**
+
+Отправим запрос с методом HEAD:
+
+~~~js
+fetch ( 'https://api.github.com/users/5', {
+    method: "HEAD"
+}).then ( response => response.headers.forEach (
+    key => console.log ( key )
+) )
+~~~
+
+~~~console
+public, max-age=60, s-maxage=60
+application/json; charset=utf-8
+W/"7870416c9818dd4ba65ab505535c7b79"
+Fri, 28 Dec 2018 06:04:01 GMT
+github.v3; format=json
+60
+53
+1560761075
+~~~
+
+<sup>Пока мы не можем посмотреть, как работают методы keys и entries, поскольку оба эти метода возвращают объект итератора, что мы будем изучать позже</sup>
+______________________________________________________________________
+
+### :paperclip: Тип ответа
 
 Ответ ( Response ) имеет свойство **`type`**, которое может иметь значения _`basic`_, _`cors`_ или _`opaque`_
 
@@ -399,7 +453,7 @@ _____________________________________________________
 
 _____________________________________
 
-### :information_source: body
+### :paperclip: body
 
 Это объект _ReadableStream_, доступ к которому обеспечивают такие методы объекта **_`Response`_**, как  
 **`arrayBuffer()`**,  **`blob()`**,  **`formData()`**,  **`json()`**  или   **`text()`**
@@ -419,7 +473,7 @@ ________________________________________
 
 #### :information_source: json()
 
-:coffee: **1**
+:coffee: **2**
 
 <sup>Воспользуемся [**сервисом**](https://api.2ip.ua) для получения полной информации о пользователе ( в данном случае - о самом себе )</sup><br>
 <sup>Для получения такой инфо методу  **`fetch`**  нужно передать в качестве аргумента строку</sup>
@@ -457,13 +511,12 @@ fetch ( 'https://api.2ip.ua/geo.json?ip=' )
 
 __________________________________________________
 
-:coffee: **2**
+:coffee: **3**
 
-:warning: В этом примере нужно вместо **`...`** подставить имя своего _toilet_
+<sup>:warning: В этом примере нужно вместо **`...`** подставить имя своего _toilet_</sup><br>
+<sup>Сначала мы получим данные юзера гитхаба, а потом запишем эти данные в свой _toilet_</sup>
 
-Сначала мы получим данные юзера гитхаба, а потом запишем эти данные в свой _toilet_
-
-```javascript
+~~~js
 document.cookie = "name=garevna;token=qw4654Rzsxc-*/w5"
 fetch ( 'https://api.github.com/users?since=135' )
    .then ( response => response.json()
@@ -482,19 +535,26 @@ fetch ( 'https://api.github.com/users?since=135' )
           .then ( response => console.log ( response ) )
       })
    )
-```
-### :information_source: blob()
+~~~
 
-Давайте посмотрим, что такое объект Blob
+_____________________________________
 
-Создадим элемент img на странице:
-```javascript
+#### :information_source: blob()
+
+<sup>Давайте посмотрим, что такое объект Blob</sup>
+
+:coffee: **4**
+
+<sup>Создадим элемент img на странице:</sup>
+
+~~~js
 var picture = document.createElement ( 'img' )
 document.body.appendChild ( picture )
-```
-Теперь загрузим с помощью fetch изображение из сети ( например, аватар пользователя github ) и итерпретируем ответ сервера как объект Blob:
+~~~
 
-```javascript
+<sup>Теперь загрузим с помощью fetch изображение из сети ( например, аватар пользователя github ) и итерпретируем ответ сервера как объект Blob:</sup>
+
+~~~js
 fetch ( 'https://avatars2.githubusercontent.com/u/46?v=4' )
     .then ( response => {
         response.blob().then ( response => {
@@ -502,20 +562,23 @@ fetch ( 'https://avatars2.githubusercontent.com/u/46?v=4' )
     	    picture.src = urlObject
         })
     })
-```
-Если вывести полученный объект в консоль, то мы увидим:
-```
+~~~
+
+<sup>Если вывести полученный объект в консоль, то мы увидим:</sup>
+
+~~~console
 ► Blob(35635) { size: 35635, type: "image/jpeg" }
-```
-Изображение получено нами в виде объекта **`Blob`**, и теперь оно является локальным объектом, который нам нужно отобразить на странице в нашем элементе  **_img_**
+~~~
 
-Поскольку на странице могут отображаться только объекты ( ресурсы ), размещенные в сети и имеющие URL, основная задача - создать такой URL для объекта, уже находящегося в нашем распоряжении и являющимся локальным объектом текущей страницы
+<sup>Изображение получено нами в виде объекта **`Blob`**, и теперь оно является локальным объектом, который нам нужно отобразить на странице в нашем элементе  **_img_**</sup>
 
-Для этого существует метод [**URL.createObjectURL**](createObjectURL)
+<sup>Поскольку на странице могут отображаться только объекты ( ресурсы ), размещенные в сети и имеющие URL, основная задача - создать такой URL для объекта, уже находящегося в нашем распоряжении и являющимся локальным объектом текущей страницы</sup>
+
+<sup>Для этого существует метод **URL.createObjectURL**</sup>
 
 ______________________________________________________
 
-### :information_source: arrayBuffer()
+#### :information_source: arrayBuffer()
 
 Этот формат ответа сервера представляет собой строку из нулей и единиц
 
@@ -533,6 +596,8 @@ ______________________________________________________
 
 Результатом работы конструкторов будет итерабельный объект
 
+:coffee: **5**
+
 ~~~js
 fetch ( 'https://avatars2.githubusercontent.com/u/46?v=4' )
     .then ( response => {
@@ -546,11 +611,11 @@ fetch ( 'https://avatars2.githubusercontent.com/u/46?v=4' )
 
 _________________________________________________________
 
-### :information_source: arrayBuffer --> blob
+#### :information_source: arrayBuffer --> blob
 
 Можно получить  объект **`Blob`**  из объекта **`arrayBuffer`** с помощью конструктора  **`Blob`**, которому нужно передать объект **`arrayBuffer`**, "завернутый" в массив
 
-:coffee: **1** 
+:coffee: **6** 
 
 Закиньте в консоль следующий код, и посмотрите результат:
 
@@ -564,7 +629,7 @@ console.log ( new Blob ( [
 ] ) )
 ~~~
 
-:coffee: **2**
+:coffee: **7**
 
 Закиньте в консоль следующий код:
 
@@ -578,7 +643,7 @@ fetch ( 'https://avatars2.githubusercontent.com/u/46?v=4' )
    })
 ~~~
 
-:coffee: **3** 
+:coffee: **8** 
 
 Закиньте в консоль следующий код:
 
@@ -600,7 +665,7 @@ fetch ( 'https://avatars2.githubusercontent.com/u/46?v=4' )
 ________________________________________________________________________
 
 
-:coffee: **4**
+:coffee: **9**
 
 ~~~js
 fetch ( 'https://httpbin.org/get' )
@@ -624,7 +689,7 @@ fetch ( 'https://httpbin.org/get' )
 
 _________________________________________________________
 
-:coffee: **5**
+:coffee: **10**
 
 Сделаем кросс-доменный запрос:
 
