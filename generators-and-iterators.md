@@ -385,6 +385,10 @@ ______________________________________
 
 ##### :coffee: 7
 
+Метод entries() объекта headers ответа сервера возвращает итератор
+
+Воспользуемся этим для вывода в консоль всех заголовков ответа
+
 ~~~js
 async function getHeaders ( url ) {
     let response = await fetch ( url )
@@ -396,9 +400,13 @@ async function getHeaders ( url ) {
 }
 ~~~
 
+Вызовем функцию
+
 ~~~js
 getHeaders ( 'https://api.github.com/users/5' )
 ~~~
+
+и увидим в консоли следующее:
 
 ~~~console
 cache-control: public, max-age=60, s-maxage=60
@@ -424,7 +432,7 @@ ________________________________________________________________________________
 
 ### Связные списки
 
-##### :coffee: 11
+##### :coffee: 12
 
 Пусть у нас есть массив объектов
 
@@ -502,7 +510,7 @@ let [ a, b, c, d ] = objects
 
 _________________________________________________________________________________________________________________
 
-##### :coffee: 12
+##### :coffee: 13
 
 ```javascript
 let btn = document.body.appendChild (
@@ -528,7 +536,7 @@ let getAvatar = avaGenerator ()
 ```
 ________________________________________________________________________________________________________
 
-##### :coffee: 13 ( yield* )
+##### :coffee: 14 ( yield* )
 
 ```javascript
 const iterator1 = function* ( arg ) {
@@ -554,7 +562,7 @@ document.body.onclick = function ( event ) {
 
 _____________________________________________________________________________________________________________
 
-##### :coffee: 14 ( yield* )
+##### :coffee: 15 ( yield* )
 
 ```javascript
 const generator1 = function* ( arg ) {
@@ -580,7 +588,7 @@ document.body.onclick = function ( event ) {
 
 ___________________________________________________________________________________________________
 
-##### :coffee: 15 ( return() )
+##### :coffee: 16 ( return() )
 
 ```javascript
 const generator1 = function* () {
@@ -607,7 +615,7 @@ document.body.onclick = function ( event ) {
 
 ___________________________________________________________________________________________________
 
-##### :coffee: 16 ( yield* )
+##### :coffee: 17 ( yield* )
 
 ```javascript
 const generator = function* () {
