@@ -55,7 +55,7 @@ _____________________________________________________________________
 [img1]: http://psd-html-css.ru/sites/default/files/public/upload/template-images/olios-ecommerce-psd-template-580x435.jpg
 [ref1]: http://psd-html-css.ru/sites/default/files/public/old/rar_files/Olios_Template.zip
 
-| [![img1]](#ref1) | [![](http://psd-html-css.ru/sites/default/files/public/upload/template-images/piroll-html-template-min.jpg)](http://psd-html-css.ru/sites/default/files/public/upload/template-files/piroll.zip) |
+| [![img1]]([ref1]) | [![](http://psd-html-css.ru/sites/default/files/public/upload/template-images/piroll-html-template-min.jpg)](http://psd-html-css.ru/sites/default/files/public/upload/template-files/piroll.zip) |
 |-|-|
 | [![](http://psd-html-css.ru/sites/default/files/public/upload/template-images/stock-photos-website-template.png)](http://psd-html-css.ru/sites/default/files/public/old/rar_files/StockPhotosWebsite.rar) | [![](http://psd-html-css.ru/sites/default/files/public/upload/template-images/free-blog-template-design-for-css-authormin.png)](http://psd-html-css.ru/sites/default/files/public/old/rar_files/Gallaria-FreeBlogTemplateDesign.rar) |
 | [![](http://psd-html-css.ru/sites/default/files/public/upload/template-images/professional-website-template-minir.png)](http://psd-html-css.ru/sites/default/files/public/old/rar_files/ProfessionalWebsiteTemplateleo.rar) | [![](stock-photos-website-template.png)](http://psd-html-css.ru/sites/default/files/public/old/rar_files/StockPhotosWebsite.rar) |
