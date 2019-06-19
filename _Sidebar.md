@@ -390,7 +390,7 @@ ________________________________________________________________________________
 * [Конструктор Set](Set)
 * [Паттерны проектирования<sup>`(pdf)`</sup>](http://www.sugardas.lt/~p2d/books/Priemioop.pdf)
     * [Обозреватель](pattern-Observer)
-* [![hw-20] Homework](hw-19)
+* [![hw-20] ТЗ на финальный проект](Project-requirements)
 ______________________________________________________________________________________
 
 | [:arrow_heading_up:](#toc-3) | <a name="toc-bottom"><img width="800"/></a> | [:arrow_double_up:](#toc-top) |
