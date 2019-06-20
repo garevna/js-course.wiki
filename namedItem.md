@@ -1,14 +1,16 @@
 ### <img src="https://garevna.github.io/a-level-js-lessons/src/icons/a-level-ico.png" width="25" /> namedItem
 
-С помощью метода **`namedItem`** можно получить ссылку на именованный элемент из таких HTML-коллекций ( _**`HTMLCollection`**_ ), как:
+С помощью метода **`namedItem`** можно получить ссылку на именованный элемент DOM
 
-    ✅ document.forms
-    ✅ document.images
-    ✅ document.anchors
-    ✅ document.all
-    ✅ document.scripts
-    ✅ document.links
-    ✅ document.plugins
+<sup>Ряд свойств объекта document предоставляют доступ к различным HTML-коллекциям ( _**`HTMLCollection`**_ ):</sup>
+
+<sup>• document.forms</sup><br>
+<sup>• document.images</sup><br>
+<sup>• document.anchors</sup><br>
+<sup>• document.all</sup><br>
+<sup>• document.scripts</sup><br>
+<sup>• document.links</sup><br>
+<sup>• document.plugins</sup>
 
 _______________________________________
 
