@@ -213,7 +213,7 @@ function readStream ( stream, container ) {
 
 [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Youtube.png/480px-Youtube.png" width="80">](https://youtu.be/hZJByg_KcX4)
 
-<sup>Однако если использовать асинхронную функцию для чтения данных из потока:</sup><br>
+<sup>Однако если использовать асинхронную функцию для чтения данных из потока:</sup>
 
 ~~~js
 async function readStream ( stream, container ) {
@@ -225,7 +225,7 @@ async function readStream ( stream, container ) {
 }
 ~~~
 
-то вложенных вызовов не будет, и переполнение стека нам не грозит, в чем можно убедиться на видео
+<sup>то вложенных вызовов не будет, и переполнение стека нам не грозит, в чем можно убедиться на видео</sup>
 
 [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Youtube.png/480px-Youtube.png" width="80">](https://youtu.be/OJOOBgqbsmk)
 
