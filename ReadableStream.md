@@ -233,25 +233,53 @@ _______________________________________________
 
 :coffee: **3**
 
+<sup>Создадим поток **`stream`**, который заполняется ссылками на аватарки юзеров гитхаба</sup>
+
 ~~~js
 const stream = new ReadableStream({
     start( controller ) {
-        let num = 70
-        return push()
-        function push() {
+        let num = 70, end = 80
+        while ( num < end ) {
             fetch( `https://api.github.com/users/${num++}` )
-                .then( response => response.json() )
-                .then (
-                    response => document.body.appendChild(
-                        document.createElement ( "img" )
-                    ).src = response.avatar_url
-                )
-            num < 78 ? push() : null
+                .then ( response => response.json() )
+                .then ( user => controller.enqueue( user.avatar_url ) )
         }
     }
 })
 ~~~
 
+<sup>Объявим асинхронную функцию для чтения данных из потока:</sup>
+
+~~~js
+async function readStream ( stream, container ) {
+    const reader = stream.getReader()
+    do {
+        var { done, value } = await reader.read()
+        container.pushUser ( done ? "" : value )
+    } while ( !done )
+}
+~~~
+
+<sup>Создадим контейнер для вывода аватарок:</sup>
+
+~~~js
+const avatars = document.body.appendChild (
+    document.createElement ( "section" )
+)
+avatars.pushUser = function ( chank ) {
+    this.appendChild ( document.createElement( 'img' )).src = chank
+}
+~~~
+
+<sup>Осталось только вызвать readStream ():</sup>
+
+~~~js
+readStream ( stream, avatars )
+~~~
+
+____________________________________________
+
+:coffee: **4**
 
 ~~~js
 fetch ( 'http://ptsv2.com/t/garevna/d/980001/json')
