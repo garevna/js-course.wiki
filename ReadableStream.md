@@ -1,10 +1,35 @@
-## :mortar_board: ReadableStream
+# :mortar_board: Streams API
 
-###### Конструктор
+обеспечивает фрагментированный доступ из JS к данным, представляющим собой потенциально неограниченный поток байт
+
+<sup>Считывание больших объемов данных одним "куском" ( или чанком ) приводит к чрезмерному расходу памяти памяти как на стороне клиента, так и на стороне сервера</sup><br>
+<sup>Если же объем считываемой информации в принципе не ограничен, то есть речь не идет о пересылке конкретного файла клиенту, а происходит процесс непрерывной подзагрузки данных, то для организации такого процесса необходимо дробить поток данных на отдельные куски ( chunks ) и управлять очередностью их получения ( на стороне клиента ) и передачи ( на стороне сервера )</sup><br>
+<sup>Для организации работы кода с потоками данных используется Streams API</sup><br>
+<sup>Streams API предоставляет коду ряд интерфейсов ( сервисов ), с помощью которых можно создавать потоки и управлять процессом потоковой передачи данных</sup>
+
+[:link: MDN](https://developer.mozilla.org/ru/docs/Web/API/Streams_API)
+
+____________________________________________________
+
+## :mortar_board: Интерфейсы Streams API
+
+### :pushpin: ReadableStream
+
+**Конструктор**
 
 Создает экземпляры класса **ReadableStream**
 
-```console
+Получает в качестве аргументов функции, которые задают функциональность потока:
+
+<sup>• cancel()</sup><br>
+<sup>• getReader()</sup><br>
+<sup>• pipeThrough()</sup><br>
+<sup>• pipeTo()</sup><br>
+<sup>• tee()</sup>
+
+**Конструктор `ReadableStream`**
+
+~~~console
 ▼ ƒ ReadableStream
     arguments: (...)
     caller: (...)
@@ -21,12 +46,216 @@
       ► get locked: ƒ locked()
       ► __proto__: Object
   ► __proto__: ƒ ()
-```
-###### Получение объекта класса `ReadableStream`
-```javascript
+~~~
+
+______________________________________________________
+
+Конструктор принимает в качестве аргумента объект
+
+~~~js
+const textStream = new ReadableStream({
+    ...
+})
+~~~
+
+Свойства этого объекта определяют модель потока
+
+Первое свойство - **`start()`** - это метод, который вызывается единожды при создании потока и определяет его функциональность
+
+Метод `start()` имеет обязательный формальный параметр - объект **контроллера**
+
+:coffee: **1**
+
+<sup>Посмотрим в консоли на объект **контроллера**</sup>
+
+~~~js
+const textStream = new ReadableStream({
+    start ( controller ) {
+        console.dir ( controller )
+    }
+})
+~~~
+
+<sup>**Контроллер** имеет встроенные методы для управления состоянием потока и очередью ( `queue` ) внутри него</sup>
+
+~~~console
+▼ ReadableStreamDefaultController
+    desiredSize: (...)
+  ▼ __proto__:
+      ► close: ƒ close()
+      ► constructor: ƒ ReadableStreamDefaultController()
+        desiredSize: (...)
+      ► enqueue: ƒ enqueue()
+      ► error: ƒ error()
+      ► get desiredSize: ƒ desiredSize()
+      ► __proto__: Object
+~~~
+
+<sup>Метод **`enqueue()`** помещает переданный ему аргументом фрагмент данных ( `chunk` ) в управляемый контроллером поток</sup>
+
+________________________________________
+
+:coffee: **2**
+
+<sup>С помощью конструктора **`ReadableStream`** создадим экземпляр **_`textStream`_**</sup><br>
+<sup>Передадим конструктору объект с методом `start()`</sup><br>
+<sup>В методе `start()` объявим массив сообщений, которые и будут чанками потока</sup><br>
+<sup>Далее запустим цикл, который поочередно будет помещать сообщения в контролиремый поток с помощью метода **`enqueue()`** контроллера потока</sup><br>
+<sup>По завершении передачи данных вызовем метод `close()` контроллера потока</sup><br>
+
+~~~js
+const textStream = new ReadableStream({
+    start( controller ) {
+        let messages = [
+            "How do you use the Streams API’s readable stream functionality?",
+            "The Fetch API allows you to fetch resources across the network",
+            "The body property is a simple getter exposing the body contents as a readable stream",
+            "You can consume Fetch Body objects as streams and create your own custom readable streams",
+            "The ReadableStream interface of the Streams API represents a readable stream of byte data"
+        ]
+        while ( messages.length ) {
+            controller.enqueue( messages.shift() )
+        }
+        controller.close()
+    }
+})
+~~~
+
+<sup>Выведем в консоль созданный нами объект **`textStream`**</sup><br>
+
+~~~console
+▼ ReadableStream {locked: false}
+    locked: false
+  ▼ __proto__: ReadableStream
+      ► cancel: ƒ cancel()
+      ► constructor: ƒ ReadableStream()
+      ► getReader: ƒ getReader()
+        locked: (...)
+      ► pipeThrough: ƒ pipeThrough()
+      ► pipeTo: ƒ pipeTo()
+      ► tee: ƒ tee()
+        Symbol(Symbol.toStringTag): "ReadableStream"
+      ► get locked: ƒ locked()
+      ► __proto__: Object
+~~~
+
+<sup>Обратите внимание, что этого объекта есть унаследованный метод **`getReader`**</sup><br>
+<sup>Он нам понадобится для организации чтения данных из потока</sup><br>
+<sup>Метод **`getReader`** возвращает объект </sup><br>
+<sup>Посмотрим на этот объект в консоли:</sup>
+
+~~~js
+const reader = textStream.getReader()
+
+console.log ( reader )
+~~~
+
+<sup>В консоли мы видим, что:</sup><br>
+<sup>• объект **`reader`** является экземпляром класса **ReadableStreamDefaultReader**</sup><br>
+<sup>• у него есть унаследованный метод **`read()`**:</sup><br>
+
+~~~console
+▼ ReadableStreamDefaultReader {}
+    closed: (...)
+  ▼ __proto__:
+      ► cancel: ƒ cancel()
+        closed: (...)
+      ► constructor: ƒ ReadableStreamDefaultReader()
+      ► read: ƒ read()
+      ► releaseLock: ƒ releaseLock()
+      ► get closed: ƒ closed()
+      ► __proto__: Object
+~~~
+
+<sup>Посмотрим, что возвращает метод **_`read()`_** объекта **`reader`**</sup><br>
+
+~~~js
+console.log ( reader.read() )  // ► Promise {<resolved>: {…}}
+~~~
+
+<sup>Итак, мы знаем все, что нам нужно: метод **_`read()`_** объекта **`reader`** возвращает промис</sup><br>
+<sup>Теперь можно организовать чтение потока **`textStream`**</sup>
+
+<sup>Создадим контейнер **`messageBox`** для вывода текста получаемых сообщений на страницу и добавим ему метод **_`putChank`_**, который получает очередной фрагмент потока и помещает его в контейнер:</sup>
+
+~~~js
+const messageBox = document.body.appendChild (
+    document.createElement ( "section" )
+)
+
+messageBox.putChank = function ( chank ) {
+    this.appendChild (
+        document.createElement( 'p' )
+    ).textContent = chank
+}
+~~~
+
+<sup>Для считывания данных из потока объявим функцию **`readStream`**</sup><br>
+<sup>Функция **`readStream`** будет получать два аргумента: ссылку на поток и ссылку на контейнер для вывода данных</sup><br>
+<sup>Используем метод **`getReader()`** объекта класса `ReadableStream`</sup><br>
+<sup>Этот метод вызвращает объект </sup><br>
+<sup></sup><br>
+
+~~~js
+function readStream ( stream, container ) {
+    const reader = stream.getReader()
+    reader.read().then(
+        function getChank ( { done, value } ) {
+            if ( done ) return
+            container.putChank ( value )
+            return reader.read().then( getChank )
+        }
+    )
+}
+~~~
+
+Недостаток: В этом случае вложенные вызовы могут привести к переполнению стека
+
+Однако если использовать асинхронную функцию для чтения данных из потока:
+
+~~~js
+async function readStream ( stream, container ) {
+    const reader = stream.getReader()
+    do {
+        var { done, value } = await reader.read()
+        container.putChank ( done ? "" : value )
+    } while ( !done )
+}
+~~~
+
+то вложенных вызовов не будет, и переполнение стека нам не грозит, в чем можно убедиться на видео
+
+[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Youtube.png/480px-Youtube.png" width="80">](https://youtu.be/OJOOBgqbsmk)
+
+_______________________________________________
+
+:coffee: **3**
+
+~~~js
+const stream = new ReadableStream({
+    start( controller ) {
+        let num = 70
+        return push()
+        function push() {
+            fetch( `https://api.github.com/users/${num++}` )
+                .then( response => response.json() )
+                .then (
+                    response => document.body.appendChild(
+                        document.createElement ( "img" )
+                    ).src = response.avatar_url
+                )
+            num < 78 ? push() : null
+        }
+    }
+})
+~~~
+
+
+~~~js
 fetch ( 'http://ptsv2.com/t/garevna/d/980001/json')
    .then ( response => console.log ( response.body ) )
-```
+~~~
+
 ###### Результат
 ```console
 ▼ ReadableStream {}
