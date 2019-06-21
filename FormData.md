@@ -86,12 +86,14 @@ formData.get ("token")    // null
 Возвращает объект-итератор ( будем изучать позже )
 
 :coffee: :one:
+
 ```javascript
-var iterator = formData.keys()
+var iterator = formData.entries()
 iterator.next()
 iterator.next()
 ...
 ```
+
 :coffee: :two:
 ```javascript
 var iterator = formData.keys()
