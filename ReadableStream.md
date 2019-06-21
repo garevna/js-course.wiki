@@ -209,9 +209,11 @@ function readStream ( stream, container ) {
 }
 ~~~
 
-Недостаток: В этом случае вложенные вызовы могут привести к переполнению стека
+<sup>Недостаток: В этом случае вложенные вызовы могут привести к переполнению стека</sup>
 
-Однако если использовать асинхронную функцию для чтения данных из потока:
+[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Youtube.png/480px-Youtube.png" width="80">](https://youtu.be/hZJByg_KcX4)
+
+<sup>Однако если использовать асинхронную функцию для чтения данных из потока:</sup><br>
 
 ~~~js
 async function readStream ( stream, container ) {
