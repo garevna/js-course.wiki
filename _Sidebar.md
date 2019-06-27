@@ -17,7 +17,8 @@
 
 <a name="toc-top"></a>
 ## JS
-  
+
+[<img src="https://www.webfx.com/tools/emoji-cheat-sheet/graphics/emojis/mortar_board.png" width="30"/> **Новая версия**](https://garevna.github.io/a-level-js-lessons/)
 
 | ![point-30] <sup>Перекличка</sup> | [FEA](https://docs.google.com/forms/d/e/1FAIpQLScGN1NIrWMu42sr3lVGOzf3KHd4099eSnRHMOokIpnjXKSSjw/viewform) | [FS](https://docs.google.com/forms/d/e/1FAIpQLScBwPdTMDFxSP_m7Yen_ZQnLxNrFlAtPbIO967VZXjkJf_LVg/viewform) |
 |-|-|-|
@@ -35,8 +36,6 @@ ________________________________________________________________________________
 | [<sup>**6**</sup>](#toc-6) |  [<sup>**7**</sup>](#toc-7) |  [<sup>**8**</sup>](#toc-8) | [<sup>**9**</sup>](#toc-9) | [<sup>**10**</sup>](#toc-10) |
 | [<sup>**11**</sup>](#toc-11) | [<sup>**12**</sup>](#toc-12) | [<sup>**13**</sup>](#toc-13) | [<sup>**14**</sup>](#toc-14) | [<sup>**15**</sup>](#toc-15) |
 | [<sup>**16**</sup>](#toc-16) | [<sup>**17**</sup>](#toc-17) | [<sup>**18**</sup>](#toc-18) | [<sup>**19**</sup>](#toc-19) |
-
-[<img src="https://www.webfx.com/tools/emoji-cheat-sheet/graphics/emojis/mortar_board.png" width="30"/> **Новая версия**](https://garevna.github.io/a-level-js-lessons/)
 
 ______________________________________________________________________________________
 
