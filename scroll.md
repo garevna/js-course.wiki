@@ -38,12 +38,19 @@
 
     ширина "прокрученной" части элемента 
     ( слева )
-***
-|[:coffee: :one:](https://plnkr.co/edit/2TACKm8yWn4FnbSujOGu?p=preview)|
+
+_______________________________________________
+
+|[:coffee: **1**](https://garevna.github.io/js-samples/chanks/scroll.html)|
 |-|
 
-###### :coffee: :two: Выполните код в консоли
-```javascript
+__________________________________________
+
+###### :coffee: 2 
+
+Выполните код в консоли
+
+~~~js
 var randomMovie = ( function ( url ) {
 
     function randomPosition ( axis ) {
@@ -99,7 +106,39 @@ var randomMovie = ( function ( url ) {
 })( "https://cdn.vuetifyjs.com/images/logos/v-alt.svg"  )
 
 randomMovie ( 50 )
-```
+~~~
 
-***
-###### :mortar_board: getBoundingClientRect()
+___________________________________________________
+
+## :mortar_board: getBoundingClientRect()
+
+Все элементы DOM наследуют от `Element`
+
+У объекта `Element._prototype_` есть метод **`getBoundingClientRect()`**
+
+
+Метод возвращает объект класса `DOMRect`
+
+Координаты `top`, `left`, `bottom`, `right` элемента определяются относительно верхнего левого угла viewport
+При прокрутке страницы эти координаты изменяются
+
+~~~js
+document.querySelector ( "p" )
+    .getBoundingClientRect()
+~~~
+
+~~~console
+▼ DOMRect {x: 166.5, y: -2905, width: 520, height: 100, top: -2905, …}
+    bottom: -2805
+    height: 100
+    left: 166.5
+    right: 686.5
+    top: -2905
+    width: 520
+    x: 166.5
+    y: -2905
+  ► __proto__: DOMRect
+~~~
+
+|[:coffee: **3**](https://garevna.github.io/js-samples/chanks/getBoundingClientRect.html)|
+|-| 
