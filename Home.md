@@ -1,6 +1,9 @@
 ![](https://github.com/garevna/js-course/blob/master/images/js_cup-ico.png?raw=true)
 # Client-side JS
-***
+______________________________________
+
+[<img src="https://www.webfx.com/tools/emoji-cheat-sheet/graphics/emojis/mortar_board.png" width="30"/> **Новая версия**](https://garevna.github.io/a-level-js-lessons/)
+______________________________________
 <table>
     <tr>
         <td width="200">
