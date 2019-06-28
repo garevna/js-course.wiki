@@ -290,6 +290,7 @@ ________________________________________________________________________________
     * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#async)
 * [API](API)
 * [REST | HATEOAS](REST)
+* [status codes](AJAX-respose-codes)
 * [![hw-20] JSON placeholder](JSON-placeholder)
 * [![hw-20] JSON server](JSON-server)
 * [![hw-20] fake chat](Fake-chat)
