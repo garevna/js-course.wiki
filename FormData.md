@@ -1,9 +1,13 @@
 # :mortar_board: FormData
 
-## :mortar_board: FormData()
+Объекты класса **FormData** предоставляют интефейс для манипулирования данными форм и могут быть отправлены на сервер с помощью `XMLHttpRequest` или `Fetch API`
+
+_______________________________________
+
+## :mortar_board: Конструктор
 Конструктор FormData() создает объект класса **_FormData_**
 
-```console
+~~~console
 ▼ FormData {}
   ▼ __proto__: FormData
       ► append: ƒ append()
@@ -20,14 +24,124 @@
       ► Symbol(Symbol.iterator): ƒ entries()
         Symbol(Symbol.toStringTag): "FormData"
       ► __proto__: Object
-```
+~~~
 
-```javascript
+~~~js
 var formData = new FormData()
 formData instanceof FormData   // true
-```
+~~~
 
-:clipboard: Объекты класса **FormData** предоставляют интефейс для манипулирования данными форм и могут быть отправлены на сервер с помощью `XMLHttpRequest` или `Fetch API`
+_____________________________________
+
+## :mortar_board: Работа с формами
+
+Собрать данные из формы в экземпляр класса _FormData_ очень легко - достаточно при создании экземпляра передать конструктору `FormData()` в качестве аргумента ссылку на элемент формы
+
+:warning: Следует помнить, что конструктор будет собирать в объект класса `FormData` из указанной формы только значения свойства `value` тех элементов, у которых указан атрибут **`name`**
+
+:coffee: html
+
+~~~html
+<head>
+  <script src="https://cdn.rawgit.com/chrisveness/crypto/4e93a4d/sha256.js"></script>
+</head>
+<body>
+  <section id="registration">
+      <form id="registrationForm">
+        <input name="user-name" placeholder="Enter your name">
+        <input type="password" id="pass-1" placeholder="Set your password" style="color: red;">
+        <input type="password" id="pass-2" placeholder="Repeat your password" disabled="">
+        <input type="hidden" value="" name="pass-hash">
+        <input type="hidden" value="" name="user-photo">
+        <img src="https://avatarko.ru/img/kartinka/1/multfilm_gomer.png" id="user-photo-preview" width="80">
+        <input type="file" name="file" id="file" class="inputfile" />
+        <label for="file">Select avatar</label>
+      </form>
+      <button id="register-button">Register</button>
+  </section>
+  <section id="userInfo">
+    <h4></h4>
+    <img src=null width="80">
+  </section>
+</body>
+~~~
+
+:coffee: js
+
+~~~js
+let currentUser = null
+document.getElementById ( "userInfo" ).style.display = "none"
+
+document.querySelector( "input[type='file']" )
+    .onchange = function ( event ) {
+        let photo = event.target.files[0]
+        if ( photo.type.indexOf ( "image" ) !== 0 ) return
+        let picture = URL.createObjectURL ( photo )
+        document.getElementById ( "user-photo-preview" ).src = picture
+        document.getElementsByName ( "user-photo" )[0].value = picture
+    }
+
+document.getElementById ( "pass-1" ).oninput = function ( event ) {
+    let pass = event.target.value
+    event.target.valid = pass.length > 6 && !!pass.match ( /\d/ ) && !!pass.match ( /\D/ )
+    event.target.style.color = event.target.valid ? "green" : "red"
+    document.getElementById ( "pass-2" ).disabled = !event.target.valid
+}
+
+document.getElementById ( "pass-2" ).oninput = function ( event ) {
+    event.target.valid = event.target.value === document.getElementById ( "pass-1" ).value
+    event.target.style.color = event.target.valid ? "green" : "red"
+}
+
+document.getElementById ( "pass-2" ).onchange = function ( event ) {
+    event.target.valid ? 
+        document.getElementsByName ( "pass-hash" )[0]
+            .value = Sha256.hash ( event.target.value ) : null
+}
+
+document.getElementById ( "register-button" ).onclick = function ( event ) {
+    let formData = new FormData(
+        document.getElementById ( "registrationForm" )
+    )
+    let result = {}
+    formData.forEach (
+      ( val, key ) => Object.assign ( result, { [key]: val } )
+    )
+    fetch( url, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify ( result )
+    }).then ( response => response.json() )
+        .then ( response => {
+            currentUser = response 
+            document.body.querySelector ( "#userInfo > h4" )
+                .innerText = currentUser[ "user-name" ]
+            document.body.querySelector ( "#userInfo > img" )
+                .src = currentUser[ "user-photo" ]
+            document.cookie = `userId=${currentUser.id}`
+            document.cookie = `userPass=${currentUser["pass-hash"]}`
+            document.getElementById ( "registration" ).style.display = "none"
+            document.getElementById ( "userInfo" ).style.display = "block"
+        })
+}
+~~~
+
+________________________________________________
+
+
+[:coffee: **Live demo**](https://garevna.github.io/js-samples/#29)
+
+________________________________________________
+
+Обратите внимание, что в этом примере мы делаем скрытые поля формы, которые не отображаются пользователю, однако их содержимое будет включено в объект `formData`
+
+При этом в форме есть поля, не имеющие атрибута `name`
+Они отображаются пользователю, однако их содержимое не будет включено в объект `formData`
+
+
+____________________________________________
 
 ## Методы
 
