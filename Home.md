@@ -2,7 +2,7 @@
 # Client-side JS
 ______________________________________
 
-[<img src="https://www.webfx.com/tools/emoji-cheat-sheet/graphics/emojis/mortar_board.png" width="30"/> **Новая версия**](https://garevna.github.io/a-level-js-lessons/)
+[<img src="https://www.webfx.com/tools/emoji-cheat-sheet/graphics/emojis/mortar_board.png" width="30"/> **Новая версия**](https://a-level-js-lessons.glitch.me/)
 ______________________________________
 <table>
     <tr>
