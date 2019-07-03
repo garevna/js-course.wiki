@@ -18,7 +18,7 @@
 <a name="toc-top"></a>
 ## JS
 
-[<img src="https://www.webfx.com/tools/emoji-cheat-sheet/graphics/emojis/mortar_board.png" width="30"/> **Новая версия**](https://garevna.github.io/a-level-js-lessons/)
+[<img src="https://www.webfx.com/tools/emoji-cheat-sheet/graphics/emojis/mortar_board.png" width="30"/> **Новая версия**](https://a-level-js-lessons.glitch.me/)
 
 | ![point-30] <sup>Перекличка</sup> | [FEA](https://docs.google.com/forms/d/e/1FAIpQLScGN1NIrWMu42sr3lVGOzf3KHd4099eSnRHMOokIpnjXKSSjw/viewform) | [FS](https://docs.google.com/forms/d/e/1FAIpQLScBwPdTMDFxSP_m7Yen_ZQnLxNrFlAtPbIO967VZXjkJf_LVg/viewform) |
 |-|-|-|
