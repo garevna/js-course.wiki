@@ -39,7 +39,7 @@ ______________________________________
 [<sup>• substring()</sup>](Strings-methods-substring)<br>
 [<sup>• substr()</sup>](Strings-methods-substr)<br>
 [<sup>• toLowerCase()</sup>](Strings-methods-toLowerCase)<br>
-[<sup>• toUpperCase()</sup>`](Strings-methods-toUpperCase)<br>
+[<sup>• toUpperCase()</sup>](Strings-methods-toUpperCase)<br>
 [<sup>• split()</sup>](Strings-methods-split)<br>
 [<sup>• trim()</sup>](Strings-methods-trim)<br>
 [<sup>• charAt()</sup>](Strings-methods-charAt)<br>
