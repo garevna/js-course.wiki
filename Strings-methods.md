@@ -18,7 +18,8 @@
 * [`charCodeAt()`](Strings-methods-charCodeAt)
 * [`repeat()`](Strings-methods-repeat)
 * [`replace()`](Strings-methods-replace)
-* [`padStart & padEnd`](Strings-methods-padStart-padEnd)
+* [`padStart() & padEnd()`](Strings-methods-padStart-padEnd)
+* [`startsWith()`](Strings-methods-startsWith)
 
 :file_folder:` Дополнительно`
 
