@@ -42,6 +42,8 @@ ______________________________________________
 [<sup>• replace()</sup>](Strings-methods-replace)<br>
 [<sup>• padStart & padEnd</sup>](Strings-methods-padStart-padEnd)<br>
 [<sup>• startsWith()</sup>](Strings-methods-startsWith)
+
+
 :file_folder:` Дополнительно`
 
 * [`String.fromCharCode()`](String-fromCharCode)
