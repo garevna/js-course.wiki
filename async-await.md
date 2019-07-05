@@ -275,15 +275,105 @@ ______________________________________________
 
 ## :mortar_board: await
 
-:warning: Ключевое слово `await` можно использовать только внутри асинхронных функций
+:warning: Ключевое слово **`await`** можно использовать только внутри асинхронных функций
 
 В противном случае будет сгенерировано исключение
 
 :no_entry: `Uncaught SyntaxError: await is only valid in async function`
 
-:warning: Ключевое слово `await` вызывает метод `then()` объекта, следующего за `await`
+:warning: Ключевое слово **`await`** вызывает метод `then()` объекта, следующего за **`await`**
 
 :coffee: **5**
+
+Обратите внимание на последовательность вывода в консоль:
+
+~~~js
+async function hello ( message ) {
+    console.log ( message )
+    return "I've finished"
+}
+
+console.log ( "Start" )
+
+hello( "Hello!" ).then ( response => console.log ( response ) )
+
+console.log ( "Finish" )
+~~~
+
+**Результат:**
+
+~~~console
+Start
+Hello!
+Finish
+I've finished
+~~~
+
+При отсутствии **`await`** код внутри асинхроной функции отработал в основном потоке, синхронно
+
+Сама функция вернула промис, который резолвится строкой "Finish"
+
+А теперь используем ключевое слово **`await`**:
+
+~~~js
+async function hello ( message ) {
+    console.log ( await message )
+    return "I've finished"
+}
+
+console.log ( "Start" )
+
+hello( "Hello!" ).then ( response => console.log ( response ) )
+
+console.log ( "Finish" )
+~~~
+
+Последовательность вывода в консоль изменилась :wink:
+
+**Результат:**
+
+~~~console
+Start
+Finish
+Hello!
+I've finished
+~~~
+
+Теперь передадим функции `hello` не строку "Hello!", а промис, который резолвится этой строкой:
+
+~~~js
+async function hello ( message ) {
+    console.log ( await message )
+    return "I've finished"
+}
+
+console.log ( "Start" )
+
+hello( new Promise (
+    resolve => resolve ( "Hello!" )
+) ).then ( response => console.log ( response ) )
+
+console.log ( "Finish" )
+~~~
+
+**Результат:**
+
+~~~console
+Start
+Finish
+Hello!
+I've finished
+~~~
+
+Как мы видим, результат идентичен предыдущему
+
+**Вывод**: если после **`await`** следует значение, то это значение "заврачивается" в промис, который тут же резолвится этим значением
+
+Это означает, что создавать асинхронщину с помощью асинхронной функции очень легко :wink:
+
+___________________________________________________________
+
+:coffee: **6**
 
 ~~~js
 async function getUser ( userNum ) {
@@ -302,7 +392,7 @@ getUser ( 5 )
 
 ____________________________
 
-:coffee: **6**
+:coffee: **7**
 
 ~~~js
 const browsers = [ "Chrome", "Mozilla", "Safari", "IE" ]
@@ -334,7 +424,7 @@ showBrowsers ()
 
 _________________________________
 
-:coffee: **7**
+:coffee: **8**
 
 ~~~js
 let user = {
@@ -356,13 +446,34 @@ showMustGoOn ( user )
 console.log ( "Finish" )
 ~~~
 
+Если случайное число окажется больше 0.5, то мы увидим в консоли такую картинку:
+
+~~~console
+Start
+Finish
+Begin with Stephan
+Access granted for Stephan
+~~~
+
+в противном случае картинка будет такой:
+
+~~~console
+Start
+Finish
+Begin with Stephan
+undefined
+► Uncaught (in promise) Access denied for Stephan
+~~~
+
+Итак, **`await`** вызывает метод `then` объекта `user`
+
 ______________________________________________
 
 ## :mortar_board: Упорядочивание асинхронных процессов
 
 Итак, асинхронная функция является "оберткой" для нескольких асинхронных операций, которые строго упорядочиваются, т.е. их коллбэки отрабатывают в заданной последовательности
 
-:coffee: **8**
+:coffee: **9**
 
 Предположим, есть три функции: `first`, `second` и `third`, которые возвращают промис
 
@@ -439,7 +550,7 @@ test()
 
 __________________________________________________
 
-:coffee: **9**
+:coffee: **10**
 
 ~~~js
 async function getUsersData ( userName ) {
@@ -471,7 +582,7 @@ ________________________________________________
 
 ## :mortar_board: async function vs Propmise.all
 
-:coffee: **10**
+:coffee: **11**
 
 Синхронизация асинхронных процессов приводит к увеличению времени выполнения
 
@@ -553,7 +664,7 @@ time: 1001.474365234375ms
 
 __________________________________________________
 
-:coffee: **11**
+:coffee: **12**
 
 ~~~js
 function getData ( typ ) {
@@ -601,7 +712,7 @@ getAllData ( "figures", "colors", "diameters" )
 
 _____________________________________________________________________
 
-| [:coffee: :five:](https://plnkr.co/edit/jsH8XKmc0B6g4q8iPZBf?p=preview) | `Пример в песочнице` |
+| [:coffee: **13**](https://plnkr.co/edit/jsH8XKmc0B6g4q8iPZBf?p=preview) | `Пример в песочнице` |
 |-|-|
 
 ***
