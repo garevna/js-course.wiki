@@ -6,20 +6,20 @@
 
 :file_folder: `Методы строк`
 
-* [`indexOf()`](Strings-methods-indexOf)
-* [`slice()`](Strings-methods-slice)
-* [`substring()`](Strings-methods-substring)
-* [`substr()`](Strings-methods-substr)
-* [`toLowerCase()`](Strings-methods-toLowerCase)
-* [`toUpperCase()`](Strings-methods-toUpperCase)
-* [`split()`](Strings-methods-split)
-* [`trim()`](Strings-methods-trim)
-* [`charAt()`](Strings-methods-charAt)
-* [`charCodeAt()`](Strings-methods-charCodeAt)
-* [`repeat()`](Strings-methods-repeat)
-* [`replace()`](Strings-methods-replace)
+[<sup>• indexOf()</sup>](Strings-methods-indexOf)<br>
+[<sup>• slice()</sup>](Strings-methods-slice)<br>
+[<sup>• substring()</sup>](Strings-methods-substring)<br>
+[<sup>• substr()</sup>](Strings-methods-substr)<br>
+[<sup>• toLowerCase()</sup>](Strings-methods-toLowerCase)<br>
+[<sup>• toUpperCase()</sup>](Strings-methods-toUpperCase)<br>
+[<sup>• split()</sup>](Strings-methods-split)<br>
+[<sup>• trim()</sup>](Strings-methods-trim)<br>
+[<sup>• charAt()</sup>](Strings-methods-charAt)<br>
+[<sup>• charCodeAt()</sup>](Strings-methods-charCodeAt)<br>
+[<sup>• repeat()</sup>](Strings-methods-repeat)<br>
+[<sup>• replace()</sup>](Strings-methods-replace)<br>
 
-***
+______________________________________________________________________
 
 ## :mortar_board: padStart & padEnd
 
@@ -67,18 +67,21 @@ for ( var city of cities ) {
 Город: Женева           ( 2 )
 ```
 
-***
+______________________________________________________
+
+[<sup>• startsWith()</sup>](Strings-methods-startsWith)
+_____________________________________________________
 
 :file_folder:` Дополнительно`
 
-* [`String.fromCharCode()`](String-fromCharCode)
-* [`Переменные в литералах`](Strings-vars-and-literals)
+[<sup>• String.fromCharCode()</sup>](String-fromCharCode)
+[<sup>• Переменные в литералах</sup>](Strings-vars-and-literals)
 
-***
+______________________________________________________
 
 #### [:briefcase: Тесты](https://garevna.github.io/js-quiz/#stringMethods)
 
-***
+____________________________________________________________
 
 | [:link:` MDN`](https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/String "Открывайте в новой вкладке") | [:link:` String Methods`](https://www.w3schools.com/js/js_string_methods.asp "Открывайте в новой вкладке") | [:link:` String Reference`](https://www.w3schools.com/jsref/jsref_obj_string.asp "Открывайте в новой вкладке") |
 |-|-|-|
