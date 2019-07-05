@@ -23,7 +23,7 @@
 
 :file_folder:` Дополнительно`
 
-[<sup>• String.fromCharCode()</sup>](String-fromCharCode)
+[<sup>• String.fromCharCode()</sup>](String-fromCharCode)<br>
 [<sup>• Переменные в литералах</sup>](Strings-vars-and-literals)
 
 ______________________________
