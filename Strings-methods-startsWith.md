@@ -57,18 +57,18 @@ for ( var city of cities ) {
 -
 ~~~
 
-***
+_____________________________________________________________
 
 :file_folder:` Дополнительно`
 
-* [`String.fromCharCode()`](String-fromCharCode)
-* [`Переменные в литералах`](Strings-vars-and-literals)
+[<sup>• String.fromCharCode()</sup>](String-fromCharCode)<br>
+[<sup>• Переменные в литералах</sup>](Strings-vars-and-literals)
 
-***
+_________________________________________________________________
 
 #### [:briefcase: Тесты](https://garevna.github.io/js-quiz/#stringMethods)
 
-***
+__________________________________________________________________
 
 | [:link:` MDN`](https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/String "Открывайте в новой вкладке") | [:link:` String Methods`](https://www.w3schools.com/js/js_string_methods.asp "Открывайте в новой вкладке") | [:link:` String Reference`](https://www.w3schools.com/jsref/jsref_obj_string.asp "Открывайте в новой вкладке") |
 |-|-|-|
