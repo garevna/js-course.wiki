@@ -1,22 +1,11 @@
-![](https://github.com/garevna/js-course/blob/master/images/js_cup-ico.png?raw=true)
-# Client-side JS
+| [<img src="https://github.com/garevna/js-samples/blob/gh-pages/images/JS-large.gif?raw=true" width="150" title="Новая версия"/><br>**<sup>Новая версия</sup>**](https://a-level-js-lessons.glitch.me/) |  _Я думаю, что ООП без классов — это подарок человечеству от JavaScript_<br>[Дуглас Крокфорд](www.crockford.com)| <img src="https://github.com/garevna/js-course/blob/master/pictures/douglas-crockford.jpg" width="150"/> |
+|-|-|-|
+
 ______________________________________
 
-[<img src="https://www.webfx.com/tools/emoji-cheat-sheet/graphics/emojis/mortar_board.png" width="30"/> **Новая версия**](https://a-level-js-lessons.glitch.me/)
-______________________________________
-<table>
-    <tr>
-        <td width="200">
-            <img src="https://github.com/garevna/js-course/blob/master/pictures/douglas-crockford.jpg" width="200"/>
-        </td>
-        <td>
-            <p>«<em>Я думаю, что ООП без классов — это подарок человечеству от JavaScript</em>»</p>
-            <p><b><a href="http://www.crockford.com/" target="_blank">Дуглас Крокфорд</a></b></p>
-        </td>
-    </tr>
-</table>
-
-***
-
-| :rewind: [HTML/ CSS](https://github.com/garevna/wiki/wiki) | [React](http://doc.a-level.com.ua/react) :fast_forward: |
+| [<img src="https://camo.githubusercontent.com/00a340f6780e6e6ce6db47a986c10cd4e5f31f75/687474703a2f2f67617265766e612e70702e75612f627574746f6e732f68746d6c2d6373732e706e67" height="50" title="HTML/CSS"/>](https://github.com/garevna/wiki/wiki) | [<img src="https://coder.clothing/images/stories/virtuemart/product/reactjs-logo-sticker.jpg" height="50" title="React">](http://doc.a-level.com.ua/react) |
 |-|-|
+______________________________________
+
+
+
