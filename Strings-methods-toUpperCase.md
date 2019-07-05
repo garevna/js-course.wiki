@@ -44,8 +44,8 @@ _______________________________________________
 
 :file_folder:` Дополнительно`
 
-* [`String.fromCharCode()`](String-fromCharCode)
-* [`Переменные в литералах`](Strings-vars-and-literals)
+[<sup>• String.fromCharCode()</sup>](String-fromCharCode)<br>
+[<sup>• Переменные в литералах</sup>](Strings-vars-and-literals)
 
 ***
 
