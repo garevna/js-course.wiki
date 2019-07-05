@@ -11,6 +11,7 @@
 ### indexOf()
 
 Этот метод позволяет найти подстроку в строке:
+
 ```javascript
 "my new book".indexOf ( "new" )
 ```
@@ -32,20 +33,21 @@ console.log ( pos )
 
 :warning: Если указанная подстрока не будет найдена в текущей строке, то метод `indexOf()` вернет значение -1
 
-***
+______________________________________
 
-* [`slice()`](Strings-methods-slice)
-* [`substring()`](Strings-methods-substring)
-* [`substr()`](Strings-methods-substr)
-* [`toLowerCase()`](Strings-methods-toLowerCase)
-* [`toUpperCase()`](Strings-methods-toUpperCase)
-* [`split()`](Strings-methods-split)
-* [`trim()`](Strings-methods-trim)
-* [`charAt()`](Strings-methods-charAt)
-* [`charCodeAt()`](Strings-methods-charCodeAt)
-* [`repeat()`](Strings-methods-repeat)
-* [`replace()`](Strings-methods-replace)
-* [`padStart & padEnd`](Strings-methods-padStart-padEnd)
+[<sup>• slice()</sup>](Strings-methods-slice)<br>
+[<sup>• substring()</sup>](Strings-methods-substring)<br>
+[<sup>• substr()</sup>](Strings-methods-substr)<br>
+[<sup>• toLowerCase()</sup>](Strings-methods-toLowerCase)<br>
+[<sup>• toUpperCase()</sup>`](Strings-methods-toUpperCase)<br>
+[<sup>• split()</sup>](Strings-methods-split)<br>
+[<sup>• trim()</sup>](Strings-methods-trim)<br>
+[<sup>• charAt()</sup>](Strings-methods-charAt)<br>
+[<sup>• charCodeAt()</sup>](Strings-methods-charCodeAt)<br>
+[<sup>• repeat()</sup>](Strings-methods-repeat)<br>
+[<sup>• replace()</sup>](Strings-methods-replace)<br>
+[<sup>• padStart & padEnd</sup>](Strings-methods-padStart-padEnd)<br>
+[<sup>• startsWith()</sup>](Strings-methods-startsWith)
 
 :file_folder:` Дополнительно`
 
