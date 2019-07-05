@@ -6,19 +6,19 @@
 
 :file_folder: `Методы строк`
 
-* [`indexOf()`](Strings-methods-indexOf)
-* [`slice()`](Strings-methods-slice)
-* [`substring()`](Strings-methods-substring)
-* [`substr()`](Strings-methods-substr)
-* [`toLowerCase()`](Strings-methods-toLowerCase)
-* [`toUpperCase()`](Strings-methods-toUpperCase)
-* [`split()`](Strings-methods-split)
-* [`trim()`](Strings-methods-trim)
-* [`charAt()`](Strings-methods-charAt)
-* [`charCodeAt()`](Strings-methods-charCodeAt)
-* [`repeat()`](Strings-methods-repeat)
+[<sup>• indexOf()</sup>](Strings-methods-indexOf)<br>
+[<sup>• slice()</sup>](Strings-methods-slice)<br>
+[<sup>• substring()</sup>](Strings-methods-substring)<br>
+[<sup>• substr()</sup>](Strings-methods-substr)<br>
+[<sup>• toLowerCase()</sup>](Strings-methods-toLowerCase)<br>
+[<sup>• toUpperCase()</sup>](Strings-methods-toUpperCase)<br>
+[<sup>• split()</sup>](Strings-methods-split)<br>
+[<sup>• trim()</sup>](Strings-methods-trim)<br>
+[<sup>• charAt()</sup>](Strings-methods-charAt)<br>
+[<sup>• charCodeAt()</sup>](Strings-methods-charCodeAt)<br>
+[<sup>• repeat()</sup>](Strings-methods-repeat)<br>
 
-***
+______________________________________________________
 
 ### replace()
 
@@ -38,9 +38,10 @@ console.log ( str.replace ( "провалился", "победил" ) )
 Ты победил!
 ```
 
-***
+______________________________________________________________
 
-* [`padStart & padEnd`](Strings-methods-padStart-padEnd)
+[<sup>• padStart & padEnd</sup>](Strings-methods-padStart-padEnd)<br>
+[<sup>• startsWith()</sup>](Strings-methods-startsWith)
 
 :file_folder:` Дополнительно`
 
