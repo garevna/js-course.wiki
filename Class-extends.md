@@ -55,7 +55,11 @@ let provider = new Provider
 Теперь протестируем экземпляр:
 
 ~~~js
+provider instanceof Provider  // true
+provider instanceof Array     // true
+
 provider + 5   // 10
+provider * 3   // 15
 ~~~
 
 ______________________________
