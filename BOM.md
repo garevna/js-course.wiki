@@ -25,14 +25,12 @@ _( черновик )_
 
 К числу свойств объекта  **window** относятся следующие объекты:
 
-```
-    ✅ console
-    ✅ navigator
-    ✅ screen
-    ✅ location
-    ✅ history
-    ✅ document
-```
+* console
+* navigator
+* screen
+* location
+* history
+* document
 
 У каждого из этих объектов есть свои свойства и методы
 
@@ -44,7 +42,7 @@ _( черновик )_
 ### **`history`**
 Посмотрим на объект **`history`** в консоли:
 
-```console
+~~~console
 ▼ history: History
       length: 2
       scrollRestoration: "auto"
@@ -65,21 +63,20 @@ _( черновик )_
         ► set scrollRestoration: ƒ ()
         ► get state: ƒ ()
         ► __proto__: Object
-```
-<code>
+~~~
 
-✅ Свойство <b>history.state</b> ( строка ) содержит адрес текущей страницы
+<sup>* Свойство **history.state* ( *строка ) содержит адрес текущей страницы</sup><br>
+<sup>* Свойство **history.length** ( _целое число_ ) содержит число переходов в истории текущей страницы ( _на единицу больше, чем максимально возможное значение для метода go()_ )</sup><br>
+<sup>* С помощью методов **history.back()** и **history.forward()** можно управлять переходами назад / вперед по истории</sup><br>
+<sup>* С помощью метода **go()** ( _аргумент метода - целое число_ ) можно перейти на заданное число страниц вперед ( положительное значение аргумента ) или назад ( отрицательное значение аргумента )</sup>
 
-✅ Свойство <b>history.length</b> ( целое число ) содержит число переходов в истории текущей страницы ( `на единицу больше, чем максимально возможное значение для метода go()` )
+</sup>
 
-✅ С помощью методов <b>history.back()</b> и <b>history.forward()</b> можно управлять переходами назад / вперед по истории
-
-✅ С помощью метода <b>go()</b> ( `если аргумент метода - целое число` ) можно перейти на заданное число страниц вперед ( положительное значение аргумента ) или назад ( отрицательное значение аргумента )
-</code>
-```javascript
+~~~js
 window.history.go(-2)
-```
->>`В HTML5 были введены методы history.pushState () и history.replaceState (), которые позволяют добавлять и изменять записи истории`
+~~~
+
+>><sup>В HTML5 были введены методы history.pushState () и history.replaceState (), которые позволяют добавлять и изменять записи истории</sup><br>
 >>[:link: MDN](https://developer.mozilla.org/ru/docs/Web/API/History_API)
 
 Обратите внимание, что свойство **`history.__proto__`** является ссылкой на **`History()`**, а свойство **`history.__proto__.__proto__`** является ссылкой на  **`Object`**
@@ -88,22 +85,28 @@ window.history.go(-2)
 
 К свойствам объекта **`location`** относятся:
 
-    ✅ hash
-    ✅ host
-    ✅ hostname
-    ✅ href
-    ✅ origin
-    ✅ pathname
-    ✅ port
-    ✅ protocol
-    ✅ search
+* hash
+* host
+* hostname
+* href
+* origin
+* pathname
+* port
+* protocol
+* search
 
 Посмотрим на 
-```console
+
+~~~console
 ▼ __proto__: Location
     ► constructor: ƒ Location()
       Symbol(Symbol.toStringTag): "Location"
     ► __proto__: Object
-```
+~~~
+
+________________________________________________
+
+
+________________________________________________
 
 ### [:briefcase: Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSegoz325rD2axv1Trw3EYZVPFhXbRaEa40WQhSO22EzEEYvZA/viewform) 
