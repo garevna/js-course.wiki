@@ -150,6 +150,7 @@ ________________________________________________________________________________
 |-|-|-|
 
 * [BOM](BOM)
+* [window.postMessage](BOM-postMessage)
 * [Oбъект document](document)
 * [Типы узлов дерева DOM](NodeTypes)
 * [Элементы DOM](DOM-elements)
