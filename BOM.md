@@ -1,11 +1,11 @@
 _( черновик )_
 # :mortar_board: Browser Object Model
 
-## Объект window
+## :mortar_board: Объект window
 
 Посмотрим на свойство **`window.__proto__`** в консоли:
 
-```console
+~~~console
 ▼ __proto__: Window
       PERSISTENT: 1
       TEMPORARY: 0
@@ -21,7 +21,7 @@ _( черновик )_
             ► constructor: ƒ EventTarget()
               Symbol(Symbol.toStringTag): "EventTarget"
             ► __proto__: Object
-```
+~~~
 
 К числу свойств объекта  **window** относятся следующие объекты:
 
@@ -39,7 +39,10 @@ _( черновик )_
 **_viewport_** - часть окна браузера, где отображается веб-страница 
 ( `без панелей и элементов управления самого браузера` )
 
-### **`history`**
+_______________________________________________________
+
+### :mortar_board: history
+
 Посмотрим на объект **`history`** в консоли:
 
 ~~~console
@@ -81,7 +84,9 @@ window.history.go(-2)
 
 Обратите внимание, что свойство **`history.__proto__`** является ссылкой на **`History()`**, а свойство **`history.__proto__.__proto__`** является ссылкой на  **`Object`**
 
-### **`location`**
+____________________________________
+
+### :mortar_board: location
 
 К свойствам объекта **`location`** относятся:
 
@@ -106,7 +111,13 @@ window.history.go(-2)
 
 ________________________________________________
 
+## :mortar_board: Методы объекта `window`
 
-________________________________________________
+### :mortar_board: open()
+### :mortar_board: close()
+### :mortar_board: blur()
+**...**
+### :mortar_board: postMessage()
+______________________________________
 
 ### [:briefcase: Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSegoz325rD2axv1Trw3EYZVPFhXbRaEa40WQhSO22EzEEYvZA/viewform) 
