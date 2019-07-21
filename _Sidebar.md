@@ -292,8 +292,9 @@ ________________________________________________________________________________
 * [API](API)
 * [REST | HATEOAS](REST)
 * [status codes](AJAX-respose-codes)
-* [![hw-20] JSON placeholder](JSON-placeholder)
+* [![hw-20] <sup>JSON placeholder</sup>](JSON-placeholder)
 * [![hw-20] JSON server](JSON-server)
+    * [![hw-20] endpoints](JSON-server-endpoints)
 * [![hw-20] fake chat](Fake-chat)
 * [![hw-20] Homework](hw-14)
 
