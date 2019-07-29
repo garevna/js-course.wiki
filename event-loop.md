@@ -91,7 +91,7 @@ JS — однопоточный язык
 
 т.е. все текущие вызовы основного потока завершатся
 
-| [<img src="https://github.com/garevna/js-course/blob/master/pictures/logo_small_2x-vfl4_cFqn%5B1%5D.png?raw=true" width="80"/>](https://youtu.be/w8hIMAszebU) |
+| ![](https://cdn.glitch.com/a4e0a9fd-ea7b-47cf-b52a-48fd6359c559%2FEvent-Loop-2.gif) |
 |-|
 
 Итак, движок имеет очередь задач ( `Task Queue` )
@@ -100,10 +100,10 @@ JS — однопоточный язык
 
 В момент, когда происходит событие, его обработчик помещается в конец очереди
 
-| [<img src="https://github.com/garevna/js-course/blob/master/pictures/logo_small_2x-vfl4_cFqn%5B1%5D.png?raw=true" width="80"/>](https://www.youtube.com/embed/P77ukSzbgS8) |
+| ![](https://cdn.glitch.com/a4e0a9fd-ea7b-47cf-b52a-48fd6359c559%2FEvent-Loop-1.gif) |
 |-|
 
-***
+________________________________________________
 
 :coffee:
 
