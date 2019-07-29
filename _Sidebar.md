@@ -166,6 +166,7 @@ ________________________________________________________________________________
 |-|-|-|
 
 * [События  DOM](Event)
+* [Mutation Observer](DOM-Mutation-Observer)
 * [Элементы форм](forms)
     * [![hw-20] Тесты](https://garevna.github.io/js-quiz/#forms)
 * [![hw-20] Homework](hw-07)
