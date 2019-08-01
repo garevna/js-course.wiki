@@ -17,6 +17,7 @@
 
 <a name="toc-top"></a>
 ## JS
+[<sup><sup>&copy; Irina H.Fylyppova 2018</sup></sup>]()
 
 [<img src="https://github.com/garevna/js-samples/blob/gh-pages/images/JS.gif?raw=true" width="70"/><br>**<sup>Новая версия</sup>**](https://a-level-js-lessons.glitch.me/)
 
