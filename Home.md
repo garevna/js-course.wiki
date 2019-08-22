@@ -1,4 +1,4 @@
-| [<img src="https://github.com/garevna/js-samples/blob/gh-pages/images/JS-large.gif" width="150" title="Новая версия"/>](https://a-level-js-lessons.glitch.me/) | <img width="500"><br>_Я думаю, что ООП без классов — <br>это подарок человечеству от JavaScript_ | <img src="https://github.com/garevna/js-course/blob/master/pictures/douglas-crockford.jpg" width="150"/> |
+| [<img src="https://github.com/garevna/js-samples/blob/gh-pages/images/JS-large.gif" width="150" title="Новая версия"/>](https://js-lessons.glitch.me/) | <img width="500"><br>_Я думаю, что ООП без классов — <br>это подарок человечеству от JavaScript_ | <img src="https://github.com/garevna/js-course/blob/master/pictures/douglas-crockford.jpg" width="150"/> |
 |:-:|-:|:-:|
 | [**<sup>Новая версия</sup>**](https://js-lessons.glitch.me/) | | [_<sup>Дуглас Крокфорд</sup>_](www.crockford.com) |
 
