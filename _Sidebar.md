@@ -18,7 +18,7 @@
 <a name="toc-top"></a>
 [<sup><sup>&copy; Irina H.Fylyppova 2018</sup></sup>](LICENSE)
 
-[<img src="https://github.com/garevna/js-samples/blob/gh-pages/images/JS.gif?raw=true" width="70"/><br>**<sup>Новая версия</sup>**](https://a-level-js-lessons.glitch.me/)
+[<img src="https://github.com/garevna/js-samples/blob/gh-pages/images/JS.gif?raw=true" width="70"/><br>**<sup>Новая версия</sup>**](https://js-lessons.glitch.me/)
 
 | ![point-30] <sup>Перекличка</sup> | [FEA](https://docs.google.com/forms/d/e/1FAIpQLScGN1NIrWMu42sr3lVGOzf3KHd4099eSnRHMOokIpnjXKSSjw/viewform) | [FS](https://docs.google.com/forms/d/e/1FAIpQLScBwPdTMDFxSP_m7Yen_ZQnLxNrFlAtPbIO967VZXjkJf_LVg/viewform) |
 |-|-|-|
