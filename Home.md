@@ -9,7 +9,7 @@ ______________________________________
 <br>
 <br>
 
-[<img src="https://camo.githubusercontent.com/00a340f6780e6e6ce6db47a986c10cd4e5f31f75/687474703a2f2f67617265766e612e70702e75612f627574746f6e732f68746d6c2d6373732e706e67" width="80" title="HTML/CSS"/>](https://github.com/garevna/wiki/wiki)
+[<img src="https://camo.githubusercontent.com/00a340f6780e6e6ce6db47a986c10cd4e5f31f75/687474703a2f2f67617265766e612e70702e75612f627574746f6e732f68746d6c2d6373732e706e67" width="80" title="HTML/CSS"/>](https://github.com/garevna/wiki/wiki) <img src="https://www.webfx.com/tools/emoji-cheat-sheet/graphics/emojis/point_left.png" width="40"> <sup><sup>**Хочешь верстку? - сюда ходи**</sup></sup>
 
 ______________________________________
 
