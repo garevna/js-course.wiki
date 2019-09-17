@@ -30,47 +30,50 @@
 
 #### :coffee: 1
 
-```javascript
+~~~js
 const fruits = [ "банан", "апельсин", "киви" ]
 let [ var1, var2, var3 ] = fruits
 
 console.info ( var1 )   // "банан"
 console.info ( var2 )   // "апельсин"
 console.info ( var3 )   // "киви"
-```
+~~~
 
 #### :coffee: 2
 
 ###### обмен значениями между переменными 
 
-```javascript
+~~~js
 let x = 5, y = 7, z = 9
 [ x, y, z ] = [ y, z, x ]
 
 console.info ( x )  // 7
 console.info ( y )  // 9
 console.info ( z )  // 5
-```
+~~~
 
 #### :coffee: 3
 
 ###### Функция getArr возвращает массив
 
-```javascript
+~~~js
 let getArr = deg => [ Math.sin ( deg ), Math.cos ( deg ) ]
-```
+~~~
+
 ###### получим результат ее работы в переменные  _sin30_  и  _cos30_
-```javascript
+
+~~~js
 let [ sin30, cos30 ] = getArr ( Math.PI/3 )
 
 console.info ( sin30 )  // 0.8660254037844386
 console.info ( cos30 )  // 0.5
-```
+~~~
 
 #### :coffee: 4
 
 ###### выборка
-```javascript
+
+~~~js
 let getAngleData = 
     deg => [ 
         Math.sin ( deg ), 
@@ -78,17 +81,67 @@ let getAngleData =
         Math.tan ( deg ), 
         Math.atan ( deg ) 
     ]
-```
+~~~
 
 ###### Вызовем эту функцию, но "пропустим" возвращаемое ею значение тангенса угла:
 
-```javascript
+~~~js
 let [ sin30, cos30, , arctg30 ] = getAngleData ( Math.PI/3 )
 
 console.info ( sin30 )  // 0.8660254037844386
 console.info ( cos30 )  // 0.5
 console.info ( arctg30 )  // 0.808448792630022
-```
+~~~
+
+_____________________________________
+
+:coffee: **5**
+
+###### Использование деструктурирующего присваивания при сортировке массива
+
+Объявим массив чисел:
+
+~~~js
+var array = [ 5, 1, 4, 9, 3, 8, 0 ]
+~~~
+
+Выполним следующий код:
+
+~~~js
+array.forEach (
+    ( item, index, arr ) => {
+        let current = index, prev = index
+        while ( --prev >= 0 ) {
+            if ( arr [ current ] < arr [ prev ] ) {
+                [ arr [ prev ], arr [ current ] ] = 
+                    [ arr [ current ], arr [ prev ] ];
+                current = prev
+            }
+        }
+    }
+)
+~~~
+
+В результате исходный массив array станет таким:
+
+~~~console
+[0, 1, 3, 4, 5, 8, 9]
+~~~
+
+Теперь изменим исходный массив:
+
+~~~js
+var array = [ "undefined", "number", "boolean", "string", "function", "symbol", "object" ]
+~~~
+
+и выполним тот же код
+
+В результате исходный массив станет таким:
+
+~~~console
+["boolean", "function", "number", "object", "string", "symbol", "undefined"]
+~~~
+______________________________________________________________________________
 
 ###### Объекты
 
@@ -97,9 +150,9 @@ console.info ( arctg30 )  // 0.808448792630022
 :warning: При этом имена переменных должны совпадать с именами свойств объекта<br/>
 ( порядок следования не имеет значения )
 
-:coffee:
+:coffee: **6**
 
-```javascript
+~~~js
 const user = { 
     name: "Georg", 
     role: "admin", 
@@ -111,25 +164,30 @@ let { name, role, stars } = user
 console.info ( name )   // "Georg"
 console.info ( role )   // "admin"
 console.info ( stars )  // 5
-```
+~~~
+
 :warning: :one:
 
 если при деструктуризации объекта переменные в левой части оператора присваивания были объявлены ранее, то все выражение нужно заключить в круглые скобки:
 
-```javascript
+~~~js
 let name, age
 
 ( { name, age } = { name: "Ivan", age: 25 } )
-```
+~~~
+
 В противном случае будет сгенерировано исключение
-```console
+
+~~~console
 ⛔️ Uncaught SyntaxError: Unexpected token =
-```
+~~~
+
 :warning: :two:
 
 Если мы хотим присвоить значение переменной с именем, отличающимся от имени свойства деструктурируемого объекта,
 то при перечислении имен свойств в левой части оператора присваивания через двоеточие можно указать новое имя переменной:
-```javascript
+
+~~~js
 const user = { 
     login: "Ivan", 
     age: 42, 
@@ -143,12 +201,14 @@ let {
 
 console.log( userName )   // "Ivan"
 console.log( employed )   // true
-```
+~~~
+
 :warning: :three:
 
 При деструктуризации объектов можно устанавливать значения переменных по умолчанию<br/>
 ( на случай, если такого свойства в объекте нет )
-```javascript
+
+~~~js
 let {
     login = "Сергей",
     speciality = "слесарь"
@@ -156,9 +216,9 @@ let {
  
 console.log( login )       // "Ivan"
 console.log( speciality )  // "слесарь"
-```
+~~~
 
-***
+_______________________________________________________________
 
 ## spread ( `...` )
 
@@ -166,11 +226,11 @@ console.log( speciality )  // "слесарь"
 * результат деструктуризации массива
 * остаток от дестуктурированного массива
 
-#### :coffee: 1
+#### :coffee: 7
 
 ###### функция  _getAngleData_  возвращает массив
 
-```javascript
+~~~js
 let getAngleData = 
     deg => [ 
         Math.sin ( deg ), 
@@ -178,84 +238,84 @@ let getAngleData =
         Math.tan ( deg ), 
         Math.atan ( deg ) 
     ]
-```
+~~~
 
 ###### функция  _func_  принимает 4 аргумента
 
-```javascript
+~~~js
 let func = ( x, y, z, w ) => {
     console.log ( x )
     console.log ( y )
     console.log ( z )
     console.log ( w )
 }
-```
+~~~
 
 ###### Передадим результат работы функции _getAngleData_ функции _func_
 
-```javascript
+~~~js
 func ( ...getAngleData ( Math.PI/3 ) )
 
 // 0.8660254037844386
 // 0.5000000000000001
 // 1.7320508075688767
 // 0.808448792630022
-```
+~~~
 
-#### :coffee: 2
+#### :coffee: 8
 
 ###### получим остаток массива, возвращаемого функцией _getAngleData_, в массив _rest30_
 
-```javascript
+~~~js
 let [ sin30, ...rest30 ] = getAngleData ( Math.PI/3 )
 
 console.info ( sin30 )  // 0.8660254037844386
 console.log ( rest30 )  
 // (3) [0.5000000000000001, 1.7320508075688767, 0.808448792630022]
-```
+~~~
 
-#### :coffee: 3
+#### :coffee: 9
 
 ###### разметка
 
-```html
+~~~html
 <body>
     <p class="paragraph">1</p>
     <p class="paragraph">2</p>
     <p class="paragraph">3</p>
     <p class="paragraph">4</p>
 </body>
-```
+~~~
 
 ###### код
 
-```javascript
+~~~js
 let collection = document.querySelectorAll ( '.paragraph' )
 let [ first, second, third, forth ] = collection
-```
+~~~
 
 ###### или
 
-```javascript
+~~~js
 let [ first, second, third, forth ] = 
     document.querySelectorAll ( '.paragraph' )
-```
+~~~
 ###### результат
 
-```javascript
+~~~js
 console.log ( first )   // <p class="paragraph">1</p>
 console.log ( second )  // <p class="paragraph">2</p>
 console.log ( third )   // <p class="paragraph">3</p>
 console.log ( forth )   // <p class="paragraph">4</p>
-```
+~~~
 
 __________________________________________________________________
 
-#### :coffee: 4
+#### :coffee: 10
 
 ###### Разметка
 
-```html
+~~~html
 <body>
     <button id="registration">Регистрация</button>
     <button id="sign-in">Вход</button>
@@ -268,36 +328,36 @@ __________________________________________________________________
         <button>Submit</button>
     </div>
 </body>
-```
+~~~
 
 ###### Получить элементы по **`id`**
 
-```javascript
+~~~js
 var demo = document.getElementById ( "demo" )
 var btnReg = document.getElementById ( "registration" )
 var btnSignIn = document.getElementById ( "sign-in" )
 var nameElem = document.getElementById ( "name" )
 var passElem = document.getElementById ( "pass" )
 var title = document.getElementById ( "title" )
-```
+~~~
 
 ###### Альтернативный вариант
 
-```javascript
+~~~js
 let [ demo, btnReg, btnSignIn, nameElem, passElem, title ] = 
     [ "demo", "registration", "sign-in", "name", "pass", "title" ]
         .map ( item => document.getElementById ( item ) )
-```
+~~~
 
-***
+____________________________________________________
 
-#### :coffee: 5
+#### :coffee: 11
 
 Посчитаем, сколько раз встречается каждый символ в строке
 
 Результат поместим в объект, где имя каждого свойства будет буквой, а значение - числом, сколько раз этот символ встречается в строке `str`
 
-```javascript
+~~~js
 const lettersCounter = str => Object.assign ( {}, 
     ...str.split('')
         .map( letter => {
@@ -308,11 +368,11 @@ const lettersCounter = str => Object.assign ( {},
 )
 
 lettersCounter ( "htkolkhlfottko" )
-```
+~~~
 
 ###### результат
 
-```
+~~~
 ▼ {h: 2, t: 3, k: 3, o: 3, l: 2, …}
     f: 1
     h: 2
@@ -321,15 +381,15 @@ lettersCounter ( "htkolkhlfottko" )
     o: 3
     t: 3
   ► __proto__: Object
-```
+~~~
 
 ____________________________________________________________________________________________
 
 ### Other samples
 
-#### :coffee: 1
+#### :coffee: 12
 
-```javascript
+~~~js
 function func ( a, b, c ) {
     console.log ( a + b + c )
 }
@@ -342,11 +402,11 @@ user [ Symbol.iterator ] = function* () {
 }
 
 func ( ...user )
-```
+~~~
 
-#### :coffee: 2
+#### :coffee: 13
 
-```javascript
+~~~js
 var x = [ ..."012345" ]
 
 var x = { ..."012345" }
@@ -365,13 +425,13 @@ function test ( { a, b, c } = { a: 3, b: 4, c: 5 } ) {
 func ()
 
 func ( { a: 5, b: 7, c: 8 } )
-```
+~~~
 
 #### Упражнение
 
 Что может вернуть следующий код ( все варианты ):
 
-```javascript
+~~~js
 function first () {
     return Math.random() > 0.5 ? "First" : ""
 }
@@ -380,7 +440,7 @@ function second () {
 }
 
 second() || console.log ( ...[first(),second()] )
-```
+~~~
 ____________________________________________________________________________________________
 
 
