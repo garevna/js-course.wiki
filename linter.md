@@ -1,8 +1,20 @@
-[bash-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/bash-25.png
-[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
-[eslint]: https://eslint.org/img/logo.svg
+[ico20]: https://github.com/garevna/js-course/blob/master/ico/a-level-20.png
+[ico25]: https://github.com/garevna/js-course/blob/master/ico/a-level-25.png
+[ico50]: https://github.com/garevna/js-course/blob/master/ico/a-level-50.png
 
-# <img src="https://eslint.org/img/logo.svg" width="30"/> eslint
+[bash-20]: https://github.com/garevna/js-course/blob/master/ico/bash-20.png
+[bash-25]: https://github.com/garevna/js-course/blob/master/ico/bash-25.png
+[bash-30]: https://github.com/garevna/js-course/blob/master/ico/bash-30.png
+[bash-40]: https://github.com/garevna/js-course/blob/master/ico/bash-40.png
+
+[wink-20]: https://github.com/garevna/js-course/blob/master/ico/wink-20.png
+[wink-25]: https://github.com/garevna/js-course/blob/master/ico/wink-25.png
+[wink-30]: https://github.com/garevna/js-course/blob/master/ico/wink-30.png
+
+[warn-25]: https://www.webfx.com/tools/emoji-cheat-sheet/graphics/emojis/warning.png
+[eslint]: https://eslint.org/assets/img/logo.svg
+
+# <img src="https://eslint.org/assets/img/logo.svg" width="40"/> eslint
 
 Линтеры следят за соблюдением правил "чистого кода"
 
@@ -12,9 +24,9 @@ ______________________________________________________________________
 
 <img src="http://cwer.ws/media/files/u2497428/d8548f4ce56f1599.png" width="25"/> Например, можно установить его в своем редакторе кода
 
-```
+~~~console
 File → Settings
-```
+~~~
 
 ###### Atom
 
@@ -50,7 +62,7 @@ eslint --init
 
 Этот файл содержит [**правила**](https://eslint.org/docs/user-guide/getting-started#configuration)
 
-![warn-25] В последних версиях ESLint _по умолчанию_ **не используются** никакие [правила](https://eslint.org/docs/rules/)
+<img src="https://www.webfx.com/tools/emoji-cheat-sheet/graphics/emojis/warning.png" height="30"/> В последних версиях ESLint _по умолчанию_ **не используются** никакие [правила](https://eslint.org/docs/rules/)
 
 ![bash-25] Можно использовать набор правил, созданных Google, с помощью следующей команды:
 
