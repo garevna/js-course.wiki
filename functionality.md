@@ -54,9 +54,6 @@ for ( let number of array ) {
 А если использовать функцию **`summation`**:
 
 ~~~js
-let numbers = [ 10, 5, 7 ]
-let sum = 0
-
 let summation = array => {
     let index = 0, sum = 0
     
@@ -66,6 +63,16 @@ let summation = array => {
     })()
 } 
 ~~~
+то после вызова
+~~~js
+let numbers = [ 10, 5, 7 ]
+let sum = 0
+
+summation( numbers )  // 22
+~~~
+
+массив **numbers** и переменная **sum** не изменятся,
+т.е. функция **summation** не производит внешних эффектов
 
 _______________________________________________________
 
