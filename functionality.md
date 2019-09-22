@@ -23,7 +23,7 @@ let func = ( x, y, z ) => x + y - z
 let func = ( x, y, z ) => x + y - z * Math.random()
 ~~~
 
-В следующем примере функция **counter** также не будет ссылочно-прозрачной, поскольку каждый вызов этой функции будет возвращать новый результат:
+<sup>В следующем примере функция **counter** также не будет ссылочно-прозрачной, поскольку каждый вызов этой функции будет возвращать новый результат:</sup>
 
 ~~~js
 let makeCounter = () => {
@@ -57,7 +57,14 @@ for ( let number of array ) {
 let numbers = [ 10, 5, 7 ]
 let sum = 0
 
-let summation = array =>  
+let summation = array => {
+    let index = 0, sum = 0
+    
+    return ( function recurse () {
+        sum += array [ index++ ]
+        return index < array.length ? recurse () : sum
+    })()
+} 
 ~~~
 
 _______________________________________________________
