@@ -131,5 +131,5 @@
 ![](https://lh6.googleusercontent.com/bFOcEKUA4pVF4Y31APx4A7TU8m8UNkgXZZUVP9ioLf2-e7yl_3hfUqquk0MRlxpKiSu9wZlx3WhDojetgS5S8HU7gdMgOpICFGao2Pr2RK2iN_vo7kAQwufREhoJVwxn0YHUopG5DfG6ljg)
 ***
 <a name="refs"></a>
-**_CLI_** - _`command line interface`_<br/>
+**_CLI_** - _`command line interpreter`_<br/>
 **_GNU_** - это операционная система, которая является _free software_
