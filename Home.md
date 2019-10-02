@@ -13,5 +13,7 @@ ______________________________________
 
 ______________________________________
 
-
+|  | <sup>Remember:</sup> |
+|-|-|
+| <img src="https://miro.medium.com/fit/c/96/96/1*wKgvHzM29Oq3vEaonu4RmA.png" width="70"/><br><sup><sup>Flavio Copes</sup></sup> | <sup>_You’re not a less proficient or hardcore programmer if you don’t use Vim and instead use an editor with an interface that makes things more fun_</sup> |
 
