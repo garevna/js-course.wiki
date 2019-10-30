@@ -1,3 +1,3 @@
-<img src="https://cdn.glitch.com/a4e0a9fd-ea7b-47cf-b52a-48fd6359c559%2Fgarevna-9.jpg" width="250"/>
+<img src="https://cdn.glitch.com/a4e0a9fd-ea7b-47cf-b52a-48fd6359c559%2Fgarevna-9.jpg" width="200"/>
 
 [<sup><sup>&copy; Irina H.Fylyppova 2018</sup></sup>](LICENSE)
