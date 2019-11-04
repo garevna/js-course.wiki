@@ -1,7 +1,7 @@
 # :mortar_board: Генераторы и итераторы
 ###### ES6
 
-### Генератор
+### :mortar_board: Генератор
 
 Функция-генератор объявляется с помощью ключевого слова **`function*`**
 
@@ -34,7 +34,7 @@ function* generator ( ... ) {
 
 ____________________________________________________________________________________________________________________
 
-### next()
+### :mortar_board: next()
 
 У объекта-**_итератора_** есть обязательный метод **`next()`**
 
@@ -215,7 +215,7 @@ while ( !user.iterator.next().done ) {}
 
 ______________________________________________________________________________________________
 
-### Symbol.iterator
+### :mortar_board: Symbol.iterator
 
 Все очень просто:
 
@@ -285,7 +285,7 @@ for ( let elem of elements ) {}
 
 ____________________________________________________________________________________________________
 
-### Асинхронный генератор
+### :mortar_board: Асинхронный генератор
 
 ##### :coffee: 5
 
@@ -430,7 +430,7 @@ ________________________________________________________________________________
 
 ______________________________________________________________________________________________________________
 
-### Связные списки
+### :mortar_board: Связные списки
 
 ##### :coffee: 12
 
@@ -536,7 +536,9 @@ let getAvatar = avaGenerator ()
 ~~~
 ________________________________________________________________________________________________________
 
-##### :coffee: 14 ( yield* )
+### :mortar_board: yield*
+
+##### :coffee: 14
 
 ~~~js
 const iterator1 = function* ( arg ) {
@@ -562,7 +564,7 @@ document.body.onclick = function ( event ) {
 
 _____________________________________________________________________________________________________________
 
-##### :coffee: 15 ( yield* )
+##### :coffee: 15
 
 ```javascript
 const generator1 = function* ( arg ) {
@@ -585,12 +587,27 @@ document.body.onclick = function ( event ) {
 }
 ```
 
+##### :coffee: 16
+
+~~~js
+const generator = function* () {
+    yield* [ 5, 4, 3, 2, 1 ]
+    yield* "API"
+    yield* arguments
+}
+
+const iterator = generator ( 10, 20, 30 )
+
+document.body.onclick = function ( event ) {
+    console.log ( iterator.next().value )
+}
+~~~
 
 ___________________________________________________________________________________________________
 
-### return()
+### :mortar_board: return()
 
-##### :coffee: 16
+##### :coffee: 17
 
 ~~~js
 const generator1 = function* () {
@@ -616,26 +633,6 @@ document.body.onclick = function ( event ) {
 ~~~
 
 ___________________________________________________________________________________________________
-
-### yield*
-
-##### :coffee: 17
-
-~~~js
-const generator = function* () {
-    yield* [ 5, 4, 3, 2, 1 ]
-    yield* "API"
-    yield* arguments
-}
-
-const iterator = generator ( 10, 20, 30 )
-
-document.body.onclick = function ( event ) {
-    console.log ( iterator.next().value )
-}
-~~~
-
-____________________________________________
 
 ### Передача параметров
 
