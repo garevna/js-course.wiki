@@ -512,7 +512,7 @@ ________________________________________________________________________________
 
 ##### :coffee: 13
 
-```javascript
+~~~js
 let btn = document.body.appendChild (
     document.createElement ( "button" )
 )
@@ -533,12 +533,12 @@ function* avaGenerator () {
 }
 
 let getAvatar = avaGenerator ()
-```
+~~~
 ________________________________________________________________________________________________________
 
 ##### :coffee: 14 ( yield* )
 
-```javascript
+~~~js
 const iterator1 = function* ( arg ) {
         while ( true ) {
             yield arg++
@@ -558,7 +558,7 @@ document.body.onclick = function ( event ) {
     let iter = iterator2.next()
     console.log ( iter.value )
 }
-```
+~~~
 
 _____________________________________________________________________________________________________________
 
@@ -588,9 +588,11 @@ document.body.onclick = function ( event ) {
 
 ___________________________________________________________________________________________________
 
-##### :coffee: 16 ( return() )
+### return()
 
-```javascript
+##### :coffee: 16
+
+~~~js
 const generator1 = function* () {
     while ( true ) {
         let x = Math.round ( Math.random() * 10 )
@@ -611,13 +613,15 @@ document.body.onclick = function ( event ) {
     console.log ( iter.value )
     if ( iter.value === "generator1: 8" ) iterator.return()
 }
-```
+~~~
 
 ___________________________________________________________________________________________________
 
-##### :coffee: 17 ( yield* )
+### yield*
 
-```javascript
+##### :coffee: 17
+
+~~~js
 const generator = function* () {
     yield* [ 5, 4, 3, 2, 1 ]
     yield* "API"
@@ -629,7 +633,127 @@ const iterator = generator ( 10, 20, 30 )
 document.body.onclick = function ( event ) {
     console.log ( iterator.next().value )
 }
-```
+~~~
+
+____________________________________________
+
+### Передача параметров
+
+Поскольку генератор имеет внутренний "тормоз" - **`yield`**,
+и возобновление его работы с точки останова осуществляется внешним "пинком" - методом **`next()`** объекта-итератора,
+логично, что именно в этой точке появляется возможность передать какие-то данные функции-генератору
+
+Для этого нужно, чтобы в точке останова генератора было присваивание:
+
+~~~js
+...
+let param = yield ...
+...
+~~~
+
+Тогда аргумент, переданный при вызове **`next()`**, попадет в переменную **`param`**
+
+##### :coffee: 18
+
+~~~js
+iterator = ( function* ( arg ) {
+    let ind = 0, 
+        ret = arg, 
+        d = new Date().getTime(),
+        key;
+
+    while ( true ) {
+        key = d === new Date().getTime() ? `${d}[${ind++}]` : new Date().getTime();
+        d = new Date().getTime();
+        ret = yield { [ key ]: ret };
+    }
+})( "Hello" )
+
+console.log ( iterator.next().value )
+console.log ( iterator.next( "Welcome" ).value )
+console.log ( iterator.next( "Who are you?" ).value )
+console.log ( iterator.next( "Bye-bye..." ).value )
+~~~
+
+____________________________________________
+
+## Symbol.asyncIterator
+
+Если у объекта есть свойство [ Symbol.asyncIterator ], 
+и это асинхронная функция,
+то этот объект можно итерировать циклом **`for await...of`**
+
+:warning: Однако в обычном смысле этот объект не является итерабельным, 
+т.е. обычным оператором **`for...of`** его итерировать нельзя,
+и к нему нельзя применить оператор spread
+
+##### :coffee: 19
+
+~~~js
+const promise = val => new Promise (
+    resolve => setTimeout (
+      () => resolve ( val ),
+      1000
+    )
+)
+
+const browsers = {
+    [ Symbol.asyncIterator ]: async function* () {
+        yield promise ( "Chrome" )
+        yield promise ( "Mozilla" )
+        yield promise ( "Safari" )
+        yield promise ( "IE" )
+    },
+    async show () {
+        for await ( let browser of browsers )
+            console.log ( browser )
+    }
+}
+
+browsers.show()
+~~~
+
+Но мы можем добавить объекту оба свойства - 
+и [ Symbol.asyncIterator ],
+и [ Symbol.iterator ]
+
+##### :coffee: 20
+
+~~~js
+const promise = val => new Promise (
+    resolve => setTimeout (
+      () => resolve ( val ),
+      1000
+    )
+)
+
+const browsers = {
+    [ Symbol.asyncIterator ] : async function* () {
+        yield promise ( "Chrome" )
+        yield promise ( "FireFox" )
+        yield promise ( "Safari" )
+        yield promise ( "IE" )
+    },
+    
+    [ Symbol.iterator ] : function* () {
+        yield "Google",
+        yield "Mozilla",
+        yield "Mac",
+        yield "Microsoft"
+    },
+    
+    async show () {
+        for await ( let browser of browsers )
+            console.log ( browser )
+    }
+}
+
+browsers.show()
+
+console.log ( ...browsers )
+
+Array.from ( browsers ).forEach ( browser => console.log ( browser ) )
+~~~
 
 ___________________________________________________________________________________________________
 
