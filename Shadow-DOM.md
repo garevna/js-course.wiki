@@ -28,42 +28,29 @@
 
 Кроме того, все свойства элемента, "спрятанные"  в  его shadow DOM, не могут быть случайно изменены извне
 ***
-## :mortar_board: attachShadow ()
+## :mortar_board: attachShadow()
 
 Добавить элементу его собственный shadow DOM очень легко<br/>
 Для этого существует метод **`attachShadow()`**<br/>
 Метод  **`attachShadow()`**  принимает в качестве аргумента объект опций, который содержит единственную опцию **`mode`**<br/>
 Опция  **`mode`**  может иметь значение  **_`'open'`_**  или  **_`'closed'`_**
 ```javascript
-var elem = document.createElement ( 'div' )
-elem.attachShadow ( { mode: 'open' } )
+const elem = document.createElement('div')
+elem.attachShadow({ mode: 'open' })
 ```
 :coffee: :one:
 ```javascript
-let elem = document.createElement ( 'div' )
-document.body.appendChild ( elem )
-let shadow = elem.attachShadow ( { mode: 'open' } )
-shadow.appendChild (
-    ( () => {
-        var script = document.createElement ( 'script' )
-        script.innerText = `console.log ( "HELLO!" )`
-        return script
-    })()
-)
-shadow.appendChild (
-    ( () => {
-        var pict = document.createElement ( 'img' )
-        pict.src = "http://www.radioactiva.cl/wp-content/uploads/2018/05/pikachu.jpg"
-        return pict
-    })()
-)
-shadow.appendChild (
-    ( () => {
-        var style = document.createElement ( 'style' )
-        style.textContent = 'img { width: 200px; }'
-        return style
-    })()
-)
+const elem = document.body.appendChild(document.createElement('div'))
+const shadow = elem.attachShadow({ mode: 'open' })
+shadow.appendChild(Object.assign(document.createElement('script'), {
+  innerText: `console.log('HELLO!')`
+}))
+shadow.appendChild(Object.assign(document.createElement('img'), {
+  src: 'http://www.radioactiva.cl/wp-content/uploads/2018/05/pikachu.jpg'
+}))
+shadow.appendChild(Object.assign(document.createElement('style'), {
+  textContent: 'img { width: 200px; }'
+}))
 ```
 
 #### mode: 'open'
@@ -77,7 +64,7 @@ shadow.appendChild (
 ```
 ###### Доступные свойства shadowRoot
 ```javascript
-console.dir ( elem.shadowRoot )
+console.dir(elem.shadowRoot)
 ```
 ```console
 ▼ #document-fragment
@@ -117,7 +104,7 @@ console.dir ( elem.shadowRoot )
 
 ###### Доступные свойства shadowRoot
 ```javascript
-console.dir ( elem.shadowRoot )
+console.dir(elem.shadowRoot)
 ```
 ```console
 null
